@@ -64,6 +64,7 @@ export function defaultSystems() {
       name: 'Solryn',
       dice: [4, 6, 8, 10, 12, 20, 100],
       statFields: [
+        { key: 'tier', label: 'Tier' },
         { key: 'dr', label: 'DR' },
         { key: 'speed', label: 'Speed' },
         { key: 'damage', label: 'Damage' },

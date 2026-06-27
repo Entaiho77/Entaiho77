@@ -18,6 +18,95 @@ const KINDS = [
   { key: 'places', label: 'Places', hasStats: false },
 ];
 
+// --- Bestiary flattening -----------------------------------------------------
+// Canonical bestiary records (solrynBestiary.js) carry rich, structured data.
+// Saved library creatures are flat: maxHp, a string-keyed `stats` map matching
+// the Solryn preset's statFields, and free-text notes. These helpers collapse
+// one into the other so "Add Solryn bestiary" produces editable entries.
+
+function formatMove(m) {
+  if (!m) return '';
+  return `${m.value} ${m.unit}`;
+}
+
+function formatSpeed(c) {
+  const parts = [];
+  if (c.speed) {
+    parts.push(
+      c.speed.mode && c.speed.mode !== 'walk'
+        ? `${formatMove(c.speed)} ${c.speed.mode}`
+        : formatMove(c.speed),
+    );
+  }
+  [c.speedSecondary, c.speedAlt].filter(Boolean).forEach((m) => {
+    parts.push(
+      m.mode && m.mode !== 'walk'
+        ? `${m.mode} ${formatMove(m)}`
+        : `alt ${formatMove(m)}`,
+    );
+  });
+  return parts.join(', ');
+}
+
+function formatAttack(a) {
+  let s = a.diceExpr ? `${a.diceExpr} ${a.damageType}` : a.damageType || '';
+  if (a.secondaryDiceExpr) s += ` +${a.secondaryDiceExpr} ${a.secondaryDamageType}`;
+  if (a.note) s += ` (${a.note})`;
+  return a.name ? `${a.name}: ${s}` : s;
+}
+
+function formatDamage(c) {
+  if (!c.attacks || c.attacks.length === 0) return '—';
+  return c.attacks.map(formatAttack).join('; ');
+}
+
+function formatSoulCore(c) {
+  if (!c.soulCore) return c.soulCoreNote ? `none (${c.soulCoreNote})` : 'none';
+  let s = `${c.soulCore.type} (DC ${c.soulCore.dc})`;
+  if (c.soulCore.note) s += ` — ${c.soulCore.note}`;
+  return s;
+}
+
+function buildBestiaryNotes(c) {
+  const lines = [`${c.threatTier}, ${c.type}.`];
+  if (c.abilities?.length) {
+    lines.push(
+      'Special: ' +
+        c.abilities
+          .map((a) => (a.description ? `${a.name} (${a.description})` : a.name))
+          .join(', ') +
+        '.',
+    );
+  }
+  if (c.spells?.length) {
+    lines.push(
+      'Spells: ' +
+        c.spells.map((s) => (s.usage ? `${s.name} (${s.usage})` : s.name)).join(', ') +
+        '.',
+    );
+  }
+  if (c.harvestable) lines.push(`Harvestable: ${c.harvestable}.`);
+  if (c.native?.length) lines.push(`Native: ${c.native.join(', ')}.`);
+  return lines.join('\n');
+}
+
+// Map a canonical bestiary record onto the flat saved-creature shape. Stat
+// keys here must stay in sync with the Solryn preset's statFields.
+function flattenBestiaryCreature(c) {
+  return {
+    name: c.name,
+    maxHp: c.hp,
+    stats: {
+      tier: String(c.tierRating),
+      dr: String(c.dr),
+      speed: formatSpeed(c),
+      damage: formatDamage(c),
+      soulcore: formatSoulCore(c),
+    },
+    notes: buildBestiaryNotes(c),
+  };
+}
+
 export default function LibraryPanel() {
   const { state, update, activeSystem } = useAppState();
   const [kindKey, setKindKey] = useState('creatures');
@@ -65,21 +154,18 @@ export default function LibraryPanel() {
     if (editingId === id) setEditingId(null);
   }
 
-  // Copy the Solryn starter bestiary (10 creatures from the master doc)
-  // into the saved creature library. Skips names that already exist, so
-  // pressing it twice doesn't create duplicates.
+  // Copy the canonical Solryn bestiary into the saved creature library,
+  // flattening each rich record into editable stat fields + notes. Skips
+  // names that already exist, so pressing it twice doesn't create duplicates.
   function loadSolrynBestiary() {
     update((draft) => {
       const existing = new Set(draft.library.creatures.map((c) => c.name));
-      solrynBestiary.forEach((b) => {
-        if (existing.has(b.name)) return;
+      solrynBestiary.forEach((c) => {
+        if (existing.has(c.name)) return;
         draft.library.creatures.push({
           id: makeId(),
-          name: b.name,
           systemId: 'solryn',
-          maxHp: b.maxHp,
-          stats: { ...b.stats },
-          notes: b.notes,
+          ...flattenBestiaryCreature(c),
         });
       });
     });

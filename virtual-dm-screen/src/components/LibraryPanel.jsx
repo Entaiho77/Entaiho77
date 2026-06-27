@@ -10,6 +10,7 @@
 import { useState } from 'react';
 import { useAppState, makeId } from '../state/AppState.jsx';
 import { solrynCombatants, toLibraryCreature } from '../data/solrynBestiary.js';
+import { eriborCombatants } from '../data/eriborBestiary.js';
 
 // The three collections, with labels for the sub-tab buttons.
 const KINDS = [
@@ -79,6 +80,17 @@ export default function LibraryPanel() {
     });
   }
 
+  // Same idea for the converted Monsters of Eribor bestiary (97 combatants).
+  function loadEriborBestiary() {
+    update((draft) => {
+      const existing = new Set(draft.library.creatures.map((c) => c.name));
+      eriborCombatants.forEach((entry) => {
+        if (existing.has(entry.name)) return;
+        draft.library.creatures.push({ id: makeId(), ...toLibraryCreature(entry) });
+      });
+    });
+  }
+
   // Drop a creature/character straight into the initiative tracker.
   function sendToCombat(entry) {
     update((draft) => {
@@ -128,6 +140,11 @@ export default function LibraryPanel() {
               {kindKey === 'creatures' && (
                 <button type="button" onClick={loadSolrynBestiary}>
                   Add Solryn bestiary
+                </button>
+              )}
+              {kindKey === 'creatures' && (
+                <button type="button" onClick={loadEriborBestiary}>
+                  Add Eribor bestiary
                 </button>
               )}
               <button type="button" className="primary" onClick={newEntry}>

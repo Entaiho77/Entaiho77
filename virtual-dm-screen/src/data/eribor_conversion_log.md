@@ -1,0 +1,101 @@
+# Monsters of Eribor → Solryn V1.3 Conversion Log
+
+**97 creatures converted** from the Eribor canon doc. CR→TR, HP×0.55 (floor 16, ceiling 70 / 105 Legendary), DR from AC clamped to band, damage scaled to TR band. `standard` = no judgment beyond the pipeline. Flags: soulCore guesses, HP clamps, TR6+/Legendary (extrapolated), synthesized attack (source stat block too irregular to parse).
+
+- Acid Fly | CR 0.25 -> TR 1 | standard
+- Queen Acid Fly | CR 10 -> TR 5 | hp 116->70; soulCore Naturebound Core dc17
+- Vulturis | CR 4 -> TR 3 | standard
+- Vulturis Bone Shaman | CR 6 -> TR 4 | standard
+- Vulturis Deathlord | CR 9 -> TR 5 | hp 104->70; soulCore Naturebound Core dc17
+- Drakein Warrior | CR 3 -> TR 3 | standard
+- Drakein Warlord | CR 8 -> TR 5 | standard
+- Drakein Fire Priest | CR 6 -> TR 4 | standard
+- Hydra | CR 14 -> TR 6 | hp 179->105; TR6+/Legendary; soulCore Naturebound Core dc18
+- Hyena Gnoll | CR 3 -> TR 3 | standard
+- Hyena Gnoll Barbarian Warlord | CR 6 -> TR 4 | synthesized attack (source unparsed)
+- Hyena Gnoll Shaman | CR 4 -> TR 3 | standard
+- Abyssal Maw | CR 20 -> TR 7 | hp 170->105; TR6+/Legendary; soulCore Infernal Core dc19
+- Thorned Spider | CR 5 -> TR 4 | standard
+- Shield Spider | CR 4 -> TR 3 | standard
+- Phase Spider | CR 5 -> TR 4 | standard
+- Skull Spider | CR 6 -> TR 4 | soulCore Shadow Core dc16
+- Arachnid Horror | CR 5 -> TR 4 | standard
+- Bone Naga | CR 8 -> TR 5 | soulCore Shadow Core dc17
+- Bloated Zombie | CR 2 -> TR 2 | standard
+- Swift Zombie | CR 3 -> TR 3 | standard
+- Spectral Knight | CR 7 -> TR 4 | soulCore Shadow Core dc16
+- Spectral Sorcerer | CR 8 -> TR 5 | soulCore Shadow Core dc17
+- Shadow Specter | CR 5 -> TR 4 | soulCore Shadow Core dc16
+- Ghost | CR 4 -> TR 3 | standard
+- Soul-Bound Lich | CR 12 -> TR 6 | TR6+/Legendary; soulCore Shadow Core dc18
+- Aether Wraith | CR 12 -> TR 6 | TR6+/Legendary; soulCore Shadow Core dc18
+- Magical Ooze | CR 5 -> TR 4 | standard
+- Brontosaurus | CR 5 -> TR 4 | standard
+- Velociraptor | CR 0.25 -> TR 1 | standard
+- Tyrannosaurus Rex | CR 8 -> TR 5 | hp 75->70
+- Triceratops | CR 5 -> TR 4 | standard
+- Pteranodon | CR 0.25 -> TR 1 | standard
+- Stone Golem | CR 10 -> TR 5 | hp 98->70
+- Iron Golem | CR 16 -> TR 6 | hp 116->105; TR6+/Legendary; soulCore Earthen Core dc18
+- Clay Golem | CR 9 -> TR 5 | hp 73->70
+- Flesh Golem | CR 5 -> TR 4 | standard
+- Glass Golem | CR 7 -> TR 4 | standard
+- Wood Golem | CR 8 -> TR 5 | hp 75->70
+- Ice Golem | CR 11 -> TR 6 | TR6+/Legendary; soulCore Earthen Core dc18
+- Fire Golem | CR 12 -> TR 6 | TR6+/Legendary; soulCore Earthen Core dc18
+- Lightning Golem | CR 12 -> TR 6 | TR6+/Legendary; soulCore Earthen Core dc18
+- Crystal Golem | CR 13 -> TR 6 | hp 107->105; TR6+/Legendary; soulCore Earthen Core dc18
+- Shadow Golem | CR 11 -> TR 6 | TR6+/Legendary; soulCore Earthen Core dc18
+- Sand Golem | CR 11 -> TR 6 | TR6+/Legendary; soulCore Earthen Core dc18
+- Earth Golem | CR 12 -> TR 6 | hp 116->105; TR6+/Legendary; soulCore Earthen Core dc18
+- Insectoids | CR 0.5 -> TR 1 | standard
+- Rock Crab | CR 1 -> TR 2 | standard
+- Giant Rock Crab | CR 3 -> TR 3 | standard
+- Giant Praying Mantis | CR 3 -> TR 3 | standard
+- Frostbite Mantis | CR 6 -> TR 4 | standard
+- Magma Mantis | CR 7 -> TR 4 | soulCore Storm Core dc16
+- Venomous Swarm | CR 2 -> TR 2 | standard
+- Burrowing Beetle | CR 4 -> TR 3 | standard
+- Fire Ant Colossus | CR 10 -> TR 5 | soulCore Naturebound Core dc17
+- Summoned Fire Ants | CR 1 -> TR 2 | standard
+- Necrotic Scarab | CR 6 -> TR 4 | soulCore Shadow Core dc16
+- Chimeric Insectoid | CR 7 -> TR 4 | standard
+- Lightning Bug Leviathan | CR 10 -> TR 5 | hp 78->70; soulCore Naturebound Core dc17
+- Hive Mind Queen | CR 10 -> TR 5 | hp 82->70; soulCore Naturebound Core dc17
+- Royal Swarm | CR 3 -> TR 3 | standard
+- Swamp Leech | CR 4 -> TR 3 | standard
+- Stinging Nettle Hornet | CR 4 -> TR 3 | standard
+- Carrion Beetle | CR 4 -> TR 3 | standard
+- Juvenile Carrion Beetles | CR 0.5 -> TR 1 | standard
+- Juvenile Carrion Beetle Swarm | CR 2 -> TR 2 | standard
+- Crystal Moth | CR 5 -> TR 4 | soulCore Naturebound Core dc16
+- Sand Scorpion | CR 5 -> TR 4 | standard
+- Shadow Wasp | CR 4 -> TR 3 | standard
+- Rock Hopper | CR 3 -> TR 3 | standard
+- Emberfly | CR 3 -> TR 3 | standard
+- Acidic Silk Spinner | CR 4 -> TR 3 | standard
+- Larval Swarm of Acidic Silk Spinners | CR 3 -> TR 3 | standard
+- Pyrocricket | CR 3 -> TR 3 | standard
+- Bloodsucker Mosquito | CR 3 -> TR 3 | standard
+- Frost Beetle | CR 5 -> TR 4 | standard
+- Bladed Dragonfly | CR 4 -> TR 3 | soulCore Storm Core dc15
+- Ironclad Beetle | CR 6 -> TR 4 | standard
+- Glowing Firefly | CR 2 -> TR 2 | standard
+- Swarm of Glowing Fireflies | CR 4 -> TR 3 | standard
+- Horned Rhinoceros Beetle | CR 6 -> TR 4 | standard
+- Sonic Cicada | CR 3 -> TR 3 | standard
+- Wasteland Roach | CR 4 -> TR 3 | standard
+- Swamp Centipede | CR 5 -> TR 4 | standard
+- Void Dragon | CR 18 -> TR 7 | hp 116->105; TR6+/Legendary; soulCore Storm Core dc19
+- Storm Dragon | CR 20 -> TR 7 | hp 127->105; TR6+/Legendary; soulCore Storm Core dc19
+- Crystal Dragon | CR 21 -> TR 7 | hp 132->105; TR6+/Legendary; soulCore Storm Core dc19
+- Sand Dragon | CR 19 -> TR 7 | hp 124->105; TR6+/Legendary; soulCore Storm Core dc19
+- Shadow Dragon | CR 20 -> TR 7 | hp 129->105; TR6+/Legendary; soulCore Storm Core dc19
+- Lava Dragon | CR 21 -> TR 7 | hp 138->105; TR6+/Legendary; soulCore Storm Core dc19
+- Frost Dragon | CR 21 -> TR 7 | hp 132->105; TR6+/Legendary; soulCore Storm Core dc19
+- Ghost Dragon | CR 21 -> TR 7 | hp 116->105; TR6+/Legendary; soulCore Shadow Core dc19
+- Forest Dragon | CR 19 -> TR 7 | hp 121->105; TR6+/Legendary; soulCore Storm Core dc19
+- Dream Dragon | CR 20 -> TR 7 | hp 127->105; TR6+/Legendary; soulCore Storm Core dc19
+- Iron Dragon | CR 22 -> TR 7 | hp 138->105; TR6+/Legendary; soulCore Storm Core dc19
+- Crystal Dragonfly Dragon | CR 18 -> TR 7 | TR6+/Legendary; soulCore Storm Core dc19
+- Flutterdrake | CR 1 -> TR 2 | soulCore Storm Core dc14

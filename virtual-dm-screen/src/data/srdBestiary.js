@@ -1,0 +1,17672 @@
+// ---------------------------------------------------------------------------
+// SRD bestiary registry — Solryn V1.3 schema
+//
+// The 334 D&D 5e SRD monsters (plus Goblin Warrior) converted to Solryn, in
+// the same V1.3 schema as solrynBestiary.js / eriborBestiary.js (kebab ids,
+// category, speeds[], attacks[], soulCore, native). Mirrors the canonical
+// data/creatures.json in the solryn-vtt project. All entries are combatants.
+// ---------------------------------------------------------------------------
+
+export const srdBestiary = [
+  {
+    "id": "aboleth",
+    "slug": "aboleth",
+    "name": "Aboleth",
+    "category": "combatant",
+    "type": "Aberration",
+    "threatTier": "Deadly",
+    "tierRating": 5,
+    "hp": 70,
+    "dr": 5,
+    "speeds": [
+      {
+        "value": 10,
+        "unit": "ft",
+        "mode": "walk"
+      },
+      {
+        "value": 40,
+        "unit": "ft",
+        "mode": "swim"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Tentacle",
+        "diceExpr": "8d6",
+        "damageType": "Bludgeoning",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Amphibious",
+        "description": "The aboleth can breathe air and water."
+      },
+      {
+        "name": "Mucous Cloud",
+        "description": "While underwater, the aboleth is surrounded by transformative mucus. A creature that touches the aboleth or that hits it with a melee attack while within 5 ft. of it must make a DC 14 Constitution saving throw. On a failure, the creature is diseased for 1d4 hours. The diseased creature can breathe…"
+      },
+      {
+        "name": "Probing Telepathy",
+        "description": "If a creature communicates telepathically with the aboleth, the aboleth learns the creature's greatest desires if the aboleth can see the creature."
+      },
+      {
+        "name": "Enslave",
+        "description": "The aboleth targets one creature it can see within 30 ft. of it. The target must succeed on a DC 14 Wisdom saving throw or be magically charmed by the aboleth until the aboleth dies or until it is on a different plane of existence from the… (Once per encounter.)"
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Coastal Waters",
+      "The Underdark"
+    ],
+    "notes": "Deadly (TR 5), Aberration. D&D 5e SRD conversion."
+  },
+  {
+    "id": "acolyte",
+    "slug": "acolyte",
+    "name": "Acolyte",
+    "category": "combatant",
+    "type": "Humanoid",
+    "threatTier": "Easy",
+    "tierRating": 1,
+    "hp": 16,
+    "dr": 1,
+    "speeds": [
+      {
+        "value": 30,
+        "unit": "ft",
+        "mode": "walk"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Club",
+        "diceExpr": "1d4+2",
+        "damageType": "Bludgeoning",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Spellcasting",
+        "description": "The acolyte is a 1st-level spellcaster. (Innate magic — see notes.)"
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Settlements"
+    ],
+    "notes": "Easy (TR 1), Humanoid. D&D 5e SRD conversion."
+  },
+  {
+    "id": "adult-black-dragon",
+    "slug": "adult-black-dragon",
+    "name": "Adult Black Dragon",
+    "category": "combatant",
+    "type": "Dragon",
+    "threatTier": "Legendary",
+    "tierRating": 6,
+    "hp": 105,
+    "dr": 6,
+    "speeds": [
+      {
+        "value": 40,
+        "unit": "ft",
+        "mode": "walk"
+      },
+      {
+        "value": 80,
+        "unit": "ft",
+        "mode": "fly"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Bite",
+        "diceExpr": "3d10",
+        "damageType": "Piercing",
+        "note": ""
+      },
+      {
+        "name": "Claw",
+        "diceExpr": "5d6+1",
+        "damageType": "Slashing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Amphibious",
+        "description": "The dragon can breathe air and water."
+      },
+      {
+        "name": "Legendary Resistance",
+        "description": "If the dragon fails a saving throw, it can choose to succeed instead."
+      },
+      {
+        "name": "Frightful Presence",
+        "description": "Each creature of the dragon's choice that is within 120 feet of the dragon and aware of it must succeed on a DC 16 Wisdom saving throw or become frightened for 1 minute. A creature can repeat the saving throw at the end of each of its… (Once per encounter.)"
+      },
+      {
+        "name": "Acid Breath",
+        "description": "The dragon exhales acid in a 60-foot line that is 5 feet wide. Each creature in that line must make a DC 18 Dexterity saving throw, taking 54 (12d8) acid damage on a failed save, or half as much damage on a successful one. (Once per encounter.)"
+      },
+      {
+        "name": "Acidward",
+        "description": "Immune to Acid damage"
+      },
+      {
+        "name": "Legendary Trait",
+        "description": "Acts twice between each player's turn (bonus minor actions). Unshakeable 3/long rest (negate a failed save or a critical hit against it). [Extrapolated TR6 band — unplaytested.]"
+      }
+    ],
+    "soulCore": {
+      "type": "Caustic",
+      "dc": 18
+    },
+    "native": [
+      "Mountains"
+    ],
+    "notes": "Legendary (TR 6), Dragon. D&D 5e SRD conversion."
+  },
+  {
+    "id": "adult-blue-dragon",
+    "slug": "adult-blue-dragon",
+    "name": "Adult Blue Dragon",
+    "category": "combatant",
+    "type": "Dragon",
+    "threatTier": "Legendary",
+    "tierRating": 6,
+    "hp": 105,
+    "dr": 6,
+    "speeds": [
+      {
+        "value": 40,
+        "unit": "ft",
+        "mode": "walk"
+      },
+      {
+        "value": 80,
+        "unit": "ft",
+        "mode": "fly"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Bite",
+        "diceExpr": "3d10",
+        "damageType": "Piercing",
+        "note": ""
+      },
+      {
+        "name": "Claw",
+        "diceExpr": "5d6+1",
+        "damageType": "Slashing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Legendary Resistance",
+        "description": "If the dragon fails a saving throw, it can choose to succeed instead."
+      },
+      {
+        "name": "Frightful Presence",
+        "description": "Each creature of the dragon's choice that is within 120 ft. of the dragon and aware of it must succeed on a DC 17 Wisdom saving throw or become frightened for 1 minute. A creature can repeat the saving throw at the end of each of its… (Once per encounter.)"
+      },
+      {
+        "name": "Lightning Breath",
+        "description": "The dragon exhales lightning in a 90-foot line that is 5 ft. wide. Each creature in that line must make a DC 19 Dexterity saving throw, taking 66 (12d10) lightning damage on a failed save, or half as much damage on a successful one. (Once per encounter.)"
+      },
+      {
+        "name": "Lightningward",
+        "description": "Immune to Lightning damage"
+      },
+      {
+        "name": "Legendary Trait",
+        "description": "Acts twice between each player's turn (bonus minor actions). Unshakeable 3/long rest (negate a failed save or a critical hit against it). [Extrapolated TR6 band — unplaytested.]"
+      }
+    ],
+    "soulCore": {
+      "type": "Storm",
+      "dc": 18
+    },
+    "native": [
+      "Mountains"
+    ],
+    "notes": "Legendary (TR 6), Dragon. D&D 5e SRD conversion."
+  },
+  {
+    "id": "adult-brass-dragon",
+    "slug": "adult-brass-dragon",
+    "name": "Adult Brass Dragon",
+    "category": "combatant",
+    "type": "Dragon",
+    "threatTier": "Legendary",
+    "tierRating": 6,
+    "hp": 95,
+    "dr": 6,
+    "speeds": [
+      {
+        "value": 40,
+        "unit": "ft",
+        "mode": "walk"
+      },
+      {
+        "value": 80,
+        "unit": "ft",
+        "mode": "fly"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Bite",
+        "diceExpr": "2d10+2",
+        "damageType": "Piercing",
+        "note": ""
+      },
+      {
+        "name": "Claw",
+        "diceExpr": "6d6",
+        "damageType": "Slashing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Legendary Resistance",
+        "description": "If the dragon fails a saving throw, it can choose to succeed instead."
+      },
+      {
+        "name": "Frightful Presence",
+        "description": "Each creature of the dragon's choice that is within 120 feet of the dragon and aware of it must succeed on a DC 16 Wisdom saving throw or become frightened for 1 minute. A creature can repeat the saving throw at the end of each of its… (Once per encounter.)"
+      },
+      {
+        "name": "Breath Weapons",
+        "description": "The dragon uses one of the following breath weapons. Fire Breath. The dragon exhales fire in an 60-foot line that is 5 feet wide. Each creature in that line must make a DC 18 Dexterity saving throw, taking 45 (13d6) fire damage on a failed… (Once per encounter.)"
+      },
+      {
+        "name": "Fireward",
+        "description": "Immune to Fire damage"
+      },
+      {
+        "name": "Legendary Trait",
+        "description": "Acts twice between each player's turn (bonus minor actions). Unshakeable 3/long rest (negate a failed save or a critical hit against it). [Extrapolated TR6 band — unplaytested.]"
+      }
+    ],
+    "soulCore": {
+      "type": "Infernal",
+      "dc": 18
+    },
+    "native": [
+      "Mountains"
+    ],
+    "notes": "Legendary (TR 6), Dragon. D&D 5e SRD conversion."
+  },
+  {
+    "id": "adult-bronze-dragon",
+    "slug": "adult-bronze-dragon",
+    "name": "Adult Bronze Dragon",
+    "category": "combatant",
+    "type": "Dragon",
+    "threatTier": "Legendary",
+    "tierRating": 6,
+    "hp": 105,
+    "dr": 6,
+    "speeds": [
+      {
+        "value": 40,
+        "unit": "ft",
+        "mode": "walk"
+      },
+      {
+        "value": 80,
+        "unit": "ft",
+        "mode": "fly"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Bite",
+        "diceExpr": "2d10+2",
+        "damageType": "Piercing",
+        "note": ""
+      },
+      {
+        "name": "Claw",
+        "diceExpr": "6d6",
+        "damageType": "Slashing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Amphibious",
+        "description": "The dragon can breathe air and water."
+      },
+      {
+        "name": "Legendary Resistance",
+        "description": "If the dragon fails a saving throw, it can choose to succeed instead."
+      },
+      {
+        "name": "Frightful Presence",
+        "description": "Each creature of the dragon's choice that is within 120 feet of the dragon and aware of it must succeed on a DC 17 Wisdom saving throw or become frightened for 1 minute. A creature can repeat the saving throw at the end of each of its… (Once per encounter.)"
+      },
+      {
+        "name": "Breath Weapons",
+        "description": "The dragon uses one of the following breath weapons. Lightning Breath. The dragon exhales lightning in a 90-foot line that is 5 feet wide. Each creature in that line must make a DC 19 Dexterity saving throw, taking 66 (12d10) lightning… (Once per encounter.)"
+      },
+      {
+        "name": "Lightningward",
+        "description": "Immune to Lightning damage"
+      },
+      {
+        "name": "Legendary Trait",
+        "description": "Acts twice between each player's turn (bonus minor actions). Unshakeable 3/long rest (negate a failed save or a critical hit against it). [Extrapolated TR6 band — unplaytested.]"
+      }
+    ],
+    "soulCore": {
+      "type": "Storm",
+      "dc": 18
+    },
+    "native": [
+      "Mountains"
+    ],
+    "notes": "Legendary (TR 6), Dragon. D&D 5e SRD conversion."
+  },
+  {
+    "id": "adult-copper-dragon",
+    "slug": "adult-copper-dragon",
+    "name": "Adult Copper Dragon",
+    "category": "combatant",
+    "type": "Dragon",
+    "threatTier": "Legendary",
+    "tierRating": 6,
+    "hp": 101,
+    "dr": 6,
+    "speeds": [
+      {
+        "value": 40,
+        "unit": "ft",
+        "mode": "walk"
+      },
+      {
+        "value": 80,
+        "unit": "ft",
+        "mode": "fly"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Bite",
+        "diceExpr": "2d10+2",
+        "damageType": "Piercing",
+        "note": ""
+      },
+      {
+        "name": "Claw",
+        "diceExpr": "6d6",
+        "damageType": "Slashing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Legendary Resistance",
+        "description": "If the dragon fails a saving throw, it can choose to succeed instead."
+      },
+      {
+        "name": "Frightful Presence",
+        "description": "Each creature of the dragon's choice that is within 120 feet of the dragon and aware of it must succeed on a DC 16 Wisdom saving throw or become frightened for 1 minute. A creature can repeat the saving throw at the end of each of its… (Once per encounter.)"
+      },
+      {
+        "name": "Breath Weapons",
+        "description": "The dragon uses one of the following breath weapons. Acid Breath. The dragon exhales acid in an 60-foot line that is 5 feet wide. Each creature in that line must make a DC 18 Dexterity saving throw, taking 54 (12d8) acid damage on a failed… (Once per encounter.)"
+      },
+      {
+        "name": "Acidward",
+        "description": "Immune to Acid damage"
+      },
+      {
+        "name": "Legendary Trait",
+        "description": "Acts twice between each player's turn (bonus minor actions). Unshakeable 3/long rest (negate a failed save or a critical hit against it). [Extrapolated TR6 band — unplaytested.]"
+      }
+    ],
+    "soulCore": {
+      "type": "Caustic",
+      "dc": 18
+    },
+    "native": [
+      "Mountains"
+    ],
+    "notes": "Legendary (TR 6), Dragon. D&D 5e SRD conversion."
+  },
+  {
+    "id": "adult-gold-dragon",
+    "slug": "adult-gold-dragon",
+    "name": "Adult Gold Dragon",
+    "category": "combatant",
+    "type": "Dragon",
+    "threatTier": "Legendary",
+    "tierRating": 7,
+    "hp": 105,
+    "dr": 7,
+    "speeds": [
+      {
+        "value": 40,
+        "unit": "ft",
+        "mode": "walk"
+      },
+      {
+        "value": 80,
+        "unit": "ft",
+        "mode": "fly"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Bite",
+        "diceExpr": "3d10",
+        "damageType": "Piercing",
+        "note": ""
+      },
+      {
+        "name": "Claw",
+        "diceExpr": "7d6",
+        "damageType": "Slashing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Amphibious",
+        "description": "The dragon can breathe air and water."
+      },
+      {
+        "name": "Legendary Resistance",
+        "description": "If the dragon fails a saving throw, it can choose to succeed instead."
+      },
+      {
+        "name": "Frightful Presence",
+        "description": "Each creature of the dragon's choice that is within 120 feet of the dragon and aware of it must succeed on a DC 21 Wisdom saving throw or become frightened for 1 minute. A creature can repeat the saving throw at the end of each of its… (Once per encounter.)"
+      },
+      {
+        "name": "Breath Weapons",
+        "description": "The dragon uses one of the following breath weapons. Fire Breath. The dragon exhales fire in a 60-foot cone. Each creature in that area must make a DC 21 Dexterity saving throw, taking 66 (12d10) fire damage on a failed save, or half as… (Once per encounter.)"
+      },
+      {
+        "name": "Fireward",
+        "description": "Immune to Fire damage"
+      },
+      {
+        "name": "Legendary Trait",
+        "description": "Acts twice between each player's turn (bonus minor actions). Unshakeable 3/long rest (negate a failed save or a critical hit against it). [Extrapolated TR7 band — unplaytested.]"
+      }
+    ],
+    "soulCore": {
+      "type": "Infernal",
+      "dc": 19
+    },
+    "native": [
+      "Mountains"
+    ],
+    "notes": "Legendary (TR 7), Dragon. D&D 5e SRD conversion."
+  },
+  {
+    "id": "adult-green-dragon",
+    "slug": "adult-green-dragon",
+    "name": "Adult Green Dragon",
+    "category": "combatant",
+    "type": "Dragon",
+    "threatTier": "Legendary",
+    "tierRating": 6,
+    "hp": 105,
+    "dr": 6,
+    "speeds": [
+      {
+        "value": 40,
+        "unit": "ft",
+        "mode": "walk"
+      },
+      {
+        "value": 80,
+        "unit": "ft",
+        "mode": "fly"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Bite",
+        "diceExpr": "3d10",
+        "damageType": "Piercing",
+        "note": ""
+      },
+      {
+        "name": "Claw",
+        "diceExpr": "5d6",
+        "damageType": "Slashing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Amphibious",
+        "description": "The dragon can breathe air and water."
+      },
+      {
+        "name": "Legendary Resistance",
+        "description": "If the dragon fails a saving throw, it can choose to succeed instead."
+      },
+      {
+        "name": "Frightful Presence",
+        "description": "Each creature of the dragon's choice that is within 120 feet of the dragon and aware of it must succeed on a DC 16 Wisdom saving throw or become frightened for 1 minute. A creature can repeat the saving throw at the end of each of its… (Once per encounter.)"
+      },
+      {
+        "name": "Poison Breath",
+        "description": "The dragon exhales poisonous gas in a 60-foot cone. Each creature in that area must make a DC 18 Constitution saving throw, taking 56 (16d6) poison damage on a failed save, or half as much damage on a successful one. (Once per encounter.)"
+      },
+      {
+        "name": "Hardened Vitality",
+        "description": "Immune to Poison damage; cannot be poisoned."
+      },
+      {
+        "name": "Legendary Trait",
+        "description": "Acts twice between each player's turn (bonus minor actions). Unshakeable 3/long rest (negate a failed save or a critical hit against it). [Extrapolated TR6 band — unplaytested.]"
+      }
+    ],
+    "soulCore": {
+      "type": "Venom",
+      "dc": 18
+    },
+    "native": [
+      "Mountains"
+    ],
+    "notes": "Legendary (TR 6), Dragon. D&D 5e SRD conversion."
+  },
+  {
+    "id": "adult-red-dragon",
+    "slug": "adult-red-dragon",
+    "name": "Adult Red Dragon",
+    "category": "combatant",
+    "type": "Dragon",
+    "threatTier": "Legendary",
+    "tierRating": 7,
+    "hp": 105,
+    "dr": 7,
+    "speeds": [
+      {
+        "value": 40,
+        "unit": "ft",
+        "mode": "walk"
+      },
+      {
+        "value": 80,
+        "unit": "ft",
+        "mode": "fly"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Bite",
+        "diceExpr": "3d10+2",
+        "damageType": "Piercing",
+        "note": ""
+      },
+      {
+        "name": "Claw",
+        "diceExpr": "6d6+1",
+        "damageType": "Slashing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Legendary Resistance",
+        "description": "If the dragon fails a saving throw, it can choose to succeed instead."
+      },
+      {
+        "name": "Frightful Presence",
+        "description": "Each creature of the dragon's choice that is within 120 ft. of the dragon and aware of it must succeed on a DC 19 Wisdom saving throw or become frightened for 1 minute. A creature can repeat the saving throw at the end of each of its… (Once per encounter.)"
+      },
+      {
+        "name": "Fire Breath",
+        "description": "The dragon exhales fire in a 60-foot cone. Each creature in that area must make a DC 21 Dexterity saving throw, taking 63 (18d6) fire damage on a failed save, or half as much damage on a successful one. (Once per encounter.)"
+      },
+      {
+        "name": "Fireward",
+        "description": "Immune to Fire damage"
+      },
+      {
+        "name": "Legendary Trait",
+        "description": "Acts twice between each player's turn (bonus minor actions). Unshakeable 3/long rest (negate a failed save or a critical hit against it). [Extrapolated TR7 band — unplaytested.]"
+      }
+    ],
+    "soulCore": {
+      "type": "Infernal",
+      "dc": 19
+    },
+    "native": [
+      "Mountains"
+    ],
+    "notes": "Legendary (TR 7), Dragon. D&D 5e SRD conversion."
+  },
+  {
+    "id": "adult-silver-dragon",
+    "slug": "adult-silver-dragon",
+    "name": "Adult Silver Dragon",
+    "category": "combatant",
+    "type": "Dragon",
+    "threatTier": "Legendary",
+    "tierRating": 6,
+    "hp": 105,
+    "dr": 6,
+    "speeds": [
+      {
+        "value": 40,
+        "unit": "ft",
+        "mode": "walk"
+      },
+      {
+        "value": 80,
+        "unit": "ft",
+        "mode": "fly"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Bite",
+        "diceExpr": "2d10+2",
+        "damageType": "Piercing",
+        "note": ""
+      },
+      {
+        "name": "Claw",
+        "diceExpr": "6d6",
+        "damageType": "Slashing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Legendary Resistance",
+        "description": "If the dragon fails a saving throw, it can choose to succeed instead."
+      },
+      {
+        "name": "Frightful Presence",
+        "description": "Each creature of the dragon's choice that is within 120 feet of the dragon and aware of it must succeed on a DC 18 Wisdom saving throw or become frightened for 1 minute. A creature can repeat the saving throw at the end of each of its… (Once per encounter.)"
+      },
+      {
+        "name": "Breath Weapons",
+        "description": "The dragon uses one of the following breath weapons. Cold Breath. The dragon exhales an icy blast in a 60-foot cone. Each creature in that area must make a DC 20 Constitution saving throw, taking 58 (13d8) cold damage on a failed save, or… (Once per encounter.)"
+      },
+      {
+        "name": "Coldward",
+        "description": "Immune to Cold damage"
+      },
+      {
+        "name": "Legendary Trait",
+        "description": "Acts twice between each player's turn (bonus minor actions). Unshakeable 3/long rest (negate a failed save or a critical hit against it). [Extrapolated TR6 band — unplaytested.]"
+      }
+    ],
+    "soulCore": {
+      "type": "Tidal",
+      "dc": 18
+    },
+    "native": [
+      "Mountains"
+    ],
+    "notes": "Legendary (TR 6), Dragon. D&D 5e SRD conversion."
+  },
+  {
+    "id": "adult-white-dragon",
+    "slug": "adult-white-dragon",
+    "name": "Adult White Dragon",
+    "category": "combatant",
+    "type": "Dragon",
+    "threatTier": "Legendary",
+    "tierRating": 6,
+    "hp": 105,
+    "dr": 6,
+    "speeds": [
+      {
+        "value": 40,
+        "unit": "ft",
+        "mode": "walk"
+      },
+      {
+        "value": 80,
+        "unit": "ft",
+        "mode": "fly"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Bite",
+        "diceExpr": "3d10",
+        "damageType": "Piercing",
+        "note": ""
+      },
+      {
+        "name": "Claw",
+        "diceExpr": "5d6+1",
+        "damageType": "Slashing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Ice Walk",
+        "description": "The dragon can move across and climb icy surfaces without needing to make an ability check. Additionally, difficult terrain composed of ice or snow doesn't cost it extra movement."
+      },
+      {
+        "name": "Legendary Resistance",
+        "description": "If the dragon fails a saving throw, it can choose to succeed instead."
+      },
+      {
+        "name": "Frightful Presence",
+        "description": "Each creature of the dragon's choice that is within 120 ft. of the dragon and aware of it must succeed on a DC 14 Wisdom saving throw or become frightened for 1 minute. A creature can repeat the saving throw at the end of each of its… (Once per encounter.)"
+      },
+      {
+        "name": "Cold Breath",
+        "description": "The dragon exhales an icy blast in a 60-foot cone. Each creature in that area must make a DC 19 Constitution saving throw, taking 54 (12d8) cold damage on a failed save, or half as much damage on a successful one. (Once per encounter.)"
+      },
+      {
+        "name": "Coldward",
+        "description": "Immune to Cold damage"
+      },
+      {
+        "name": "Legendary Trait",
+        "description": "Acts twice between each player's turn (bonus minor actions). Unshakeable 3/long rest (negate a failed save or a critical hit against it). [Extrapolated TR6 band — unplaytested.]"
+      }
+    ],
+    "soulCore": {
+      "type": "Tidal",
+      "dc": 18
+    },
+    "native": [
+      "Frozen Wastes",
+      "Mountains"
+    ],
+    "notes": "Legendary (TR 6), Dragon. D&D 5e SRD conversion."
+  },
+  {
+    "id": "air-elemental",
+    "slug": "air-elemental",
+    "name": "Air Elemental",
+    "category": "combatant",
+    "type": "Elemental",
+    "threatTier": "Deadly",
+    "tierRating": 4,
+    "hp": 50,
+    "dr": 4,
+    "speeds": [
+      {
+        "value": 0,
+        "unit": "ft",
+        "mode": "walk"
+      },
+      {
+        "value": 90,
+        "unit": "ft",
+        "mode": "hover"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Slam",
+        "diceExpr": "4d8+1",
+        "damageType": "Bludgeoning",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Air Form",
+        "description": "The elemental can enter a hostile creature's space and stop there. It can move through a space as narrow as 1 inch wide without squeezing."
+      },
+      {
+        "name": "Whirlwind",
+        "description": "Each creature in the elemental's space must make a DC 13 Strength saving throw. On a failure, a target takes 15 (3d8 + 2) bludgeoning damage and is flung up 20 feet away from the elemental in a random direction and knocked prone. If a… (Once per encounter.)"
+      },
+      {
+        "name": "Hardened Vitality",
+        "description": "Immune to Poison damage; cannot be exhausted or poisoned."
+      },
+      {
+        "name": "Lightning-Hardened",
+        "description": "Takes half damage from Lightning attacks"
+      },
+      {
+        "name": "Thunder-Hardened",
+        "description": "Takes half damage from Thunder attacks"
+      },
+      {
+        "name": "Mundane Ward",
+        "description": "Takes half damage from nonmagical weapons"
+      },
+      {
+        "name": "Steadfast Form",
+        "description": "Cannot be grappled, paralyzed, petrified, prone, restrained, unconscious."
+      }
+    ],
+    "soulCore": {
+      "type": "Storm",
+      "dc": 16
+    },
+    "native": [
+      "Elemental Planes"
+    ],
+    "notes": "Deadly (TR 4), Elemental. D&D 5e SRD conversion."
+  },
+  {
+    "id": "ancient-black-dragon",
+    "slug": "ancient-black-dragon",
+    "name": "Ancient Black Dragon",
+    "category": "combatant",
+    "type": "Dragon",
+    "threatTier": "Legendary",
+    "tierRating": 7,
+    "hp": 105,
+    "dr": 7,
+    "speeds": [
+      {
+        "value": 40,
+        "unit": "ft",
+        "mode": "walk"
+      },
+      {
+        "value": 80,
+        "unit": "ft",
+        "mode": "fly"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Bite",
+        "diceExpr": "4d10",
+        "damageType": "Piercing",
+        "note": ""
+      },
+      {
+        "name": "Claw",
+        "diceExpr": "6d6",
+        "damageType": "Slashing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Amphibious",
+        "description": "The dragon can breathe air and water."
+      },
+      {
+        "name": "Legendary Resistance",
+        "description": "If the dragon fails a saving throw, it can choose to succeed instead."
+      },
+      {
+        "name": "Frightful Presence",
+        "description": "Each creature of the dragon's choice that is within 120 feet of the dragon and aware of it must succeed on a DC 19 Wisdom saving throw or become frightened for 1 minute. A creature can repeat the saving throw at the end of each of its… (Once per encounter.)"
+      },
+      {
+        "name": "Acid Breath",
+        "description": "The dragon exhales acid in a 90-foot line that is 10 feet wide. Each creature in that line must make a DC 22 Dexterity saving throw, taking 67 (15d8) acid damage on a failed save, or half as much damage on a successful one. (Once per encounter.)"
+      },
+      {
+        "name": "Acidward",
+        "description": "Immune to Acid damage"
+      },
+      {
+        "name": "Legendary Trait",
+        "description": "Acts twice between each player's turn (bonus minor actions). Unshakeable 3/long rest (negate a failed save or a critical hit against it). [Extrapolated TR7 band — unplaytested.]"
+      }
+    ],
+    "soulCore": {
+      "type": "Caustic",
+      "dc": 19
+    },
+    "native": [
+      "Mountains"
+    ],
+    "notes": "Legendary (TR 7), Dragon. D&D 5e SRD conversion."
+  },
+  {
+    "id": "ancient-blue-dragon",
+    "slug": "ancient-blue-dragon",
+    "name": "Ancient Blue Dragon",
+    "category": "combatant",
+    "type": "Dragon",
+    "threatTier": "Legendary",
+    "tierRating": 7,
+    "hp": 105,
+    "dr": 7,
+    "speeds": [
+      {
+        "value": 40,
+        "unit": "ft",
+        "mode": "walk"
+      },
+      {
+        "value": 80,
+        "unit": "ft",
+        "mode": "fly"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Bite",
+        "diceExpr": "4d10",
+        "damageType": "Piercing",
+        "note": ""
+      },
+      {
+        "name": "Claw",
+        "diceExpr": "6d6",
+        "damageType": "Slashing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Legendary Resistance",
+        "description": "If the dragon fails a saving throw, it can choose to succeed instead."
+      },
+      {
+        "name": "Frightful Presence",
+        "description": "Each creature of the dragon's choice that is within 120 feet of the dragon and aware of it must succeed on a DC 20 Wisdom saving throw or become frightened for 1 minute. A creature can repeat the saving throw at the end of each of its… (Once per encounter.)"
+      },
+      {
+        "name": "Lightning Breath",
+        "description": "The dragon exhales lightning in a 120-foot line that is 10 feet wide. Each creature in that line must make a DC 23 Dexterity saving throw, taking 88 (16d10) lightning damage on a failed save, or half as much damage on a successful one. (Once per encounter.)"
+      },
+      {
+        "name": "Lightningward",
+        "description": "Immune to Lightning damage"
+      },
+      {
+        "name": "Legendary Trait",
+        "description": "Acts twice between each player's turn (bonus minor actions). Unshakeable 3/long rest (negate a failed save or a critical hit against it). [Extrapolated TR7 band — unplaytested.]"
+      }
+    ],
+    "soulCore": {
+      "type": "Storm",
+      "dc": 19
+    },
+    "native": [
+      "Mountains"
+    ],
+    "notes": "Legendary (TR 7), Dragon. D&D 5e SRD conversion."
+  },
+  {
+    "id": "ancient-brass-dragon",
+    "slug": "ancient-brass-dragon",
+    "name": "Ancient Brass Dragon",
+    "category": "combatant",
+    "type": "Dragon",
+    "threatTier": "Legendary",
+    "tierRating": 7,
+    "hp": 105,
+    "dr": 7,
+    "speeds": [
+      {
+        "value": 40,
+        "unit": "ft",
+        "mode": "walk"
+      },
+      {
+        "value": 80,
+        "unit": "ft",
+        "mode": "fly"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Bite",
+        "diceExpr": "3d10",
+        "damageType": "Piercing",
+        "note": ""
+      },
+      {
+        "name": "Claw",
+        "diceExpr": "7d6",
+        "damageType": "Slashing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Legendary Resistance",
+        "description": "If the dragon fails a saving throw, it can choose to succeed instead."
+      },
+      {
+        "name": "Frightful Presence",
+        "description": "Each creature of the dragon's choice that is within 120 feet of the dragon and aware of it must succeed on a DC 18 Wisdom saving throw or become frightened for 1 minute. A creature can repeat the saving throw at the end of each of its… (Once per encounter.)"
+      },
+      {
+        "name": "Breath Weapons",
+        "description": "The dragon uses one of the following breath weapons: Fire Breath. The dragon exhales fire in an 90-foot line that is 10 feet wide. Each creature in that line must make a DC 21 Dexterity saving throw, taking 56 (16d6) fire damage on a… (Once per encounter.)"
+      },
+      {
+        "name": "Fireward",
+        "description": "Immune to Fire damage"
+      },
+      {
+        "name": "Legendary Trait",
+        "description": "Acts twice between each player's turn (bonus minor actions). Unshakeable 3/long rest (negate a failed save or a critical hit against it). [Extrapolated TR7 band — unplaytested.]"
+      }
+    ],
+    "soulCore": {
+      "type": "Infernal",
+      "dc": 19
+    },
+    "native": [
+      "Mountains"
+    ],
+    "notes": "Legendary (TR 7), Dragon. D&D 5e SRD conversion."
+  },
+  {
+    "id": "ancient-bronze-dragon",
+    "slug": "ancient-bronze-dragon",
+    "name": "Ancient Bronze Dragon",
+    "category": "combatant",
+    "type": "Dragon",
+    "threatTier": "Legendary",
+    "tierRating": 7,
+    "hp": 105,
+    "dr": 7,
+    "speeds": [
+      {
+        "value": 40,
+        "unit": "ft",
+        "mode": "walk"
+      },
+      {
+        "value": 80,
+        "unit": "ft",
+        "mode": "fly"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Bite",
+        "diceExpr": "3d10",
+        "damageType": "Piercing",
+        "note": ""
+      },
+      {
+        "name": "Claw",
+        "diceExpr": "7d6",
+        "damageType": "Slashing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Amphibious",
+        "description": "The dragon can breathe air and water."
+      },
+      {
+        "name": "Legendary Resistance",
+        "description": "If the dragon fails a saving throw, it can choose to succeed instead."
+      },
+      {
+        "name": "Frightful Presence",
+        "description": "Each creature of the dragon's choice that is within 120 feet of the dragon and aware of it must succeed on a DC 20 Wisdom saving throw or become frightened for 1 minute. A creature can repeat the saving throw at the end of each of its… (Once per encounter.)"
+      },
+      {
+        "name": "Breath Weapons",
+        "description": "The dragon uses one of the following breath weapons. Lightning Breath. The dragon exhales lightning in a 120-foot line that is 10 feet wide. Each creature in that line must make a DC 23 Dexterity saving throw, taking 88 (16d10) lightning… (Once per encounter.)"
+      },
+      {
+        "name": "Lightningward",
+        "description": "Immune to Lightning damage"
+      },
+      {
+        "name": "Legendary Trait",
+        "description": "Acts twice between each player's turn (bonus minor actions). Unshakeable 3/long rest (negate a failed save or a critical hit against it). [Extrapolated TR7 band — unplaytested.]"
+      }
+    ],
+    "soulCore": {
+      "type": "Storm",
+      "dc": 19
+    },
+    "native": [
+      "Mountains"
+    ],
+    "notes": "Legendary (TR 7), Dragon. D&D 5e SRD conversion."
+  },
+  {
+    "id": "ancient-copper-dragon",
+    "slug": "ancient-copper-dragon",
+    "name": "Ancient Copper Dragon",
+    "category": "combatant",
+    "type": "Dragon",
+    "threatTier": "Legendary",
+    "tierRating": 7,
+    "hp": 105,
+    "dr": 7,
+    "speeds": [
+      {
+        "value": 40,
+        "unit": "ft",
+        "mode": "walk"
+      },
+      {
+        "value": 80,
+        "unit": "ft",
+        "mode": "fly"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Bite",
+        "diceExpr": "3d10",
+        "damageType": "Piercing",
+        "note": ""
+      },
+      {
+        "name": "Claw",
+        "diceExpr": "7d6",
+        "damageType": "Slashing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Legendary Resistance",
+        "description": "If the dragon fails a saving throw, it can choose to succeed instead."
+      },
+      {
+        "name": "Frightful Presence",
+        "description": "Each creature of the dragon's choice that is within 120 feet of the dragon and aware of it must succeed on a DC 19 Wisdom saving throw or become frightened for 1 minute. A creature can repeat the saving throw at the end of each of its… (Once per encounter.)"
+      },
+      {
+        "name": "Breath Weapons",
+        "description": "The dragon uses one of the following breath weapons. Acid Breath. The dragon exhales acid in an 90-foot line that is 10 feet wide. Each creature in that line must make a DC 22 Dexterity saving throw, taking 63 (14d8) acid damage on a… (Once per encounter.)"
+      },
+      {
+        "name": "Acidward",
+        "description": "Immune to Acid damage"
+      },
+      {
+        "name": "Legendary Trait",
+        "description": "Acts twice between each player's turn (bonus minor actions). Unshakeable 3/long rest (negate a failed save or a critical hit against it). [Extrapolated TR7 band — unplaytested.]"
+      }
+    ],
+    "soulCore": {
+      "type": "Caustic",
+      "dc": 19
+    },
+    "native": [
+      "Mountains"
+    ],
+    "notes": "Legendary (TR 7), Dragon. D&D 5e SRD conversion."
+  },
+  {
+    "id": "ancient-gold-dragon",
+    "slug": "ancient-gold-dragon",
+    "name": "Ancient Gold Dragon",
+    "category": "combatant",
+    "type": "Dragon",
+    "threatTier": "Legendary",
+    "tierRating": 7,
+    "hp": 105,
+    "dr": 7,
+    "speeds": [
+      {
+        "value": 40,
+        "unit": "ft",
+        "mode": "walk"
+      },
+      {
+        "value": 80,
+        "unit": "ft",
+        "mode": "fly"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Bite",
+        "diceExpr": "3d10",
+        "damageType": "Piercing",
+        "note": ""
+      },
+      {
+        "name": "Claw",
+        "diceExpr": "7d6+1",
+        "damageType": "Slashing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Amphibious",
+        "description": "The dragon can breathe air and water."
+      },
+      {
+        "name": "Legendary Resistance",
+        "description": "If the dragon fails a saving throw, it can choose to succeed instead."
+      },
+      {
+        "name": "Frightful Presence",
+        "description": "Each creature of the dragon's choice that is within 120 feet of the dragon and aware of it must succeed on a DC 24 Wisdom saving throw or become frightened for 1 minute. A creature can repeat the saving throw at the end of each of its… (Once per encounter.)"
+      },
+      {
+        "name": "Breath Weapons",
+        "description": "The dragon uses one of the following breath weapons. Fire Breath. The dragon exhales fire in a 90-foot cone. Each creature in that area must make a DC 24 Dexterity saving throw, taking 71 (13d10) fire damage on a failed save, or half as… (Once per encounter.)"
+      },
+      {
+        "name": "Fireward",
+        "description": "Immune to Fire damage"
+      },
+      {
+        "name": "Legendary Trait",
+        "description": "Acts twice between each player's turn (bonus minor actions). Unshakeable 3/long rest (negate a failed save or a critical hit against it). [Extrapolated TR7 band — unplaytested.]"
+      }
+    ],
+    "soulCore": {
+      "type": "Infernal",
+      "dc": 19
+    },
+    "native": [
+      "Mountains"
+    ],
+    "notes": "Legendary (TR 7), Dragon. D&D 5e SRD conversion."
+  },
+  {
+    "id": "ancient-green-dragon",
+    "slug": "ancient-green-dragon",
+    "name": "Ancient Green Dragon",
+    "category": "combatant",
+    "type": "Dragon",
+    "threatTier": "Legendary",
+    "tierRating": 7,
+    "hp": 105,
+    "dr": 7,
+    "speeds": [
+      {
+        "value": 40,
+        "unit": "ft",
+        "mode": "walk"
+      },
+      {
+        "value": 80,
+        "unit": "ft",
+        "mode": "fly"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Bite",
+        "diceExpr": "3d10",
+        "damageType": "Piercing",
+        "note": ""
+      },
+      {
+        "name": "Claw",
+        "diceExpr": "7d6",
+        "damageType": "Slashing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Amphibious",
+        "description": "The dragon can breathe air and water."
+      },
+      {
+        "name": "Legendary Resistance",
+        "description": "If the dragon fails a saving throw, it can choose to succeed instead."
+      },
+      {
+        "name": "Frightful Presence",
+        "description": "Each creature of the dragon's choice that is within 120 feet of the dragon and aware of it must succeed on a DC 19 Wisdom saving throw or become frightened for 1 minute. A creature can repeat the saving throw at the end of each of its… (Once per encounter.)"
+      },
+      {
+        "name": "Poison Breath",
+        "description": "The dragon exhales poisonous gas in a 90-foot cone. Each creature in that area must make a DC 22 Constitution saving throw, taking 77 (22d6) poison damage on a failed save, or half as much damage on a successful one. (Once per encounter.)"
+      },
+      {
+        "name": "Hardened Vitality",
+        "description": "Immune to Poison damage; cannot be poisoned."
+      },
+      {
+        "name": "Legendary Trait",
+        "description": "Acts twice between each player's turn (bonus minor actions). Unshakeable 3/long rest (negate a failed save or a critical hit against it). [Extrapolated TR7 band — unplaytested.]"
+      }
+    ],
+    "soulCore": {
+      "type": "Venom",
+      "dc": 19
+    },
+    "native": [
+      "Mountains"
+    ],
+    "notes": "Legendary (TR 7), Dragon. D&D 5e SRD conversion."
+  },
+  {
+    "id": "ancient-red-dragon",
+    "slug": "ancient-red-dragon",
+    "name": "Ancient Red Dragon",
+    "category": "combatant",
+    "type": "Dragon",
+    "threatTier": "Legendary",
+    "tierRating": 7,
+    "hp": 105,
+    "dr": 7,
+    "speeds": [
+      {
+        "value": 40,
+        "unit": "ft",
+        "mode": "walk"
+      },
+      {
+        "value": 80,
+        "unit": "ft",
+        "mode": "fly"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Bite",
+        "diceExpr": "4d10",
+        "damageType": "Piercing",
+        "note": ""
+      },
+      {
+        "name": "Claw",
+        "diceExpr": "6d6",
+        "damageType": "Slashing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Legendary Resistance",
+        "description": "If the dragon fails a saving throw, it can choose to succeed instead."
+      },
+      {
+        "name": "Frightful Presence",
+        "description": "Each creature of the dragon's choice that is within 120 feet of the dragon and aware of it must succeed on a DC 21 Wisdom saving throw or become frightened for 1 minute. A creature can repeat the saving throw at the end of each of its… (Once per encounter.)"
+      },
+      {
+        "name": "Fire Breath",
+        "description": "The dragon exhales fire in a 90-foot cone. Each creature in that area must make a DC 24 Dexterity saving throw, taking 91 (26d6) fire damage on a failed save, or half as much damage on a successful one. (Once per encounter.)"
+      },
+      {
+        "name": "Fireward",
+        "description": "Immune to Fire damage"
+      },
+      {
+        "name": "Legendary Trait",
+        "description": "Acts twice between each player's turn (bonus minor actions). Unshakeable 3/long rest (negate a failed save or a critical hit against it). [Extrapolated TR7 band — unplaytested.]"
+      }
+    ],
+    "soulCore": {
+      "type": "Infernal",
+      "dc": 19
+    },
+    "native": [
+      "Mountains"
+    ],
+    "notes": "Legendary (TR 7), Dragon. D&D 5e SRD conversion."
+  },
+  {
+    "id": "ancient-silver-dragon",
+    "slug": "ancient-silver-dragon",
+    "name": "Ancient Silver Dragon",
+    "category": "combatant",
+    "type": "Dragon",
+    "threatTier": "Legendary",
+    "tierRating": 7,
+    "hp": 105,
+    "dr": 7,
+    "speeds": [
+      {
+        "value": 40,
+        "unit": "ft",
+        "mode": "walk"
+      },
+      {
+        "value": 80,
+        "unit": "ft",
+        "mode": "fly"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Bite",
+        "diceExpr": "3d10",
+        "damageType": "Piercing",
+        "note": ""
+      },
+      {
+        "name": "Claw",
+        "diceExpr": "7d6+1",
+        "damageType": "Slashing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Legendary Resistance",
+        "description": "If the dragon fails a saving throw, it can choose to succeed instead."
+      },
+      {
+        "name": "Frightful Presence",
+        "description": "Each creature of the dragon's choice that is within 120 feet of the dragon and aware of it must succeed on a DC 21 Wisdom saving throw or become frightened for 1 minute. A creature can repeat the saving throw at the end of each of its… (Once per encounter.)"
+      },
+      {
+        "name": "Breath Weapons",
+        "description": "The dragon uses one of the following breath weapons. Cold Breath. The dragon exhales an icy blast in a 90-foot cone. Each creature in that area must make a DC 24 Constitution saving throw, taking 67 (15d8) cold damage on a failed save, or… (Once per encounter.)"
+      },
+      {
+        "name": "Coldward",
+        "description": "Immune to Cold damage"
+      },
+      {
+        "name": "Legendary Trait",
+        "description": "Acts twice between each player's turn (bonus minor actions). Unshakeable 3/long rest (negate a failed save or a critical hit against it). [Extrapolated TR7 band — unplaytested.]"
+      }
+    ],
+    "soulCore": {
+      "type": "Tidal",
+      "dc": 19
+    },
+    "native": [
+      "Mountains"
+    ],
+    "notes": "Legendary (TR 7), Dragon. D&D 5e SRD conversion."
+  },
+  {
+    "id": "ancient-white-dragon",
+    "slug": "ancient-white-dragon",
+    "name": "Ancient White Dragon",
+    "category": "combatant",
+    "type": "Dragon",
+    "threatTier": "Legendary",
+    "tierRating": 7,
+    "hp": 105,
+    "dr": 7,
+    "speeds": [
+      {
+        "value": 40,
+        "unit": "ft",
+        "mode": "walk"
+      },
+      {
+        "value": 80,
+        "unit": "ft",
+        "mode": "fly"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Bite",
+        "diceExpr": "4d10",
+        "damageType": "Piercing",
+        "note": ""
+      },
+      {
+        "name": "Claw",
+        "diceExpr": "6d6",
+        "damageType": "Slashing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Ice Walk",
+        "description": "The dragon can move across and climb icy surfaces without needing to make an ability check. Additionally, difficult terrain composed of ice or snow doesn't cost it extra movement."
+      },
+      {
+        "name": "Legendary Resistance",
+        "description": "If the dragon fails a saving throw, it can choose to succeed instead."
+      },
+      {
+        "name": "Frightful Presence",
+        "description": "Each creature of the dragon's choice that is within 120 feet of the dragon and aware of it must succeed on a DC 16 Wisdom saving throw or become frightened for 1 minute. A creature can repeat the saving throw at the end of each of its… (Once per encounter.)"
+      },
+      {
+        "name": "Cold Breath",
+        "description": "The dragon exhales an icy blast in a 90-foot cone. Each creature in that area must make a DC 22 Constitution saving throw, taking 72 (16d8) cold damage on a failed save, or half as much damage on a successful one. (Once per encounter.)"
+      },
+      {
+        "name": "Coldward",
+        "description": "Immune to Cold damage"
+      },
+      {
+        "name": "Legendary Trait",
+        "description": "Acts twice between each player's turn (bonus minor actions). Unshakeable 3/long rest (negate a failed save or a critical hit against it). [Extrapolated TR7 band — unplaytested.]"
+      }
+    ],
+    "soulCore": {
+      "type": "Tidal",
+      "dc": 19
+    },
+    "native": [
+      "Frozen Wastes",
+      "Mountains"
+    ],
+    "notes": "Legendary (TR 7), Dragon. D&D 5e SRD conversion."
+  },
+  {
+    "id": "androsphinx",
+    "slug": "androsphinx",
+    "name": "Androsphinx",
+    "category": "combatant",
+    "type": "Monstrosity",
+    "threatTier": "Legendary",
+    "tierRating": 7,
+    "hp": 105,
+    "dr": 7,
+    "speeds": [
+      {
+        "value": 40,
+        "unit": "ft",
+        "mode": "walk"
+      },
+      {
+        "value": 60,
+        "unit": "ft",
+        "mode": "fly"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Claw",
+        "diceExpr": "7d10+2",
+        "damageType": "Slashing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Inscrutable",
+        "description": "The sphinx is immune to any effect that would sense its emotions or read its thoughts, as well as any divination spell that it refuses. Wisdom (Insight) checks made to ascertain the sphinx's intentions or sincerity have disadvantage."
+      },
+      {
+        "name": "Magic Weapons",
+        "description": "The sphinx's weapon attacks are magical."
+      },
+      {
+        "name": "Spellcasting",
+        "description": "The sphinx is a 12th-level spellcaster. (Innate magic — see notes.)"
+      },
+      {
+        "name": "Psychicward",
+        "description": "Immune to Psychic damage"
+      },
+      {
+        "name": "Spectral Resilience",
+        "description": "Immune to nonmagical weapon damage"
+      },
+      {
+        "name": "Steadfast Form",
+        "description": "Cannot be charmed, frightened."
+      },
+      {
+        "name": "Legendary Trait",
+        "description": "Acts twice between each player's turn (bonus minor actions). Unshakeable 3/long rest (negate a failed save or a critical hit against it). [Extrapolated TR7 band — unplaytested.]"
+      }
+    ],
+    "soulCore": {
+      "type": "Naturebound",
+      "dc": 19
+    },
+    "native": [
+      "Wilderness"
+    ],
+    "notes": "Legendary (TR 7), Monstrosity. D&D 5e SRD conversion."
+  },
+  {
+    "id": "animated-armor",
+    "slug": "animated-armor",
+    "name": "Animated Armor",
+    "category": "combatant",
+    "type": "Construct",
+    "threatTier": "Tough",
+    "tierRating": 2,
+    "hp": 18,
+    "dr": 3,
+    "speeds": [
+      {
+        "value": 25,
+        "unit": "ft",
+        "mode": "walk"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Slam",
+        "diceExpr": "2d6+2",
+        "damageType": "Bludgeoning",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Antimagic Susceptibility",
+        "description": "The armor is incapacitated while in the area of an antimagic field. If targeted by dispel magic, the armor must succeed on a Constitution saving throw against the caster's spell save DC or fall unconscious for 1 minute."
+      },
+      {
+        "name": "False Appearance",
+        "description": "While the armor remains motionless, it is indistinguishable from a normal suit of armor."
+      },
+      {
+        "name": "Lifeless Frame",
+        "description": "Immune to Poison damage; cannot be exhausted or poisoned."
+      },
+      {
+        "name": "Psychicward",
+        "description": "Immune to Psychic damage"
+      },
+      {
+        "name": "Steadfast Form",
+        "description": "Cannot be blinded, charmed, deafened, frightened, paralyzed, petrified."
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Ruins"
+    ],
+    "notes": "Tough (TR 2), Construct. D&D 5e SRD conversion."
+  },
+  {
+    "id": "ankheg",
+    "slug": "ankheg",
+    "name": "Ankheg",
+    "category": "combatant",
+    "type": "Monstrosity",
+    "threatTier": "Tough",
+    "tierRating": 2,
+    "hp": 21,
+    "dr": 2,
+    "speeds": [
+      {
+        "value": 30,
+        "unit": "ft",
+        "mode": "walk"
+      },
+      {
+        "value": 10,
+        "unit": "ft",
+        "mode": "burrow"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Bite",
+        "diceExpr": "2d6+2",
+        "damageType": "Slashing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Acid Spray",
+        "description": "The ankheg spits acid in a line that is 30 ft. long and 5 ft. wide, provided that it has no creature grappled. Each creature in that line must make a DC 13 Dexterity saving throw, taking 10 (3d6) acid damage on a failed save, or half as… (Once per encounter.)"
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Wilderness"
+    ],
+    "notes": "Tough (TR 2), Monstrosity. D&D 5e SRD conversion."
+  },
+  {
+    "id": "ape",
+    "slug": "ape",
+    "name": "Ape",
+    "category": "combatant",
+    "type": "Beast",
+    "threatTier": "Easy",
+    "tierRating": 1,
+    "hp": 16,
+    "dr": 1,
+    "speeds": [
+      {
+        "value": 30,
+        "unit": "ft",
+        "mode": "walk"
+      },
+      {
+        "value": 30,
+        "unit": "ft",
+        "mode": "climb"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Fist",
+        "diceExpr": "1d6+2",
+        "damageType": "Bludgeoning",
+        "note": ""
+      }
+    ],
+    "abilities": [],
+    "soulCore": null,
+    "native": [
+      "Wilderness"
+    ],
+    "notes": "Easy (TR 1), Beast. D&D 5e SRD conversion."
+  },
+  {
+    "id": "archmage",
+    "slug": "archmage",
+    "name": "Archmage",
+    "category": "combatant",
+    "type": "Humanoid",
+    "threatTier": "Legendary",
+    "tierRating": 6,
+    "hp": 54,
+    "dr": 6,
+    "speeds": [
+      {
+        "value": 30,
+        "unit": "ft",
+        "mode": "walk"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Dagger",
+        "diceExpr": "13d4+1",
+        "damageType": "Piercing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Magic Resistance",
+        "description": "The archmage has advantage on saving throws against spells and other magical effects."
+      },
+      {
+        "name": "Spellcasting",
+        "description": "The archmage is an 18th-level spellcaster. (Innate magic — see notes.)"
+      },
+      {
+        "name": "Damage from spells-Hardened",
+        "description": "Takes half damage from Damage from spells attacks"
+      },
+      {
+        "name": "Mundane Ward",
+        "description": "Takes half damage from nonmagical weapons"
+      },
+      {
+        "name": "Legendary Trait",
+        "description": "Acts twice between each player's turn (bonus minor actions). Unshakeable 3/long rest (negate a failed save or a critical hit against it). [Extrapolated TR6 band — unplaytested.]"
+      }
+    ],
+    "soulCore": {
+      "type": "Shadow",
+      "dc": 18
+    },
+    "native": [
+      "Settlements"
+    ],
+    "notes": "Legendary (TR 6), Humanoid. D&D 5e SRD conversion."
+  },
+  {
+    "id": "assassin",
+    "slug": "assassin",
+    "name": "Assassin",
+    "category": "combatant",
+    "type": "Humanoid",
+    "threatTier": "Deadly",
+    "tierRating": 5,
+    "hp": 43,
+    "dr": 5,
+    "speeds": [
+      {
+        "value": 30,
+        "unit": "ft",
+        "mode": "walk"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Shortsword",
+        "diceExpr": "8d6",
+        "damageType": "Piercing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Assassinate",
+        "description": "During its first turn, the assassin has advantage on attack rolls against any creature that hasn't taken a turn. Any hit the assassin scores against a surprised creature is a critical hit."
+      },
+      {
+        "name": "Evasion",
+        "description": "If the assassin is subjected to an effect that allows it to make a Dexterity saving throw to take only half damage, the assassin instead takes no damage if it succeeds on the saving throw, and only half damage if it fails."
+      },
+      {
+        "name": "Sneak Attack (1/Turn)",
+        "description": "The assassin deals an extra 13 (4d6) damage when it hits a target with a weapon attack and has advantage on the attack roll, or when the target is within 5 ft. of an ally of the assassin that isn't incapacitated and the assassin doesn't have disadvantage on the attack roll."
+      },
+      {
+        "name": "Poison-Hardened",
+        "description": "Takes half damage from Poison attacks"
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Settlements"
+    ],
+    "notes": "Deadly (TR 5), Humanoid. D&D 5e SRD conversion."
+  },
+  {
+    "id": "awakened-shrub",
+    "slug": "awakened-shrub",
+    "name": "Awakened Shrub",
+    "category": "combatant",
+    "type": "Plant",
+    "threatTier": "Easy",
+    "tierRating": 1,
+    "hp": 16,
+    "dr": 1,
+    "speeds": [
+      {
+        "value": 20,
+        "unit": "ft",
+        "mode": "walk"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Rake",
+        "diceExpr": "1d4+2",
+        "damageType": "Slashing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "False Appearance",
+        "description": "While the shrub remains motionless, it is indistinguishable from a normal shrub."
+      },
+      {
+        "name": "Piercing-Hardened",
+        "description": "Takes half damage from Piercing attacks"
+      },
+      {
+        "name": "Tinder-Dry",
+        "description": "Takes double damage from Fire attacks"
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Forests"
+    ],
+    "notes": "Easy (TR 1), Plant. D&D 5e SRD conversion."
+  },
+  {
+    "id": "awakened-tree",
+    "slug": "awakened-tree",
+    "name": "Awakened Tree",
+    "category": "combatant",
+    "type": "Plant",
+    "threatTier": "Tough",
+    "tierRating": 2,
+    "hp": 32,
+    "dr": 2,
+    "speeds": [
+      {
+        "value": 20,
+        "unit": "ft",
+        "mode": "walk"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Slam",
+        "diceExpr": "2d6+2",
+        "damageType": "Bludgeoning",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "False Appearance",
+        "description": "While the tree remains motionless, it is indistinguishable from a normal tree."
+      },
+      {
+        "name": "Bludgeoning-Hardened",
+        "description": "Takes half damage from Bludgeoning attacks"
+      },
+      {
+        "name": "Piercing-Hardened",
+        "description": "Takes half damage from Piercing attacks"
+      },
+      {
+        "name": "Tinder-Dry",
+        "description": "Takes double damage from Fire attacks"
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Forests"
+    ],
+    "notes": "Tough (TR 2), Plant. D&D 5e SRD conversion."
+  },
+  {
+    "id": "axe-beak",
+    "slug": "axe-beak",
+    "name": "Axe Beak",
+    "category": "combatant",
+    "type": "Beast",
+    "threatTier": "Easy",
+    "tierRating": 1,
+    "hp": 16,
+    "dr": 1,
+    "speeds": [
+      {
+        "value": 50,
+        "unit": "ft",
+        "mode": "walk"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Beak",
+        "diceExpr": "1d8",
+        "damageType": "Slashing",
+        "note": ""
+      }
+    ],
+    "abilities": [],
+    "soulCore": null,
+    "native": [
+      "Wilderness"
+    ],
+    "notes": "Easy (TR 1), Beast. D&D 5e SRD conversion."
+  },
+  {
+    "id": "azer",
+    "slug": "azer",
+    "name": "Azer",
+    "category": "combatant",
+    "type": "Elemental",
+    "threatTier": "Tough",
+    "tierRating": 2,
+    "hp": 21,
+    "dr": 2,
+    "speeds": [
+      {
+        "value": 30,
+        "unit": "ft",
+        "mode": "walk"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Warhammer",
+        "diceExpr": "1d8+4",
+        "damageType": "Bludgeoning",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Heated Body",
+        "description": "A creature that touches the azer or hits it with a melee attack while within 5 ft. of it takes 5 (1d10) fire damage."
+      },
+      {
+        "name": "Heated Weapons",
+        "description": "When the azer hits with a metal melee weapon, it deals an extra 3 (1d6) fire damage (included in the attack)."
+      },
+      {
+        "name": "Illumination",
+        "description": "The azer sheds bright light in a 10-foot radius and dim light for an additional 10 ft.."
+      },
+      {
+        "name": "Hardened Vitality",
+        "description": "Immune to Poison damage; cannot be poisoned."
+      },
+      {
+        "name": "Fireward",
+        "description": "Immune to Fire damage"
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Elemental Planes"
+    ],
+    "notes": "Tough (TR 2), Elemental. D&D 5e SRD conversion."
+  },
+  {
+    "id": "baboon",
+    "slug": "baboon",
+    "name": "Baboon",
+    "category": "combatant",
+    "type": "Beast",
+    "threatTier": "Easy",
+    "tierRating": 1,
+    "hp": 16,
+    "dr": 1,
+    "speeds": [
+      {
+        "value": 30,
+        "unit": "ft",
+        "mode": "walk"
+      },
+      {
+        "value": 30,
+        "unit": "ft",
+        "mode": "climb"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Bite",
+        "diceExpr": "1d4+2",
+        "damageType": "Piercing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Pack Tactics",
+        "description": "The baboon has advantage on an attack roll against a creature if at least one of the baboon's allies is within 5 ft. of the creature and the ally isn't incapacitated."
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Wilderness"
+    ],
+    "notes": "Easy (TR 1), Beast. D&D 5e SRD conversion."
+  },
+  {
+    "id": "badger",
+    "slug": "badger",
+    "name": "Badger",
+    "category": "combatant",
+    "type": "Beast",
+    "threatTier": "Easy",
+    "tierRating": 1,
+    "hp": 16,
+    "dr": 1,
+    "speeds": [
+      {
+        "value": 20,
+        "unit": "ft",
+        "mode": "walk"
+      },
+      {
+        "value": 5,
+        "unit": "ft",
+        "mode": "burrow"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Bite",
+        "diceExpr": "1d6+2",
+        "damageType": "Piercing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Keen Smell",
+        "description": "The badger has advantage on Wisdom (Perception) checks that rely on smell."
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Wilderness"
+    ],
+    "notes": "Easy (TR 1), Beast. D&D 5e SRD conversion."
+  },
+  {
+    "id": "balor",
+    "slug": "balor",
+    "name": "Balor",
+    "category": "combatant",
+    "type": "Fiend",
+    "threatTier": "Legendary",
+    "tierRating": 7,
+    "hp": 105,
+    "dr": 7,
+    "speeds": [
+      {
+        "value": 40,
+        "unit": "ft",
+        "mode": "walk"
+      },
+      {
+        "value": 80,
+        "unit": "ft",
+        "mode": "fly"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Longsword",
+        "diceExpr": "5d8+1",
+        "damageType": "Slashing",
+        "note": ""
+      },
+      {
+        "name": "Whip",
+        "diceExpr": "5d6",
+        "damageType": "Slashing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Death Throes",
+        "description": "When the balor dies, it explodes, and each creature within 30 feet of it must make a DC 20 Dexterity saving throw, taking 70 (20d6) fire damage on a failed save, or half as much damage on a successful one. The explosion ignites flammable objects in that area that aren't being worn or carried, and…"
+      },
+      {
+        "name": "Fire Aura",
+        "description": "At the start of each of the balor's turns, each creature within 5 feet of it takes 10 (3d6) fire damage, and flammable objects in the aura that aren't being worn or carried ignite. A creature that touches the balor or hits it with a melee attack while within 5 feet of it takes 10 (3d6) fire damage."
+      },
+      {
+        "name": "Magic Resistance",
+        "description": "The balor has advantage on saving throws against spells and other magical effects."
+      },
+      {
+        "name": "Magic Weapons",
+        "description": "The balor's weapon attacks are magical."
+      },
+      {
+        "name": "Hardened Vitality",
+        "description": "Immune to Poison damage; cannot be poisoned."
+      },
+      {
+        "name": "Fireward",
+        "description": "Immune to Fire damage"
+      },
+      {
+        "name": "Cold-Hardened",
+        "description": "Takes half damage from Cold attacks"
+      },
+      {
+        "name": "Lightning-Hardened",
+        "description": "Takes half damage from Lightning attacks"
+      },
+      {
+        "name": "Mundane Ward",
+        "description": "Takes half damage from nonmagical weapons"
+      },
+      {
+        "name": "Legendary Trait",
+        "description": "Acts twice between each player's turn (bonus minor actions). Unshakeable 3/long rest (negate a failed save or a critical hit against it). [Extrapolated TR7 band — unplaytested.]"
+      }
+    ],
+    "soulCore": {
+      "type": "Infernal",
+      "dc": 19
+    },
+    "native": [
+      "The Lower Planes"
+    ],
+    "notes": "Legendary (TR 7), Fiend. D&D 5e SRD conversion."
+  },
+  {
+    "id": "bandit",
+    "slug": "bandit",
+    "name": "Bandit",
+    "category": "combatant",
+    "type": "Humanoid",
+    "threatTier": "Easy",
+    "tierRating": 1,
+    "hp": 16,
+    "dr": 1,
+    "speeds": [
+      {
+        "value": 30,
+        "unit": "ft",
+        "mode": "walk"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Scimitar",
+        "diceExpr": "1d4",
+        "damageType": "Slashing",
+        "note": ""
+      },
+      {
+        "name": "Light Crossbow",
+        "diceExpr": "1d4",
+        "damageType": "Piercing",
+        "note": ""
+      }
+    ],
+    "abilities": [],
+    "soulCore": null,
+    "native": [
+      "Settlements"
+    ],
+    "notes": "Easy (TR 1), Humanoid. D&D 5e SRD conversion."
+  },
+  {
+    "id": "bandit-captain",
+    "slug": "bandit-captain",
+    "name": "Bandit Captain",
+    "category": "combatant",
+    "type": "Humanoid",
+    "threatTier": "Tough",
+    "tierRating": 2,
+    "hp": 36,
+    "dr": 2,
+    "speeds": [
+      {
+        "value": 30,
+        "unit": "ft",
+        "mode": "walk"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Scimitar",
+        "diceExpr": "1d6+1",
+        "damageType": "Slashing",
+        "note": ""
+      },
+      {
+        "name": "Dagger",
+        "diceExpr": "1d4+2",
+        "damageType": "Piercing",
+        "note": ""
+      }
+    ],
+    "abilities": [],
+    "soulCore": null,
+    "native": [
+      "Settlements"
+    ],
+    "notes": "Tough (TR 2), Humanoid. D&D 5e SRD conversion."
+  },
+  {
+    "id": "barbed-devil",
+    "slug": "barbed-devil",
+    "name": "Barbed Devil",
+    "category": "combatant",
+    "type": "Fiend",
+    "threatTier": "Deadly",
+    "tierRating": 4,
+    "hp": 61,
+    "dr": 4,
+    "speeds": [
+      {
+        "value": 30,
+        "unit": "ft",
+        "mode": "walk"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Claw",
+        "diceExpr": "1d6+1",
+        "damageType": "Piercing",
+        "note": ""
+      },
+      {
+        "name": "Tail",
+        "diceExpr": "1d6+3",
+        "damageType": "Piercing",
+        "note": ""
+      },
+      {
+        "name": "Hurl Flame",
+        "diceExpr": "1d6+3",
+        "damageType": "Fire",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Barbed Hide",
+        "description": "At the start of each of its turns, the barbed devil deals 5 (1d10) piercing damage to any creature grappling it."
+      },
+      {
+        "name": "Devil's Sight",
+        "description": "Magical darkness doesn't impede the devil's darkvision."
+      },
+      {
+        "name": "Magic Resistance",
+        "description": "The devil has advantage on saving throws against spells and other magical effects."
+      },
+      {
+        "name": "Hardened Vitality",
+        "description": "Immune to Poison damage; cannot be poisoned."
+      },
+      {
+        "name": "Fireward",
+        "description": "Immune to Fire damage"
+      },
+      {
+        "name": "Cold-Hardened",
+        "description": "Takes half damage from Cold attacks"
+      },
+      {
+        "name": "Mundane Ward",
+        "description": "Takes half damage from nonmagical weapons"
+      }
+    ],
+    "soulCore": {
+      "type": "Infernal",
+      "dc": 16
+    },
+    "native": [
+      "The Lower Planes"
+    ],
+    "notes": "Deadly (TR 4), Fiend. D&D 5e SRD conversion."
+  },
+  {
+    "id": "basilisk",
+    "slug": "basilisk",
+    "name": "Basilisk",
+    "category": "combatant",
+    "type": "Monstrosity",
+    "threatTier": "Tough",
+    "tierRating": 3,
+    "hp": 29,
+    "dr": 3,
+    "speeds": [
+      {
+        "value": 20,
+        "unit": "ft",
+        "mode": "walk"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Bite",
+        "diceExpr": "4d6",
+        "damageType": "Piercing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Petrifying Gaze",
+        "description": "If a creature starts its turn within 30 ft. of the basilisk and the two of them can see each other, the basilisk can force the creature to make a DC 12 Constitution saving throw if the basilisk isn't incapacitated. On a failed save, the creature magically begins to turn to stone and is restrained.…"
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Wilderness"
+    ],
+    "notes": "Tough (TR 3), Monstrosity. D&D 5e SRD conversion."
+  },
+  {
+    "id": "bat",
+    "slug": "bat",
+    "name": "Bat",
+    "category": "combatant",
+    "type": "Beast",
+    "threatTier": "Easy",
+    "tierRating": 1,
+    "hp": 16,
+    "dr": 1,
+    "speeds": [
+      {
+        "value": 5,
+        "unit": "ft",
+        "mode": "walk"
+      },
+      {
+        "value": 30,
+        "unit": "ft",
+        "mode": "fly"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Bite",
+        "diceExpr": "1d6+2",
+        "damageType": "Piercing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Echolocation",
+        "description": "The bat can't use its blindsight while deafened."
+      },
+      {
+        "name": "Keen Hearing",
+        "description": "The bat has advantage on Wisdom (Perception) checks that rely on hearing."
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Wilderness"
+    ],
+    "notes": "Easy (TR 1), Beast. D&D 5e SRD conversion."
+  },
+  {
+    "id": "bearded-devil",
+    "slug": "bearded-devil",
+    "name": "Bearded Devil",
+    "category": "combatant",
+    "type": "Fiend",
+    "threatTier": "Tough",
+    "tierRating": 3,
+    "hp": 29,
+    "dr": 3,
+    "speeds": [
+      {
+        "value": 30,
+        "unit": "ft",
+        "mode": "walk"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Beard",
+        "diceExpr": "1d8+1",
+        "damageType": "Piercing",
+        "note": ""
+      },
+      {
+        "name": "Glaive",
+        "diceExpr": "1d10+2",
+        "damageType": "Slashing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Devil's Sight",
+        "description": "Magical darkness doesn't impede the devil's darkvision."
+      },
+      {
+        "name": "Magic Resistance",
+        "description": "The devil has advantage on saving throws against spells and other magical effects."
+      },
+      {
+        "name": "Steadfast",
+        "description": "The devil can't be frightened while it can see an allied creature within 30 feet of it."
+      },
+      {
+        "name": "Hardened Vitality",
+        "description": "Immune to Poison damage; cannot be poisoned."
+      },
+      {
+        "name": "Fireward",
+        "description": "Immune to Fire damage"
+      },
+      {
+        "name": "Cold-Hardened",
+        "description": "Takes half damage from Cold attacks"
+      },
+      {
+        "name": "Mundane Ward",
+        "description": "Takes half damage from nonmagical weapons"
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "The Lower Planes"
+    ],
+    "notes": "Tough (TR 3), Fiend. D&D 5e SRD conversion."
+  },
+  {
+    "id": "behir",
+    "slug": "behir",
+    "name": "Behir",
+    "category": "combatant",
+    "type": "Monstrosity",
+    "threatTier": "Legendary",
+    "tierRating": 6,
+    "hp": 92,
+    "dr": 6,
+    "speeds": [
+      {
+        "value": 50,
+        "unit": "ft",
+        "mode": "walk"
+      },
+      {
+        "value": 40,
+        "unit": "ft",
+        "mode": "climb"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Bite",
+        "diceExpr": "2d10+2",
+        "damageType": "Piercing",
+        "note": ""
+      },
+      {
+        "name": "Constrict",
+        "diceExpr": "4d10",
+        "damageType": "Bludgeoning",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Lightning Breath",
+        "description": "The behir exhales a line of lightning that is 20 ft. long and 5 ft. wide. Each creature in that line must make a DC 16 Dexterity saving throw, taking 66 (12d10) lightning damage on a failed save, or half as much damage on a successful one. (Once per encounter.)"
+      },
+      {
+        "name": "Lightningward",
+        "description": "Immune to Lightning damage"
+      },
+      {
+        "name": "Legendary Trait",
+        "description": "Acts twice between each player's turn (bonus minor actions). Unshakeable 3/long rest (negate a failed save or a critical hit against it). [Extrapolated TR6 band — unplaytested.]"
+      }
+    ],
+    "soulCore": {
+      "type": "Naturebound",
+      "dc": 18
+    },
+    "native": [
+      "Wilderness"
+    ],
+    "notes": "Legendary (TR 6), Monstrosity. D&D 5e SRD conversion."
+  },
+  {
+    "id": "berserker",
+    "slug": "berserker",
+    "name": "Berserker",
+    "category": "combatant",
+    "type": "Humanoid",
+    "threatTier": "Tough",
+    "tierRating": 2,
+    "hp": 37,
+    "dr": 2,
+    "speeds": [
+      {
+        "value": 30,
+        "unit": "ft",
+        "mode": "walk"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Greataxe",
+        "diceExpr": "1d12+2",
+        "damageType": "Slashing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Reckless",
+        "description": "At the start of its turn, the berserker can gain advantage on all melee weapon attack rolls during that turn, but attack rolls against it have advantage until the start of its next turn."
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Settlements"
+    ],
+    "notes": "Tough (TR 2), Humanoid. D&D 5e SRD conversion."
+  },
+  {
+    "id": "black-bear",
+    "slug": "black-bear",
+    "name": "Black Bear",
+    "category": "combatant",
+    "type": "Beast",
+    "threatTier": "Easy",
+    "tierRating": 1,
+    "hp": 16,
+    "dr": 1,
+    "speeds": [
+      {
+        "value": 40,
+        "unit": "ft",
+        "mode": "walk"
+      },
+      {
+        "value": 30,
+        "unit": "ft",
+        "mode": "climb"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Bite",
+        "diceExpr": "1d4",
+        "damageType": "Piercing",
+        "note": ""
+      },
+      {
+        "name": "Claws",
+        "diceExpr": "1d4",
+        "damageType": "Slashing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Keen Smell",
+        "description": "The bear has advantage on Wisdom (Perception) checks that rely on smell."
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Wilderness"
+    ],
+    "notes": "Easy (TR 1), Beast. D&D 5e SRD conversion."
+  },
+  {
+    "id": "black-dragon-wyrmling",
+    "slug": "black-dragon-wyrmling",
+    "name": "Black Dragon Wyrmling",
+    "category": "combatant",
+    "type": "Dragon",
+    "threatTier": "Tough",
+    "tierRating": 2,
+    "hp": 18,
+    "dr": 3,
+    "speeds": [
+      {
+        "value": 30,
+        "unit": "ft",
+        "mode": "walk"
+      },
+      {
+        "value": 60,
+        "unit": "ft",
+        "mode": "fly"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Bite",
+        "diceExpr": "2d10",
+        "damageType": "Piercing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Amphibious",
+        "description": "The dragon can breathe air and water."
+      },
+      {
+        "name": "Acid Breath",
+        "description": "The dragon exhales acid in a 15-foot line that is 5 feet wide. Each creature in that line must make a DC 11 Dexterity saving throw, taking 22 (5d8) acid damage on a failed save, or half as much damage on a successful one. (Once per encounter.)"
+      },
+      {
+        "name": "Acidward",
+        "description": "Immune to Acid damage"
+      }
+    ],
+    "soulCore": {
+      "type": "Caustic",
+      "dc": 14
+    },
+    "native": [
+      "Mountains"
+    ],
+    "notes": "Tough (TR 2), Dragon. D&D 5e SRD conversion."
+  },
+  {
+    "id": "black-pudding",
+    "slug": "black-pudding",
+    "name": "Black Pudding",
+    "category": "combatant",
+    "type": "Ooze",
+    "threatTier": "Tough",
+    "tierRating": 3,
+    "hp": 47,
+    "dr": 3,
+    "speeds": [
+      {
+        "value": 20,
+        "unit": "ft",
+        "mode": "walk"
+      },
+      {
+        "value": 20,
+        "unit": "ft",
+        "mode": "climb"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Pseudopod",
+        "diceExpr": "4d6",
+        "damageType": "Bludgeoning",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Amorphous",
+        "description": "The pudding can move through a space as narrow as 1 inch wide without squeezing."
+      },
+      {
+        "name": "Corrosive Form",
+        "description": "A creature that touches the pudding or hits it with a melee attack while within 5 feet of it takes 4 (1d8) acid damage. Any nonmagical weapon made of metal or wood that hits the pudding corrodes. After dealing damage, the weapon takes a permanent and cumulative -1 penalty to damage rolls. If its…"
+      },
+      {
+        "name": "Spider Climb",
+        "description": "The pudding can climb difficult surfaces, including upside down on ceilings, without needing to make an ability check."
+      },
+      {
+        "name": "Acidward",
+        "description": "Immune to Acid damage"
+      },
+      {
+        "name": "Coldward",
+        "description": "Immune to Cold damage"
+      },
+      {
+        "name": "Lightningward",
+        "description": "Immune to Lightning damage"
+      },
+      {
+        "name": "Slashingward",
+        "description": "Immune to Slashing damage"
+      },
+      {
+        "name": "Steadfast Form",
+        "description": "Cannot be blinded, charmed, exhausted, frightened, prone."
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Caverns"
+    ],
+    "notes": "Tough (TR 3), Ooze. D&D 5e SRD conversion."
+  },
+  {
+    "id": "blink-dog",
+    "slug": "blink-dog",
+    "name": "Blink Dog",
+    "category": "combatant",
+    "type": "Fey",
+    "threatTier": "Easy",
+    "tierRating": 1,
+    "hp": 16,
+    "dr": 2,
+    "speeds": [
+      {
+        "value": 40,
+        "unit": "ft",
+        "mode": "walk"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Bite",
+        "diceExpr": "1d6+2",
+        "damageType": "Piercing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Keen Hearing and Smell",
+        "description": "The dog has advantage on Wisdom (Perception) checks that rely on hearing or smell."
+      },
+      {
+        "name": "Teleport",
+        "description": "The dog magically teleports, along with any equipment it is wearing or carrying, up to 40 ft. to an unoccupied space it can see. Before or after teleporting, the dog can make one bite attack. (Once per encounter.)"
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Forests"
+    ],
+    "notes": "Easy (TR 1), Fey. D&D 5e SRD conversion."
+  },
+  {
+    "id": "blood-hawk",
+    "slug": "blood-hawk",
+    "name": "Blood Hawk",
+    "category": "combatant",
+    "type": "Beast",
+    "threatTier": "Easy",
+    "tierRating": 1,
+    "hp": 16,
+    "dr": 1,
+    "speeds": [
+      {
+        "value": 10,
+        "unit": "ft",
+        "mode": "walk"
+      },
+      {
+        "value": 60,
+        "unit": "ft",
+        "mode": "fly"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Beak",
+        "diceExpr": "1d4+2",
+        "damageType": "Piercing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Keen Sight",
+        "description": "The hawk has advantage on Wisdom (Perception) checks that rely on sight."
+      },
+      {
+        "name": "Pack Tactics",
+        "description": "The hawk has advantage on an attack roll against a creature if at least one of the hawk's allies is within 5 ft. of the creature and the ally isn't incapacitated."
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Wilderness"
+    ],
+    "notes": "Easy (TR 1), Beast. D&D 5e SRD conversion."
+  },
+  {
+    "id": "blue-dragon-wyrmling",
+    "slug": "blue-dragon-wyrmling",
+    "name": "Blue Dragon Wyrmling",
+    "category": "combatant",
+    "type": "Dragon",
+    "threatTier": "Tough",
+    "tierRating": 3,
+    "hp": 29,
+    "dr": 4,
+    "speeds": [
+      {
+        "value": 30,
+        "unit": "ft",
+        "mode": "walk"
+      },
+      {
+        "value": 60,
+        "unit": "ft",
+        "mode": "fly"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Bite",
+        "diceExpr": "2d10+2",
+        "damageType": "Piercing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Lightning Breath",
+        "description": "The dragon exhales lightning in a 30-foot line that is 5 feet wide. Each creature in that line must make a DC 12 Dexterity saving throw, taking 22 (4d10) lightning damage on a failed save, or half as much damage on a successful one. (Once per encounter.)"
+      },
+      {
+        "name": "Lightningward",
+        "description": "Immune to Lightning damage"
+      }
+    ],
+    "soulCore": {
+      "type": "Storm",
+      "dc": 15
+    },
+    "native": [
+      "Mountains"
+    ],
+    "notes": "Tough (TR 3), Dragon. D&D 5e SRD conversion."
+  },
+  {
+    "id": "boar",
+    "slug": "boar",
+    "name": "Boar",
+    "category": "combatant",
+    "type": "Beast",
+    "threatTier": "Easy",
+    "tierRating": 1,
+    "hp": 16,
+    "dr": 1,
+    "speeds": [
+      {
+        "value": 40,
+        "unit": "ft",
+        "mode": "walk"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Tusk",
+        "diceExpr": "1d6+2",
+        "damageType": "Slashing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Charge",
+        "description": "If the boar moves at least 20 ft. straight toward a target and then hits it with a tusk attack on the same turn, the target takes an extra 3 (1d6) slashing damage. If the target is a creature, it must succeed on a DC 11 Strength saving throw or be knocked prone."
+      },
+      {
+        "name": "Relentless",
+        "description": "If the boar takes 7 damage or less that would reduce it to 0 hit points, it is reduced to 1 hit point instead."
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Wilderness"
+    ],
+    "notes": "Easy (TR 1), Beast. D&D 5e SRD conversion."
+  },
+  {
+    "id": "bone-devil",
+    "slug": "bone-devil",
+    "name": "Bone Devil",
+    "category": "combatant",
+    "type": "Fiend",
+    "threatTier": "Deadly",
+    "tierRating": 5,
+    "hp": 70,
+    "dr": 5,
+    "speeds": [
+      {
+        "value": 40,
+        "unit": "ft",
+        "mode": "walk"
+      },
+      {
+        "value": 40,
+        "unit": "ft",
+        "mode": "fly"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Claw",
+        "diceExpr": "1d8+4",
+        "damageType": "Slashing",
+        "note": ""
+      },
+      {
+        "name": "Sting",
+        "diceExpr": "4d8",
+        "damageType": "Piercing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Devil's Sight",
+        "description": "Magical darkness doesn't impede the devil's darkvision."
+      },
+      {
+        "name": "Magic Resistance",
+        "description": "The devil has advantage on saving throws against spells and other magical effects."
+      },
+      {
+        "name": "Hardened Vitality",
+        "description": "Immune to Poison damage; cannot be poisoned."
+      },
+      {
+        "name": "Fireward",
+        "description": "Immune to Fire damage"
+      },
+      {
+        "name": "Cold-Hardened",
+        "description": "Takes half damage from Cold attacks"
+      },
+      {
+        "name": "Mundane Ward",
+        "description": "Takes half damage from nonmagical weapons"
+      }
+    ],
+    "soulCore": {
+      "type": "Infernal",
+      "dc": 17
+    },
+    "native": [
+      "The Lower Planes"
+    ],
+    "notes": "Deadly (TR 5), Fiend. D&D 5e SRD conversion."
+  },
+  {
+    "id": "brass-dragon-wyrmling",
+    "slug": "brass-dragon-wyrmling",
+    "name": "Brass Dragon Wyrmling",
+    "category": "combatant",
+    "type": "Dragon",
+    "threatTier": "Tough",
+    "tierRating": 2,
+    "hp": 16,
+    "dr": 3,
+    "speeds": [
+      {
+        "value": 30,
+        "unit": "ft",
+        "mode": "walk"
+      },
+      {
+        "value": 60,
+        "unit": "ft",
+        "mode": "fly"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Bite",
+        "diceExpr": "2d10",
+        "damageType": "Piercing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Breath Weapons",
+        "description": "The dragon uses one of the following breath weapons. Fire Breath. The dragon exhales fire in an 20-foot line that is 5 feet wide. Each creature in that line must make a DC 11 Dexterity saving throw, taking 14 (4d6) fire damage on a failed… (Once per encounter.)"
+      },
+      {
+        "name": "Fireward",
+        "description": "Immune to Fire damage"
+      }
+    ],
+    "soulCore": {
+      "type": "Infernal",
+      "dc": 14
+    },
+    "native": [
+      "Mountains"
+    ],
+    "notes": "Tough (TR 2), Dragon. D&D 5e SRD conversion."
+  },
+  {
+    "id": "bronze-dragon-wyrmling",
+    "slug": "bronze-dragon-wyrmling",
+    "name": "Bronze Dragon Wyrmling",
+    "category": "combatant",
+    "type": "Dragon",
+    "threatTier": "Tough",
+    "tierRating": 2,
+    "hp": 18,
+    "dr": 3,
+    "speeds": [
+      {
+        "value": 30,
+        "unit": "ft",
+        "mode": "walk"
+      },
+      {
+        "value": 60,
+        "unit": "ft",
+        "mode": "fly"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Bite",
+        "diceExpr": "2d10",
+        "damageType": "Piercing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Amphibious",
+        "description": "The dragon can breathe air and water."
+      },
+      {
+        "name": "Breath Weapons",
+        "description": "The dragon uses one of the following breath weapons. Lightning Breath. The dragon exhales lightning in a 40-foot line that is 5 feet wide. Each creature in that line must make a DC 12 Dexterity saving throw, taking 16 (3d10) lightning… (Once per encounter.)"
+      },
+      {
+        "name": "Lightningward",
+        "description": "Immune to Lightning damage"
+      }
+    ],
+    "soulCore": {
+      "type": "Storm",
+      "dc": 14
+    },
+    "native": [
+      "Mountains"
+    ],
+    "notes": "Tough (TR 2), Dragon. D&D 5e SRD conversion."
+  },
+  {
+    "id": "brown-bear",
+    "slug": "brown-bear",
+    "name": "Brown Bear",
+    "category": "combatant",
+    "type": "Beast",
+    "threatTier": "Tough",
+    "tierRating": 2,
+    "hp": 19,
+    "dr": 2,
+    "speeds": [
+      {
+        "value": 40,
+        "unit": "ft",
+        "mode": "walk"
+      },
+      {
+        "value": 30,
+        "unit": "ft",
+        "mode": "climb"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Bite",
+        "diceExpr": "1d6",
+        "damageType": "Piercing",
+        "note": ""
+      },
+      {
+        "name": "Claws",
+        "diceExpr": "1d6+1",
+        "damageType": "Slashing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Keen Smell",
+        "description": "The bear has advantage on Wisdom (Perception) checks that rely on smell."
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Wilderness"
+    ],
+    "notes": "Tough (TR 2), Beast. D&D 5e SRD conversion."
+  },
+  {
+    "id": "bugbear",
+    "slug": "bugbear",
+    "name": "Bugbear",
+    "category": "combatant",
+    "type": "Humanoid",
+    "threatTier": "Tough",
+    "tierRating": 2,
+    "hp": 16,
+    "dr": 3,
+    "speeds": [
+      {
+        "value": 30,
+        "unit": "ft",
+        "mode": "walk"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Morningstar",
+        "diceExpr": "1d8",
+        "damageType": "Piercing",
+        "note": ""
+      },
+      {
+        "name": "Javelin",
+        "diceExpr": "1d6",
+        "damageType": "Piercing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Brute",
+        "description": "A melee weapon deals one extra die of its damage when the bugbear hits with it (included in the attack)."
+      },
+      {
+        "name": "Surprise Attack",
+        "description": "If the bugbear surprises a creature and hits it with an attack during the first round of combat, the target takes an extra 7 (2d6) damage from the attack."
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Settlements"
+    ],
+    "notes": "Tough (TR 2), Humanoid. D&D 5e SRD conversion."
+  },
+  {
+    "id": "bulette",
+    "slug": "bulette",
+    "name": "Bulette",
+    "category": "combatant",
+    "type": "Monstrosity",
+    "threatTier": "Deadly",
+    "tierRating": 4,
+    "hp": 52,
+    "dr": 4,
+    "speeds": [
+      {
+        "value": 40,
+        "unit": "ft",
+        "mode": "walk"
+      },
+      {
+        "value": 40,
+        "unit": "ft",
+        "mode": "burrow"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Bite",
+        "diceExpr": "3d12",
+        "damageType": "Piercing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Standing Leap",
+        "description": "The bulette's long jump is up to 30 ft. and its high jump is up to 15 ft., with or without a running start."
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Wilderness"
+    ],
+    "notes": "Deadly (TR 4), Monstrosity. D&D 5e SRD conversion."
+  },
+  {
+    "id": "camel",
+    "slug": "camel",
+    "name": "Camel",
+    "category": "combatant",
+    "type": "Beast",
+    "threatTier": "Easy",
+    "tierRating": 1,
+    "hp": 16,
+    "dr": 1,
+    "speeds": [
+      {
+        "value": 50,
+        "unit": "ft",
+        "mode": "walk"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Bite",
+        "diceExpr": "1d4+2",
+        "damageType": "Bludgeoning",
+        "note": ""
+      }
+    ],
+    "abilities": [],
+    "soulCore": null,
+    "native": [
+      "Wilderness"
+    ],
+    "notes": "Easy (TR 1), Beast. D&D 5e SRD conversion."
+  },
+  {
+    "id": "cat",
+    "slug": "cat",
+    "name": "Cat",
+    "category": "combatant",
+    "type": "Beast",
+    "threatTier": "Easy",
+    "tierRating": 1,
+    "hp": 16,
+    "dr": 1,
+    "speeds": [
+      {
+        "value": 40,
+        "unit": "ft",
+        "mode": "walk"
+      },
+      {
+        "value": 30,
+        "unit": "ft",
+        "mode": "climb"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Claws",
+        "diceExpr": "1d6+2",
+        "damageType": "Slashing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Keen Smell",
+        "description": "The cat has advantage on Wisdom (Perception) checks that rely on smell."
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Wilderness"
+    ],
+    "notes": "Easy (TR 1), Beast. D&D 5e SRD conversion."
+  },
+  {
+    "id": "centaur",
+    "slug": "centaur",
+    "name": "Centaur",
+    "category": "combatant",
+    "type": "Monstrosity",
+    "threatTier": "Tough",
+    "tierRating": 2,
+    "hp": 25,
+    "dr": 2,
+    "speeds": [
+      {
+        "value": 50,
+        "unit": "ft",
+        "mode": "walk"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Pike",
+        "diceExpr": "1d4",
+        "damageType": "Piercing",
+        "note": ""
+      },
+      {
+        "name": "Hooves",
+        "diceExpr": "1d6",
+        "damageType": "Bludgeoning",
+        "note": ""
+      },
+      {
+        "name": "Longbow",
+        "diceExpr": "1d4",
+        "damageType": "Piercing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Charge",
+        "description": "If the centaur moves at least 30 ft. straight toward a target and then hits it with a pike attack on the same turn, the target takes an extra 10 (3d6) piercing damage."
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Wilderness"
+    ],
+    "notes": "Tough (TR 2), Monstrosity. D&D 5e SRD conversion."
+  },
+  {
+    "id": "chain-devil",
+    "slug": "chain-devil",
+    "name": "Chain Devil",
+    "category": "combatant",
+    "type": "Fiend",
+    "threatTier": "Deadly",
+    "tierRating": 5,
+    "hp": 47,
+    "dr": 5,
+    "speeds": [
+      {
+        "value": 30,
+        "unit": "ft",
+        "mode": "walk"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Chain",
+        "diceExpr": "8d6",
+        "damageType": "Slashing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Devil's Sight",
+        "description": "Magical darkness doesn't impede the devil's darkvision."
+      },
+      {
+        "name": "Magic Resistance",
+        "description": "The devil has advantage on saving throws against spells and other magical effects."
+      },
+      {
+        "name": "Animate Chains",
+        "description": "Up to four chains the devil can see within 60 feet of it magically sprout razor-edged barbs and animate under the devil's control, provided that the chains aren't being worn or carried. Each animated chain is an object with AC 20, 20 hit… (Once per encounter.)"
+      },
+      {
+        "name": "Hardened Vitality",
+        "description": "Immune to Poison damage; cannot be poisoned."
+      },
+      {
+        "name": "Fireward",
+        "description": "Immune to Fire damage"
+      },
+      {
+        "name": "Cold-Hardened",
+        "description": "Takes half damage from Cold attacks"
+      },
+      {
+        "name": "Mundane Ward",
+        "description": "Takes half damage from nonmagical weapons"
+      }
+    ],
+    "soulCore": {
+      "type": "Infernal",
+      "dc": 17
+    },
+    "native": [
+      "The Lower Planes"
+    ],
+    "notes": "Deadly (TR 5), Fiend. D&D 5e SRD conversion."
+  },
+  {
+    "id": "chimera",
+    "slug": "chimera",
+    "name": "Chimera",
+    "category": "combatant",
+    "type": "Monstrosity",
+    "threatTier": "Deadly",
+    "tierRating": 4,
+    "hp": 63,
+    "dr": 4,
+    "speeds": [
+      {
+        "value": 30,
+        "unit": "ft",
+        "mode": "walk"
+      },
+      {
+        "value": 60,
+        "unit": "ft",
+        "mode": "fly"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Bite",
+        "diceExpr": "1d6+3",
+        "damageType": "Piercing",
+        "note": ""
+      },
+      {
+        "name": "Horns",
+        "diceExpr": "1d12",
+        "damageType": "Bludgeoning",
+        "note": ""
+      },
+      {
+        "name": "Claws",
+        "diceExpr": "1d6+3",
+        "damageType": "Slashing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Fire Breath",
+        "description": "The dragon head exhales fire in a 15-foot cone. Each creature in that area must make a DC 15 Dexterity saving throw, taking 31 (7d8) fire damage on a failed save, or half as much damage on a successful one. (Once per encounter.)"
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Wilderness"
+    ],
+    "notes": "Deadly (TR 4), Monstrosity. D&D 5e SRD conversion."
+  },
+  {
+    "id": "chuul",
+    "slug": "chuul",
+    "name": "Chuul",
+    "category": "combatant",
+    "type": "Aberration",
+    "threatTier": "Tough",
+    "tierRating": 3,
+    "hp": 51,
+    "dr": 3,
+    "speeds": [
+      {
+        "value": 30,
+        "unit": "ft",
+        "mode": "walk"
+      },
+      {
+        "value": 30,
+        "unit": "ft",
+        "mode": "swim"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Pincer",
+        "diceExpr": "4d6",
+        "damageType": "Bludgeoning",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Amphibious",
+        "description": "The chuul can breathe air and water."
+      },
+      {
+        "name": "Sense Magic",
+        "description": "The chuul senses magic within 120 feet of it at will. This trait otherwise works like the detect magic spell but isn't itself magical."
+      },
+      {
+        "name": "Tentacles",
+        "description": "One creature grappled by the chuul must succeed on a DC 13 Constitution saving throw or be poisoned for 1 minute. Until this poison ends, the target is paralyzed. The target can repeat the saving throw at the end of each of its turns,… (Once per encounter.)"
+      },
+      {
+        "name": "Hardened Vitality",
+        "description": "Immune to Poison damage; cannot be poisoned."
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "The Underdark"
+    ],
+    "notes": "Tough (TR 3), Aberration. D&D 5e SRD conversion."
+  },
+  {
+    "id": "clay-golem",
+    "slug": "clay-golem",
+    "name": "Clay Golem",
+    "category": "combatant",
+    "type": "Construct",
+    "threatTier": "Deadly",
+    "tierRating": 5,
+    "hp": 70,
+    "dr": 5,
+    "speeds": [
+      {
+        "value": 20,
+        "unit": "ft",
+        "mode": "walk"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Slam",
+        "diceExpr": "5d10",
+        "damageType": "Bludgeoning",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Acid Absorption",
+        "description": "Whenever the golem is subjected to acid damage, it takes no damage and instead regains a number of hit points equal to the acid damage dealt."
+      },
+      {
+        "name": "Berserk",
+        "description": "Whenever the golem starts its turn with 60 hit points or fewer, roll a d6. On a 6, the golem goes berserk. On each of its turns while berserk, the golem attacks the nearest creature it can see. If no creature is near enough to move to and attack, the golem attacks an object, with preference for an…"
+      },
+      {
+        "name": "Immutable Form",
+        "description": "The golem is immune to any spell or effect that would alter its form."
+      },
+      {
+        "name": "Magic Resistance",
+        "description": "The golem has advantage on saving throws against spells and other magical effects."
+      },
+      {
+        "name": "Magic Weapons",
+        "description": "The golem's weapon attacks are magical."
+      },
+      {
+        "name": "Haste",
+        "description": "Until the end of its next turn, the golem magically gains a +2 bonus to its AC, has advantage on Dexterity saving throws, and can use its slam attack as a bonus action. (Once per encounter.)"
+      },
+      {
+        "name": "Lifeless Frame",
+        "description": "Immune to Poison damage; cannot be exhausted or poisoned."
+      },
+      {
+        "name": "Acidward",
+        "description": "Immune to Acid damage"
+      },
+      {
+        "name": "Psychicward",
+        "description": "Immune to Psychic damage"
+      },
+      {
+        "name": "Spectral Resilience",
+        "description": "Immune to nonmagical weapon damage"
+      },
+      {
+        "name": "Steadfast Form",
+        "description": "Cannot be charmed, frightened, paralyzed, petrified."
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Ruins"
+    ],
+    "notes": "Deadly (TR 5), Construct. D&D 5e SRD conversion."
+  },
+  {
+    "id": "cloaker",
+    "slug": "cloaker",
+    "name": "Cloaker",
+    "category": "combatant",
+    "type": "Aberration",
+    "threatTier": "Deadly",
+    "tierRating": 5,
+    "hp": 43,
+    "dr": 5,
+    "speeds": [
+      {
+        "value": 10,
+        "unit": "ft",
+        "mode": "walk"
+      },
+      {
+        "value": 40,
+        "unit": "ft",
+        "mode": "fly"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Bite",
+        "diceExpr": "4d6+1",
+        "damageType": "Piercing",
+        "note": ""
+      },
+      {
+        "name": "Tail",
+        "diceExpr": "3d8",
+        "damageType": "Slashing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Damage Transfer",
+        "description": "While attached to a creature, the cloaker takes only half the damage dealt to it (rounded down). and that creature takes the other half."
+      },
+      {
+        "name": "False Appearance",
+        "description": "While the cloaker remains motionless without its underside exposed, it is indistinguishable from a dark leather cloak."
+      },
+      {
+        "name": "Light Sensitivity",
+        "description": "While in bright light, the cloaker has disadvantage on attack rolls and Wisdom (Perception) checks that rely on sight."
+      },
+      {
+        "name": "Moan",
+        "description": "Each creature within 60 feet of the cloaker that can hear its moan and that isn't an aberration must succeed on a DC 13 Wisdom saving throw or become frightened until the end of the cloaker's next turn. If a creature's saving throw is… (Once per encounter.)"
+      },
+      {
+        "name": "Phantasms",
+        "description": "The cloaker magically creates three illusory duplicates of itself if it isn't in bright light. The duplicates move with it and mimic its actions, shifting position so as to make it impossible to track which cloaker is the real one. If the… (Once per encounter.)"
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "The Underdark"
+    ],
+    "notes": "Deadly (TR 5), Aberration. D&D 5e SRD conversion."
+  },
+  {
+    "id": "cloud-giant",
+    "slug": "cloud-giant",
+    "name": "Cloud Giant",
+    "category": "combatant",
+    "type": "Giant",
+    "threatTier": "Deadly",
+    "tierRating": 5,
+    "hp": 70,
+    "dr": 5,
+    "speeds": [
+      {
+        "value": 40,
+        "unit": "ft",
+        "mode": "walk"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Morningstar",
+        "diceExpr": "6d8",
+        "damageType": "Piercing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Keen Smell",
+        "description": "The giant has advantage on Wisdom (Perception) checks that rely on smell."
+      },
+      {
+        "name": "Innate Spellcasting",
+        "description": "The giant's innate spellcasting ability is Charisma. (Innate magic — see notes.)"
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Mountains"
+    ],
+    "notes": "Deadly (TR 5), Giant. D&D 5e SRD conversion."
+  },
+  {
+    "id": "cockatrice",
+    "slug": "cockatrice",
+    "name": "Cockatrice",
+    "category": "combatant",
+    "type": "Monstrosity",
+    "threatTier": "Easy",
+    "tierRating": 1,
+    "hp": 16,
+    "dr": 1,
+    "speeds": [
+      {
+        "value": 20,
+        "unit": "ft",
+        "mode": "walk"
+      },
+      {
+        "value": 40,
+        "unit": "ft",
+        "mode": "fly"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Bite",
+        "diceExpr": "1d4+2",
+        "damageType": "Piercing",
+        "note": ""
+      }
+    ],
+    "abilities": [],
+    "soulCore": null,
+    "native": [
+      "Wilderness"
+    ],
+    "notes": "Easy (TR 1), Monstrosity. D&D 5e SRD conversion."
+  },
+  {
+    "id": "commoner",
+    "slug": "commoner",
+    "name": "Commoner",
+    "category": "combatant",
+    "type": "Humanoid",
+    "threatTier": "Easy",
+    "tierRating": 1,
+    "hp": 16,
+    "dr": 1,
+    "speeds": [
+      {
+        "value": 30,
+        "unit": "ft",
+        "mode": "walk"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Club",
+        "diceExpr": "1d4+2",
+        "damageType": "Bludgeoning",
+        "note": ""
+      }
+    ],
+    "abilities": [],
+    "soulCore": null,
+    "native": [
+      "Settlements"
+    ],
+    "notes": "Easy (TR 1), Humanoid. D&D 5e SRD conversion."
+  },
+  {
+    "id": "constrictor-snake",
+    "slug": "constrictor-snake",
+    "name": "Constrictor Snake",
+    "category": "combatant",
+    "type": "Beast",
+    "threatTier": "Easy",
+    "tierRating": 1,
+    "hp": 16,
+    "dr": 1,
+    "speeds": [
+      {
+        "value": 30,
+        "unit": "ft",
+        "mode": "walk"
+      },
+      {
+        "value": 30,
+        "unit": "ft",
+        "mode": "swim"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Bite",
+        "diceExpr": "1d4",
+        "damageType": "Piercing",
+        "note": ""
+      },
+      {
+        "name": "Constrict",
+        "diceExpr": "1d4",
+        "damageType": "Bludgeoning",
+        "note": ""
+      }
+    ],
+    "abilities": [],
+    "soulCore": null,
+    "native": [
+      "Wilderness"
+    ],
+    "notes": "Easy (TR 1), Beast. D&D 5e SRD conversion."
+  },
+  {
+    "id": "copper-dragon-wyrmling",
+    "slug": "copper-dragon-wyrmling",
+    "name": "Copper Dragon Wyrmling",
+    "category": "combatant",
+    "type": "Dragon",
+    "threatTier": "Tough",
+    "tierRating": 2,
+    "hp": 16,
+    "dr": 3,
+    "speeds": [
+      {
+        "value": 30,
+        "unit": "ft",
+        "mode": "walk"
+      },
+      {
+        "value": 60,
+        "unit": "ft",
+        "mode": "fly"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Bite",
+        "diceExpr": "2d10",
+        "damageType": "Piercing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Breath Weapons",
+        "description": "The dragon uses one of the following breath weapons. Acid Breath. The dragon exhales acid in an 20-foot line that is 5 feet wide. Each creature in that line must make a DC 11 Dexterity saving throw, taking 18 (4d8) acid damage on a failed… (Once per encounter.)"
+      },
+      {
+        "name": "Acidward",
+        "description": "Immune to Acid damage"
+      }
+    ],
+    "soulCore": {
+      "type": "Caustic",
+      "dc": 14
+    },
+    "native": [
+      "Mountains"
+    ],
+    "notes": "Tough (TR 2), Dragon. D&D 5e SRD conversion."
+  },
+  {
+    "id": "couatl",
+    "slug": "couatl",
+    "name": "Couatl",
+    "category": "combatant",
+    "type": "Celestial",
+    "threatTier": "Tough",
+    "tierRating": 3,
+    "hp": 53,
+    "dr": 4,
+    "speeds": [
+      {
+        "value": 30,
+        "unit": "ft",
+        "mode": "walk"
+      },
+      {
+        "value": 90,
+        "unit": "ft",
+        "mode": "fly"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Bite",
+        "diceExpr": "1d6+3",
+        "damageType": "Piercing",
+        "note": ""
+      },
+      {
+        "name": "Constrict",
+        "diceExpr": "1d6+3",
+        "damageType": "Bludgeoning",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Innate Spellcasting",
+        "description": "The couatl's spellcasting ability is Charisma (spell save DC 14). (Innate magic — see notes.)"
+      },
+      {
+        "name": "Magic Weapons",
+        "description": "The couatl's weapon attacks are magical."
+      },
+      {
+        "name": "Shielded Mind",
+        "description": "The couatl is immune to scrying and to any effect that would sense its emotions, read its thoughts, or detect its location."
+      },
+      {
+        "name": "Psychicward",
+        "description": "Immune to Psychic damage"
+      },
+      {
+        "name": "Spectral Resilience",
+        "description": "Immune to nonmagical weapon damage"
+      },
+      {
+        "name": "Radiant-Hardened",
+        "description": "Takes half damage from Radiant attacks"
+      }
+    ],
+    "soulCore": {
+      "type": "Radiant",
+      "dc": 15
+    },
+    "native": [
+      "The Upper Planes"
+    ],
+    "notes": "Tough (TR 3), Celestial. D&D 5e SRD conversion."
+  },
+  {
+    "id": "crab",
+    "slug": "crab",
+    "name": "Crab",
+    "category": "combatant",
+    "type": "Beast",
+    "threatTier": "Easy",
+    "tierRating": 1,
+    "hp": 16,
+    "dr": 1,
+    "speeds": [
+      {
+        "value": 20,
+        "unit": "ft",
+        "mode": "walk"
+      },
+      {
+        "value": 20,
+        "unit": "ft",
+        "mode": "swim"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Claw",
+        "diceExpr": "1d6+2",
+        "damageType": "Bludgeoning",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Amphibious",
+        "description": "The crab can breathe air and water."
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Wilderness"
+    ],
+    "notes": "Easy (TR 1), Beast. D&D 5e SRD conversion."
+  },
+  {
+    "id": "crocodile",
+    "slug": "crocodile",
+    "name": "Crocodile",
+    "category": "combatant",
+    "type": "Beast",
+    "threatTier": "Easy",
+    "tierRating": 1,
+    "hp": 16,
+    "dr": 1,
+    "speeds": [
+      {
+        "value": 20,
+        "unit": "ft",
+        "mode": "walk"
+      },
+      {
+        "value": 20,
+        "unit": "ft",
+        "mode": "swim"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Bite",
+        "diceExpr": "1d10",
+        "damageType": "Piercing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Hold Breath",
+        "description": "The crocodile can hold its breath for 15 minutes."
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Wilderness"
+    ],
+    "notes": "Easy (TR 1), Beast. D&D 5e SRD conversion."
+  },
+  {
+    "id": "cult-fanatic",
+    "slug": "cult-fanatic",
+    "name": "Cult Fanatic",
+    "category": "combatant",
+    "type": "Humanoid",
+    "threatTier": "Tough",
+    "tierRating": 2,
+    "hp": 16,
+    "dr": 2,
+    "speeds": [
+      {
+        "value": 30,
+        "unit": "ft",
+        "mode": "walk"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Dagger",
+        "diceExpr": "3d4+1",
+        "damageType": "Piercing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Dark Devotion",
+        "description": "The fanatic has advantage on saving throws against being charmed or frightened."
+      },
+      {
+        "name": "Spellcasting",
+        "description": "The fanatic is a 4th-level spellcaster. (Innate magic — see notes.)"
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Settlements"
+    ],
+    "notes": "Tough (TR 2), Humanoid. D&D 5e SRD conversion."
+  },
+  {
+    "id": "cultist",
+    "slug": "cultist",
+    "name": "Cultist",
+    "category": "combatant",
+    "type": "Humanoid",
+    "threatTier": "Easy",
+    "tierRating": 1,
+    "hp": 16,
+    "dr": 1,
+    "speeds": [
+      {
+        "value": 30,
+        "unit": "ft",
+        "mode": "walk"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Scimitar",
+        "diceExpr": "1d6+2",
+        "damageType": "Slashing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Dark Devotion",
+        "description": "The cultist has advantage on saving throws against being charmed or frightened."
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Settlements"
+    ],
+    "notes": "Easy (TR 1), Humanoid. D&D 5e SRD conversion."
+  },
+  {
+    "id": "darkmantle",
+    "slug": "darkmantle",
+    "name": "Darkmantle",
+    "category": "combatant",
+    "type": "Monstrosity",
+    "threatTier": "Easy",
+    "tierRating": 1,
+    "hp": 16,
+    "dr": 1,
+    "speeds": [
+      {
+        "value": 10,
+        "unit": "ft",
+        "mode": "walk"
+      },
+      {
+        "value": 30,
+        "unit": "ft",
+        "mode": "fly"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Crush",
+        "diceExpr": "1d6+2",
+        "damageType": "Bludgeoning",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Echolocation",
+        "description": "The darkmantle can't use its blindsight while deafened."
+      },
+      {
+        "name": "False Appearance",
+        "description": "While the darkmantle remains motionless, it is indistinguishable from a cave formation such as a stalactite or stalagmite."
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Caverns",
+      "Wilderness"
+    ],
+    "notes": "Easy (TR 1), Monstrosity. D&D 5e SRD conversion."
+  },
+  {
+    "id": "death-dog",
+    "slug": "death-dog",
+    "name": "Death Dog",
+    "category": "combatant",
+    "type": "Monstrosity",
+    "threatTier": "Tough",
+    "tierRating": 2,
+    "hp": 21,
+    "dr": 2,
+    "speeds": [
+      {
+        "value": 40,
+        "unit": "ft",
+        "mode": "walk"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Bite",
+        "diceExpr": "2d6+2",
+        "damageType": "Piercing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Two-Headed",
+        "description": "The dog has advantage on Wisdom (Perception) checks and on saving throws against being blinded, charmed, deafened, frightened, stunned, or knocked unconscious."
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Wilderness"
+    ],
+    "notes": "Tough (TR 2), Monstrosity. D&D 5e SRD conversion."
+  },
+  {
+    "id": "deep-gnome-svirfneblin",
+    "slug": "deep-gnome-svirfneblin",
+    "name": "Deep Gnome (Svirfneblin)",
+    "category": "combatant",
+    "type": "Humanoid",
+    "threatTier": "Easy",
+    "tierRating": 1,
+    "hp": 16,
+    "dr": 2,
+    "speeds": [
+      {
+        "value": 20,
+        "unit": "ft",
+        "mode": "walk"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "War Pick",
+        "diceExpr": "1d4",
+        "damageType": "Piercing",
+        "note": ""
+      },
+      {
+        "name": "Poisoned Dart",
+        "diceExpr": "1d4",
+        "damageType": "Piercing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Stone Camouflage",
+        "description": "The gnome has advantage on Dexterity (Stealth) checks made to hide in rocky terrain."
+      },
+      {
+        "name": "Gnome Cunning",
+        "description": "The gnome has advantage on Intelligence, Wisdom, and Charisma saving throws against magic."
+      },
+      {
+        "name": "Innate Spellcasting",
+        "description": "The gnome's innate spellcasting ability is Intelligence (spell save DC 11). (Innate magic — see notes.)"
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Settlements"
+    ],
+    "notes": "Easy (TR 1), Humanoid. D&D 5e SRD conversion."
+  },
+  {
+    "id": "deer",
+    "slug": "deer",
+    "name": "Deer",
+    "category": "combatant",
+    "type": "Beast",
+    "threatTier": "Easy",
+    "tierRating": 1,
+    "hp": 16,
+    "dr": 2,
+    "speeds": [
+      {
+        "value": 50,
+        "unit": "ft",
+        "mode": "walk"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Bite",
+        "diceExpr": "1d4+2",
+        "damageType": "Piercing",
+        "note": ""
+      }
+    ],
+    "abilities": [],
+    "soulCore": null,
+    "native": [
+      "Wilderness"
+    ],
+    "notes": "Easy (TR 1), Beast. D&D 5e SRD conversion."
+  },
+  {
+    "id": "deva",
+    "slug": "deva",
+    "name": "Deva",
+    "category": "combatant",
+    "type": "Celestial",
+    "threatTier": "Deadly",
+    "tierRating": 5,
+    "hp": 70,
+    "dr": 5,
+    "speeds": [
+      {
+        "value": 30,
+        "unit": "ft",
+        "mode": "walk"
+      },
+      {
+        "value": 90,
+        "unit": "ft",
+        "mode": "fly"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Mace",
+        "diceExpr": "8d6",
+        "damageType": "Bludgeoning",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Angelic Weapons",
+        "description": "The deva's weapon attacks are magical. When the deva hits with any weapon, the weapon deals an extra 4d8 radiant damage (included in the attack)."
+      },
+      {
+        "name": "Innate Spellcasting",
+        "description": "The deva's spellcasting ability is Charisma (spell save DC 17). (Innate magic — see notes.)"
+      },
+      {
+        "name": "Magic Resistance",
+        "description": "The deva has advantage on saving throws against spells and other magical effects."
+      },
+      {
+        "name": "Radiant-Hardened",
+        "description": "Takes half damage from Radiant attacks"
+      },
+      {
+        "name": "Mundane Ward",
+        "description": "Takes half damage from nonmagical weapons"
+      },
+      {
+        "name": "Steadfast Form",
+        "description": "Cannot be charmed, exhausted, frightened."
+      }
+    ],
+    "soulCore": {
+      "type": "Radiant",
+      "dc": 17
+    },
+    "native": [
+      "The Upper Planes"
+    ],
+    "notes": "Deadly (TR 5), Celestial. D&D 5e SRD conversion."
+  },
+  {
+    "id": "dire-wolf",
+    "slug": "dire-wolf",
+    "name": "Dire Wolf",
+    "category": "combatant",
+    "type": "Beast",
+    "threatTier": "Tough",
+    "tierRating": 2,
+    "hp": 20,
+    "dr": 2,
+    "speeds": [
+      {
+        "value": 50,
+        "unit": "ft",
+        "mode": "walk"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Bite",
+        "diceExpr": "2d6+2",
+        "damageType": "Piercing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Keen Hearing and Smell",
+        "description": "The wolf has advantage on Wisdom (Perception) checks that rely on hearing or smell."
+      },
+      {
+        "name": "Pack Tactics",
+        "description": "The wolf has advantage on an attack roll against a creature if at least one of the wolf's allies is within 5 ft. of the creature and the ally isn't incapacitated."
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Wilderness"
+    ],
+    "notes": "Tough (TR 2), Beast. D&D 5e SRD conversion."
+  },
+  {
+    "id": "djinni",
+    "slug": "djinni",
+    "name": "Djinni",
+    "category": "combatant",
+    "type": "Elemental",
+    "threatTier": "Legendary",
+    "tierRating": 6,
+    "hp": 89,
+    "dr": 6,
+    "speeds": [
+      {
+        "value": 30,
+        "unit": "ft",
+        "mode": "walk"
+      },
+      {
+        "value": 90,
+        "unit": "ft",
+        "mode": "fly"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Scimitar",
+        "diceExpr": "10d6",
+        "damageType": "Slashing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Elemental Demise",
+        "description": "If the djinni dies, its body disintegrates into a warm breeze, leaving behind only equipment the djinni was wearing or carrying."
+      },
+      {
+        "name": "Innate Spellcasting",
+        "description": "The djinni's innate spellcasting ability is Charisma (spell save DC 17, +9 to hit with spell attacks). (Innate magic — see notes.)"
+      },
+      {
+        "name": "Create Whirlwind",
+        "description": "A 5-foot-radius, 30-foot-tall cylinder of swirling air magically forms on a point the djinni can see within 120 feet of it. The whirlwind lasts as long as the djinni maintains concentration (as if concentrating on a spell). Any creature… (Once per encounter.)"
+      },
+      {
+        "name": "Lightningward",
+        "description": "Immune to Lightning damage"
+      },
+      {
+        "name": "Thunderward",
+        "description": "Immune to Thunder damage"
+      },
+      {
+        "name": "Legendary Trait",
+        "description": "Acts twice between each player's turn (bonus minor actions). Unshakeable 3/long rest (negate a failed save or a critical hit against it). [Extrapolated TR6 band — unplaytested.]"
+      }
+    ],
+    "soulCore": {
+      "type": "Storm",
+      "dc": 18
+    },
+    "native": [
+      "Elemental Planes"
+    ],
+    "notes": "Legendary (TR 6), Elemental. D&D 5e SRD conversion."
+  },
+  {
+    "id": "doppelganger",
+    "slug": "doppelganger",
+    "name": "Doppelganger",
+    "category": "combatant",
+    "type": "Monstrosity",
+    "threatTier": "Tough",
+    "tierRating": 3,
+    "hp": 29,
+    "dr": 3,
+    "speeds": [
+      {
+        "value": 30,
+        "unit": "ft",
+        "mode": "walk"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Slam",
+        "diceExpr": "4d6",
+        "damageType": "Bludgeoning",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Shapechanger",
+        "description": "The doppelganger can use its action to polymorph into a Small or Medium humanoid it has seen, or back into its true form. Its statistics, other than its size, are the same in each form. Any equipment it is wearing or carrying isn't transformed. It reverts to its true form if it dies."
+      },
+      {
+        "name": "Ambusher",
+        "description": "In the first round of combat, the doppelganger has advantage on attack rolls against any creature it has surprised."
+      },
+      {
+        "name": "Surprise Attack",
+        "description": "If the doppelganger surprises a creature and hits it with an attack during the first round of combat, the target takes an extra 10 (3d6) damage from the attack."
+      },
+      {
+        "name": "Steadfast Form",
+        "description": "Cannot be charmed."
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Wilderness"
+    ],
+    "notes": "Tough (TR 3), Monstrosity. D&D 5e SRD conversion."
+  },
+  {
+    "id": "draft-horse",
+    "slug": "draft-horse",
+    "name": "Draft Horse",
+    "category": "combatant",
+    "type": "Beast",
+    "threatTier": "Easy",
+    "tierRating": 1,
+    "hp": 16,
+    "dr": 1,
+    "speeds": [
+      {
+        "value": 40,
+        "unit": "ft",
+        "mode": "walk"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Hooves",
+        "diceExpr": "1d4+2",
+        "damageType": "Bludgeoning",
+        "note": ""
+      }
+    ],
+    "abilities": [],
+    "soulCore": null,
+    "native": [
+      "Wilderness"
+    ],
+    "notes": "Easy (TR 1), Beast. D&D 5e SRD conversion."
+  },
+  {
+    "id": "dragon-turtle",
+    "slug": "dragon-turtle",
+    "name": "Dragon Turtle",
+    "category": "combatant",
+    "type": "Dragon",
+    "threatTier": "Legendary",
+    "tierRating": 7,
+    "hp": 105,
+    "dr": 7,
+    "speeds": [
+      {
+        "value": 20,
+        "unit": "ft",
+        "mode": "walk"
+      },
+      {
+        "value": 40,
+        "unit": "ft",
+        "mode": "swim"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Bite",
+        "diceExpr": "2d12+3",
+        "damageType": "Piercing",
+        "note": ""
+      },
+      {
+        "name": "Claw",
+        "diceExpr": "1d8+4",
+        "damageType": "Slashing",
+        "note": ""
+      },
+      {
+        "name": "Tail",
+        "diceExpr": "2d12+3",
+        "damageType": "Bludgeoning",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Amphibious",
+        "description": "The dragon turtle can breathe air and water."
+      },
+      {
+        "name": "Steam Breath",
+        "description": "The dragon turtle exhales scalding steam in a 60-foot cone. Each creature in that area must make a DC 18 Constitution saving throw, taking 52 (15d6) fire damage on a failed save, or half as much damage on a successful one. Being underwater… (Once per encounter.)"
+      },
+      {
+        "name": "Fire-Hardened",
+        "description": "Takes half damage from Fire attacks"
+      },
+      {
+        "name": "Legendary Trait",
+        "description": "Acts twice between each player's turn (bonus minor actions). Unshakeable 3/long rest (negate a failed save or a critical hit against it). [Extrapolated TR7 band — unplaytested.]"
+      }
+    ],
+    "soulCore": {
+      "type": "Infernal",
+      "dc": 19
+    },
+    "native": [
+      "Coastal Waters",
+      "Mountains"
+    ],
+    "notes": "Legendary (TR 7), Dragon. D&D 5e SRD conversion."
+  },
+  {
+    "id": "dretch",
+    "slug": "dretch",
+    "name": "Dretch",
+    "category": "combatant",
+    "type": "Fiend",
+    "threatTier": "Easy",
+    "tierRating": 1,
+    "hp": 16,
+    "dr": 1,
+    "speeds": [
+      {
+        "value": 20,
+        "unit": "ft",
+        "mode": "walk"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Bite",
+        "diceExpr": "1d4",
+        "damageType": "Piercing",
+        "note": ""
+      },
+      {
+        "name": "Claws",
+        "diceExpr": "1d4",
+        "damageType": "Slashing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Fetid Cloud",
+        "description": "A 10-foot radius of disgusting green gas extends out from the dretch. The gas spreads around corners, and its area is lightly obscured. It lasts for 1 minute or until a strong wind disperses it. Any creature that starts its turn in that… (Once per encounter.)"
+      },
+      {
+        "name": "Hardened Vitality",
+        "description": "Immune to Poison damage; cannot be poisoned."
+      },
+      {
+        "name": "Cold-Hardened",
+        "description": "Takes half damage from Cold attacks"
+      },
+      {
+        "name": "Fire-Hardened",
+        "description": "Takes half damage from Fire attacks"
+      },
+      {
+        "name": "Lightning-Hardened",
+        "description": "Takes half damage from Lightning attacks"
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "The Lower Planes"
+    ],
+    "notes": "Easy (TR 1), Fiend. D&D 5e SRD conversion."
+  },
+  {
+    "id": "drider",
+    "slug": "drider",
+    "name": "Drider",
+    "category": "combatant",
+    "type": "Monstrosity",
+    "threatTier": "Deadly",
+    "tierRating": 4,
+    "hp": 68,
+    "dr": 4,
+    "speeds": [
+      {
+        "value": 30,
+        "unit": "ft",
+        "mode": "walk"
+      },
+      {
+        "value": 30,
+        "unit": "ft",
+        "mode": "climb"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Bite",
+        "diceExpr": "1d10+4",
+        "damageType": "Piercing",
+        "note": ""
+      },
+      {
+        "name": "Longbow",
+        "diceExpr": "2d8+1",
+        "damageType": "Piercing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Fey Ancestry",
+        "description": "The drider has advantage on saving throws against being charmed, and magic can't put the drider to sleep."
+      },
+      {
+        "name": "Innate Spellcasting",
+        "description": "The drider's innate spellcasting ability is Wisdom (spell save DC 13). (Innate magic — see notes.)"
+      },
+      {
+        "name": "Spider Climb",
+        "description": "The drider can climb difficult surfaces, including upside down on ceilings, without needing to make an ability check."
+      },
+      {
+        "name": "Sunlight Sensitivity",
+        "description": "While in sunlight, the drider has disadvantage on attack rolls, as well as on Wisdom (Perception) checks that rely on sight."
+      },
+      {
+        "name": "Web Walker",
+        "description": "The drider ignores movement restrictions caused by webbing."
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Wilderness"
+    ],
+    "notes": "Deadly (TR 4), Monstrosity. D&D 5e SRD conversion."
+  },
+  {
+    "id": "drow",
+    "slug": "drow",
+    "name": "Drow",
+    "category": "combatant",
+    "type": "Humanoid",
+    "threatTier": "Easy",
+    "tierRating": 1,
+    "hp": 16,
+    "dr": 2,
+    "speeds": [
+      {
+        "value": 30,
+        "unit": "ft",
+        "mode": "walk"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Shortsword",
+        "diceExpr": "1d4",
+        "damageType": "Piercing",
+        "note": ""
+      },
+      {
+        "name": "Hand Crossbow",
+        "diceExpr": "1d4",
+        "damageType": "Piercing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Fey Ancestry",
+        "description": "The drow has advantage on saving throws against being charmed, and magic can't put the drow to sleep."
+      },
+      {
+        "name": "Innate Spellcasting",
+        "description": "The drow's spellcasting ability is Charisma (spell save DC 11). (Innate magic — see notes.)"
+      },
+      {
+        "name": "Sunlight Sensitivity",
+        "description": "While in sunlight, the drow has disadvantage on attack rolls, as well as on Wisdom (Perception) checks that rely on sight."
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Settlements"
+    ],
+    "notes": "Easy (TR 1), Humanoid. D&D 5e SRD conversion."
+  },
+  {
+    "id": "druid",
+    "slug": "druid",
+    "name": "Druid",
+    "category": "combatant",
+    "type": "Humanoid",
+    "threatTier": "Tough",
+    "tierRating": 2,
+    "hp": 16,
+    "dr": 2,
+    "speeds": [
+      {
+        "value": 30,
+        "unit": "ft",
+        "mode": "walk"
+      }
+    ],
+    "attacks": [],
+    "abilities": [
+      {
+        "name": "Spellcasting",
+        "description": "The druid is a 4th-level spellcaster. (Innate magic — see notes.)"
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Settlements"
+    ],
+    "notes": "Tough (TR 2), Humanoid. D&D 5e SRD conversion."
+  },
+  {
+    "id": "dryad",
+    "slug": "dryad",
+    "name": "Dryad",
+    "category": "combatant",
+    "type": "Fey",
+    "threatTier": "Tough",
+    "tierRating": 2,
+    "hp": 16,
+    "dr": 2,
+    "speeds": [
+      {
+        "value": 30,
+        "unit": "ft",
+        "mode": "walk"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Club",
+        "diceExpr": "3d4+1",
+        "damageType": "Bludgeoning",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Innate Spellcasting",
+        "description": "The dryad's innate spellcasting ability is Charisma (spell save DC 14). (Innate magic — see notes.)"
+      },
+      {
+        "name": "Magic Resistance",
+        "description": "The dryad has advantage on saving throws against spells and other magical effects."
+      },
+      {
+        "name": "Speak with Beasts and Plants",
+        "description": "The dryad can communicate with beasts and plants as if they shared a language."
+      },
+      {
+        "name": "Tree Stride",
+        "description": "Once on her turn, the dryad can use 10 ft. of her movement to step magically into one living tree within her reach and emerge from a second living tree within 60 ft. of the first tree, appearing in an unoccupied space within 5 ft. of the second tree. Both trees must be large or bigger."
+      },
+      {
+        "name": "Fey Charm",
+        "description": "The dryad targets one humanoid or beast that she can see within 30 feet of her. If the target can see the dryad, it must succeed on a DC 14 Wisdom saving throw or be magically charmed. The charmed creature regards the dryad as a trusted… (Once per encounter.)"
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Forests"
+    ],
+    "notes": "Tough (TR 2), Fey. D&D 5e SRD conversion."
+  },
+  {
+    "id": "duergar",
+    "slug": "duergar",
+    "name": "Duergar",
+    "category": "combatant",
+    "type": "Humanoid",
+    "threatTier": "Tough",
+    "tierRating": 2,
+    "hp": 16,
+    "dr": 3,
+    "speeds": [
+      {
+        "value": 25,
+        "unit": "ft",
+        "mode": "walk"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "War Pick",
+        "diceExpr": "1d8",
+        "damageType": "Piercing",
+        "note": ""
+      },
+      {
+        "name": "Javelin",
+        "diceExpr": "1d6",
+        "damageType": "Piercing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Duergar Resilience",
+        "description": "The duergar has advantage on saving throws against poison, spells, and illusions, as well as to resist being charmed or paralyzed."
+      },
+      {
+        "name": "Sunlight Sensitivity",
+        "description": "While in sunlight, the duergar has disadvantage on attack rolls, as well as on Wisdom (Perception) checks that rely on sight."
+      },
+      {
+        "name": "Enlarge",
+        "description": "For 1 minute, the duergar magically increases in size, along with anything it is wearing or carrying. While enlarged, the duergar is Large, doubles its damage dice on Strength-based weapon attacks (included in the attacks), and makes… (Once per encounter.)"
+      },
+      {
+        "name": "Invisibility",
+        "description": "The duergar magically turns invisible until it attacks, casts a spell, or uses its Enlarge, or until its concentration is broken, up to 1 hour (as if concentrating on a spell). Any equipment the duergar wears or carries is invisible with… (Once per encounter.)"
+      },
+      {
+        "name": "Poison-Hardened",
+        "description": "Takes half damage from Poison attacks"
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Settlements"
+    ],
+    "notes": "Tough (TR 2), Humanoid. D&D 5e SRD conversion."
+  },
+  {
+    "id": "dust-mephit",
+    "slug": "dust-mephit",
+    "name": "Dust Mephit",
+    "category": "combatant",
+    "type": "Elemental",
+    "threatTier": "Easy",
+    "tierRating": 1,
+    "hp": 16,
+    "dr": 1,
+    "speeds": [
+      {
+        "value": 30,
+        "unit": "ft",
+        "mode": "walk"
+      },
+      {
+        "value": 30,
+        "unit": "ft",
+        "mode": "fly"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Claws",
+        "diceExpr": "1d4+2",
+        "damageType": "Slashing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Death Burst",
+        "description": "When the mephit dies, it explodes in a burst of dust. Each creature within 5 ft. of it must then succeed on a DC 10 Constitution saving throw or be blinded for 1 minute. A blinded creature can repeat the saving throw on each of its turns, ending the effect on itself on a success."
+      },
+      {
+        "name": "Innate Spellcasting",
+        "description": "The mephit can innately cast sleep, requiring no material components. (Innate magic — see notes.)"
+      },
+      {
+        "name": "Blinding Breath",
+        "description": "The mephit exhales a 15-foot cone of blinding dust. Each creature in that area must succeed on a DC 10 Dexterity saving throw or be blinded for 1 minute. A creature can repeat the saving throw at the end of each of its turns, ending the… (Once per encounter.)"
+      },
+      {
+        "name": "Hardened Vitality",
+        "description": "Immune to Poison damage; cannot be poisoned."
+      },
+      {
+        "name": "Tinder-Dry",
+        "description": "Takes double damage from Fire attacks"
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Elemental Planes"
+    ],
+    "notes": "Easy (TR 1), Elemental. D&D 5e SRD conversion."
+  },
+  {
+    "id": "eagle",
+    "slug": "eagle",
+    "name": "Eagle",
+    "category": "combatant",
+    "type": "Beast",
+    "threatTier": "Easy",
+    "tierRating": 1,
+    "hp": 16,
+    "dr": 1,
+    "speeds": [
+      {
+        "value": 10,
+        "unit": "ft",
+        "mode": "walk"
+      },
+      {
+        "value": 60,
+        "unit": "ft",
+        "mode": "fly"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Talons",
+        "diceExpr": "1d4+2",
+        "damageType": "Slashing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Keen Sight",
+        "description": "The eagle has advantage on Wisdom (Perception) checks that rely on sight."
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Wilderness"
+    ],
+    "notes": "Easy (TR 1), Beast. D&D 5e SRD conversion."
+  },
+  {
+    "id": "earth-elemental",
+    "slug": "earth-elemental",
+    "name": "Earth Elemental",
+    "category": "combatant",
+    "type": "Elemental",
+    "threatTier": "Deadly",
+    "tierRating": 4,
+    "hp": 69,
+    "dr": 4,
+    "speeds": [
+      {
+        "value": 30,
+        "unit": "ft",
+        "mode": "walk"
+      },
+      {
+        "value": 30,
+        "unit": "ft",
+        "mode": "burrow"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Slam",
+        "diceExpr": "4d8+1",
+        "damageType": "Bludgeoning",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Earth Glide",
+        "description": "The elemental can burrow through nonmagical, unworked earth and stone. While doing so, the elemental doesn't disturb the material it moves through."
+      },
+      {
+        "name": "Siege Monster",
+        "description": "The elemental deals double damage to objects and structures."
+      },
+      {
+        "name": "Hardened Vitality",
+        "description": "Immune to Poison damage; cannot be exhausted or poisoned."
+      },
+      {
+        "name": "Mundane Ward",
+        "description": "Takes half damage from nonmagical weapons"
+      },
+      {
+        "name": "Thunder Frailty",
+        "description": "Takes double damage from Thunder attacks"
+      },
+      {
+        "name": "Steadfast Form",
+        "description": "Cannot be paralyzed, petrified, unconscious."
+      }
+    ],
+    "soulCore": {
+      "type": "Earthen",
+      "dc": 16
+    },
+    "native": [
+      "Elemental Planes"
+    ],
+    "notes": "Deadly (TR 4), Elemental. D&D 5e SRD conversion."
+  },
+  {
+    "id": "efreeti",
+    "slug": "efreeti",
+    "name": "Efreeti",
+    "category": "combatant",
+    "type": "Elemental",
+    "threatTier": "Legendary",
+    "tierRating": 6,
+    "hp": 105,
+    "dr": 6,
+    "speeds": [
+      {
+        "value": 40,
+        "unit": "ft",
+        "mode": "walk"
+      },
+      {
+        "value": 60,
+        "unit": "ft",
+        "mode": "fly"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Scimitar",
+        "diceExpr": "5d6",
+        "damageType": "Slashing",
+        "note": ""
+      },
+      {
+        "name": "Hurl Flame",
+        "diceExpr": "4d6+2",
+        "damageType": "Fire",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Elemental Demise",
+        "description": "If the efreeti dies, its body disintegrates in a flash of fire and puff of smoke, leaving behind only equipment the djinni was wearing or carrying."
+      },
+      {
+        "name": "Innate Spellcasting",
+        "description": "The efreeti's innate spell casting ability is Charisma (spell save DC 15, +7 to hit with spell attacks). (Innate magic — see notes.)"
+      },
+      {
+        "name": "Fireward",
+        "description": "Immune to Fire damage"
+      },
+      {
+        "name": "Legendary Trait",
+        "description": "Acts twice between each player's turn (bonus minor actions). Unshakeable 3/long rest (negate a failed save or a critical hit against it). [Extrapolated TR6 band — unplaytested.]"
+      }
+    ],
+    "soulCore": {
+      "type": "Infernal",
+      "dc": 18
+    },
+    "native": [
+      "Elemental Planes"
+    ],
+    "notes": "Legendary (TR 6), Elemental. D&D 5e SRD conversion."
+  },
+  {
+    "id": "elephant",
+    "slug": "elephant",
+    "name": "Elephant",
+    "category": "combatant",
+    "type": "Beast",
+    "threatTier": "Tough",
+    "tierRating": 3,
+    "hp": 42,
+    "dr": 3,
+    "speeds": [
+      {
+        "value": 40,
+        "unit": "ft",
+        "mode": "walk"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Gore",
+        "diceExpr": "1d8+2",
+        "damageType": "Piercing",
+        "note": ""
+      },
+      {
+        "name": "Stomp",
+        "diceExpr": "1d10+1",
+        "damageType": "Bludgeoning",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Trampling Charge",
+        "description": "If the elephant moves at least 20 ft. straight toward a creature and then hits it with a gore attack on the same turn, that target must succeed on a DC 12 Strength saving throw or be knocked prone. If the target is prone, the elephant can make one stomp attack against it as a bonus action."
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Wilderness"
+    ],
+    "notes": "Tough (TR 3), Beast. D&D 5e SRD conversion."
+  },
+  {
+    "id": "elk",
+    "slug": "elk",
+    "name": "Elk",
+    "category": "combatant",
+    "type": "Beast",
+    "threatTier": "Easy",
+    "tierRating": 1,
+    "hp": 16,
+    "dr": 1,
+    "speeds": [
+      {
+        "value": 50,
+        "unit": "ft",
+        "mode": "walk"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Ram",
+        "diceExpr": "1d4",
+        "damageType": "Bludgeoning",
+        "note": ""
+      },
+      {
+        "name": "Hooves",
+        "diceExpr": "1d4",
+        "damageType": "Bludgeoning",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Charge",
+        "description": "If the elk moves at least 20 ft. straight toward a target and then hits it with a ram attack on the same turn, the target takes an extra 7 (2d6) damage. If the target is a creature, it must succeed on a DC 13 Strength saving throw or be knocked prone."
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Wilderness"
+    ],
+    "notes": "Easy (TR 1), Beast. D&D 5e SRD conversion."
+  },
+  {
+    "id": "erinyes",
+    "slug": "erinyes",
+    "name": "Erinyes",
+    "category": "combatant",
+    "type": "Fiend",
+    "threatTier": "Legendary",
+    "tierRating": 6,
+    "hp": 84,
+    "dr": 6,
+    "speeds": [
+      {
+        "value": 30,
+        "unit": "ft",
+        "mode": "walk"
+      },
+      {
+        "value": 60,
+        "unit": "ft",
+        "mode": "fly"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Longsword",
+        "diceExpr": "3d8",
+        "damageType": "Poison",
+        "note": ""
+      },
+      {
+        "name": "Longbow",
+        "diceExpr": "5d8",
+        "damageType": "Piercing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Hellish Weapons",
+        "description": "The erinyes's weapon attacks are magical and deal an extra 13 (3d8) poison damage on a hit (included in the attacks)."
+      },
+      {
+        "name": "Magic Resistance",
+        "description": "The erinyes has advantage on saving throws against spells and other magical effects."
+      },
+      {
+        "name": "Hardened Vitality",
+        "description": "Immune to Poison damage; cannot be poisoned."
+      },
+      {
+        "name": "Fireward",
+        "description": "Immune to Fire damage"
+      },
+      {
+        "name": "Cold-Hardened",
+        "description": "Takes half damage from Cold attacks"
+      },
+      {
+        "name": "Mundane Ward",
+        "description": "Takes half damage from nonmagical weapons"
+      },
+      {
+        "name": "Legendary Trait",
+        "description": "Acts twice between each player's turn (bonus minor actions). Unshakeable 3/long rest (negate a failed save or a critical hit against it). [Extrapolated TR6 band — unplaytested.]"
+      }
+    ],
+    "soulCore": {
+      "type": "Infernal",
+      "dc": 18
+    },
+    "native": [
+      "The Lower Planes"
+    ],
+    "notes": "Legendary (TR 6), Fiend. D&D 5e SRD conversion."
+  },
+  {
+    "id": "ettercap",
+    "slug": "ettercap",
+    "name": "Ettercap",
+    "category": "combatant",
+    "type": "Monstrosity",
+    "threatTier": "Tough",
+    "tierRating": 2,
+    "hp": 24,
+    "dr": 2,
+    "speeds": [
+      {
+        "value": 30,
+        "unit": "ft",
+        "mode": "walk"
+      },
+      {
+        "value": 30,
+        "unit": "ft",
+        "mode": "climb"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Bite",
+        "diceExpr": "1d8+1",
+        "damageType": "Piercing",
+        "note": ""
+      },
+      {
+        "name": "Claws",
+        "diceExpr": "1d4+1",
+        "damageType": "Slashing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Spider Climb",
+        "description": "The ettercap can climb difficult surfaces, including upside down on ceilings, without needing to make an ability check."
+      },
+      {
+        "name": "Web Sense",
+        "description": "While in contact with a web, the ettercap knows the exact location of any other creature in contact with the same web."
+      },
+      {
+        "name": "Web Walker",
+        "description": "The ettercap ignores movement restrictions caused by webbing."
+      },
+      {
+        "name": "Web",
+        "description": "Ranged Weapon Attack: +4 to hit, range 30/60 ft., one Large or smaller creature. Hit: The creature is restrained by webbing. As an action, the restrained creature can make a DC 11 Strength check, escaping from the webbing on a success. The… (Once per encounter.)"
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Wilderness"
+    ],
+    "notes": "Tough (TR 2), Monstrosity. D&D 5e SRD conversion."
+  },
+  {
+    "id": "ettin",
+    "slug": "ettin",
+    "name": "Ettin",
+    "category": "combatant",
+    "type": "Giant",
+    "threatTier": "Tough",
+    "tierRating": 3,
+    "hp": 47,
+    "dr": 3,
+    "speeds": [
+      {
+        "value": 40,
+        "unit": "ft",
+        "mode": "walk"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Battleaxe",
+        "diceExpr": "1d8+2",
+        "damageType": "Slashing",
+        "note": ""
+      },
+      {
+        "name": "Morningstar",
+        "diceExpr": "1d8+2",
+        "damageType": "Piercing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Two Heads",
+        "description": "The ettin has advantage on Wisdom (Perception) checks and on saving throws against being blinded, charmed, deafened, frightened, stunned, and knocked unconscious."
+      },
+      {
+        "name": "Wakeful",
+        "description": "When one of the ettin's heads is asleep, its other head is awake."
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Mountains"
+    ],
+    "notes": "Tough (TR 3), Giant. D&D 5e SRD conversion."
+  },
+  {
+    "id": "fire-elemental",
+    "slug": "fire-elemental",
+    "name": "Fire Elemental",
+    "category": "combatant",
+    "type": "Elemental",
+    "threatTier": "Deadly",
+    "tierRating": 4,
+    "hp": 56,
+    "dr": 4,
+    "speeds": [
+      {
+        "value": 50,
+        "unit": "ft",
+        "mode": "walk"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Touch",
+        "diceExpr": "5d6+2",
+        "damageType": "Fire",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Fire Form",
+        "description": "The elemental can move through a space as narrow as 1 inch wide without squeezing. A creature that touches the elemental or hits it with a melee attack while within 5 ft. of it takes 5 (1d10) fire damage. In addition, the elemental can enter a hostile creature's space and stop there. The first time…"
+      },
+      {
+        "name": "Illumination",
+        "description": "The elemental sheds bright light in a 30-foot radius and dim light in an additional 30 ft.."
+      },
+      {
+        "name": "Water Susceptibility",
+        "description": "For every 5 ft. the elemental moves in water, or for every gallon of water splashed on it, it takes 1 cold damage."
+      },
+      {
+        "name": "Hardened Vitality",
+        "description": "Immune to Poison damage; cannot be exhausted or poisoned."
+      },
+      {
+        "name": "Fireward",
+        "description": "Immune to Fire damage"
+      },
+      {
+        "name": "Mundane Ward",
+        "description": "Takes half damage from nonmagical weapons"
+      },
+      {
+        "name": "Steadfast Form",
+        "description": "Cannot be grappled, paralyzed, petrified, prone, restrained, unconscious."
+      }
+    ],
+    "soulCore": {
+      "type": "Infernal",
+      "dc": 16
+    },
+    "native": [
+      "Elemental Planes"
+    ],
+    "notes": "Deadly (TR 4), Elemental. D&D 5e SRD conversion."
+  },
+  {
+    "id": "fire-giant",
+    "slug": "fire-giant",
+    "name": "Fire Giant",
+    "category": "combatant",
+    "type": "Giant",
+    "threatTier": "Deadly",
+    "tierRating": 5,
+    "hp": 70,
+    "dr": 5,
+    "speeds": [
+      {
+        "value": 30,
+        "unit": "ft",
+        "mode": "walk"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Greatsword",
+        "diceExpr": "8d6",
+        "damageType": "Slashing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Fireward",
+        "description": "Immune to Fire damage"
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Mountains"
+    ],
+    "notes": "Deadly (TR 5), Giant. D&D 5e SRD conversion."
+  },
+  {
+    "id": "flesh-golem",
+    "slug": "flesh-golem",
+    "name": "Flesh Golem",
+    "category": "combatant",
+    "type": "Construct",
+    "threatTier": "Deadly",
+    "tierRating": 4,
+    "hp": 51,
+    "dr": 4,
+    "speeds": [
+      {
+        "value": 30,
+        "unit": "ft",
+        "mode": "walk"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Slam",
+        "diceExpr": "4d8+1",
+        "damageType": "Bludgeoning",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Berserk",
+        "description": "Whenever the golem starts its turn with 40 hit points or fewer, roll a d6. On a 6, the golem goes berserk. On each of its turns while berserk, the golem attacks the nearest creature it can see. If no creature is near enough to move to and attack, the golem attacks an object, with preference for an…"
+      },
+      {
+        "name": "Aversion of Fire",
+        "description": "If the golem takes fire damage, it has disadvantage on attack rolls and ability checks until the end of its next turn."
+      },
+      {
+        "name": "Immutable Form",
+        "description": "The golem is immune to any spell or effect that would alter its form."
+      },
+      {
+        "name": "Lightning Absorption",
+        "description": "Whenever the golem is subjected to lightning damage, it takes no damage and instead regains a number of hit points equal to the lightning damage dealt."
+      },
+      {
+        "name": "Magic Resistance",
+        "description": "The golem has advantage on saving throws against spells and other magical effects."
+      },
+      {
+        "name": "Magic Weapons",
+        "description": "The golem's weapon attacks are magical."
+      },
+      {
+        "name": "Lifeless Frame",
+        "description": "Immune to Poison damage; cannot be exhausted or poisoned."
+      },
+      {
+        "name": "Lightningward",
+        "description": "Immune to Lightning damage"
+      },
+      {
+        "name": "Spectral Resilience",
+        "description": "Immune to nonmagical weapon damage"
+      },
+      {
+        "name": "Steadfast Form",
+        "description": "Cannot be charmed, frightened, paralyzed, petrified."
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Ruins"
+    ],
+    "notes": "Deadly (TR 4), Construct. D&D 5e SRD conversion."
+  },
+  {
+    "id": "flying-snake",
+    "slug": "flying-snake",
+    "name": "Flying Snake",
+    "category": "combatant",
+    "type": "Beast",
+    "threatTier": "Easy",
+    "tierRating": 1,
+    "hp": 16,
+    "dr": 2,
+    "speeds": [
+      {
+        "value": 30,
+        "unit": "ft",
+        "mode": "walk"
+      },
+      {
+        "value": 60,
+        "unit": "ft",
+        "mode": "fly"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Bite",
+        "diceExpr": "1d6+2",
+        "damageType": "Piercing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Flyby",
+        "description": "The snake doesn't provoke opportunity attacks when it flies out of an enemy's reach."
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Wilderness"
+    ],
+    "notes": "Easy (TR 1), Beast. D&D 5e SRD conversion."
+  },
+  {
+    "id": "flying-sword",
+    "slug": "flying-sword",
+    "name": "Flying Sword",
+    "category": "combatant",
+    "type": "Construct",
+    "threatTier": "Easy",
+    "tierRating": 1,
+    "hp": 16,
+    "dr": 2,
+    "speeds": [
+      {
+        "value": 0,
+        "unit": "ft",
+        "mode": "walk"
+      },
+      {
+        "value": 50,
+        "unit": "ft",
+        "mode": "hover"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Longsword",
+        "diceExpr": "1d8",
+        "damageType": "Slashing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Antimagic Susceptibility",
+        "description": "The sword is incapacitated while in the area of an antimagic field. If targeted by dispel magic, the sword must succeed on a Constitution saving throw against the caster's spell save DC or fall unconscious for 1 minute."
+      },
+      {
+        "name": "False Appearance",
+        "description": "While the sword remains motionless and isn't flying, it is indistinguishable from a normal sword."
+      },
+      {
+        "name": "Lifeless Frame",
+        "description": "Immune to Poison damage; cannot be poisoned."
+      },
+      {
+        "name": "Psychicward",
+        "description": "Immune to Psychic damage"
+      },
+      {
+        "name": "Steadfast Form",
+        "description": "Cannot be blinded, charmed, frightened, paralyzed, petrified."
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Ruins"
+    ],
+    "notes": "Easy (TR 1), Construct. D&D 5e SRD conversion."
+  },
+  {
+    "id": "frog",
+    "slug": "frog",
+    "name": "Frog",
+    "category": "combatant",
+    "type": "Beast",
+    "threatTier": "Non-combatant",
+    "tierRating": 0,
+    "hp": 16,
+    "dr": 1,
+    "speeds": [
+      {
+        "value": 20,
+        "unit": "ft",
+        "mode": "walk"
+      },
+      {
+        "value": 20,
+        "unit": "ft",
+        "mode": "swim"
+      }
+    ],
+    "attacks": [],
+    "abilities": [
+      {
+        "name": "Amphibious",
+        "description": "The frog can breathe air and water"
+      },
+      {
+        "name": "Standing Leap",
+        "description": "The frog's long jump is up to 10 ft. and its high jump is up to 5 ft., with or without a running start."
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Wilderness"
+    ],
+    "notes": "Non-combatant (TR 0), Beast. D&D 5e SRD conversion."
+  },
+  {
+    "id": "frost-giant",
+    "slug": "frost-giant",
+    "name": "Frost Giant",
+    "category": "combatant",
+    "type": "Giant",
+    "threatTier": "Deadly",
+    "tierRating": 5,
+    "hp": 70,
+    "dr": 5,
+    "speeds": [
+      {
+        "value": 40,
+        "unit": "ft",
+        "mode": "walk"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Greataxe",
+        "diceExpr": "4d12+1",
+        "damageType": "Slashing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Coldward",
+        "description": "Immune to Cold damage"
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Mountains"
+    ],
+    "notes": "Deadly (TR 5), Giant. D&D 5e SRD conversion."
+  },
+  {
+    "id": "gargoyle",
+    "slug": "gargoyle",
+    "name": "Gargoyle",
+    "category": "combatant",
+    "type": "Elemental",
+    "threatTier": "Tough",
+    "tierRating": 2,
+    "hp": 29,
+    "dr": 2,
+    "speeds": [
+      {
+        "value": 30,
+        "unit": "ft",
+        "mode": "walk"
+      },
+      {
+        "value": 60,
+        "unit": "ft",
+        "mode": "fly"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Bite",
+        "diceExpr": "1d6+1",
+        "damageType": "Piercing",
+        "note": ""
+      },
+      {
+        "name": "Claws",
+        "diceExpr": "1d6+1",
+        "damageType": "Slashing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "False Appearance",
+        "description": "While the gargoyle remains motion less, it is indistinguishable from an inanimate statue."
+      },
+      {
+        "name": "Hardened Vitality",
+        "description": "Immune to Poison damage; cannot be exhausted or poisoned."
+      },
+      {
+        "name": "Mundane Ward",
+        "description": "Takes half damage from nonmagical weapons"
+      },
+      {
+        "name": "Steadfast Form",
+        "description": "Cannot be petrified."
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Elemental Planes"
+    ],
+    "notes": "Tough (TR 2), Elemental. D&D 5e SRD conversion."
+  },
+  {
+    "id": "gelatinous-cube",
+    "slug": "gelatinous-cube",
+    "name": "Gelatinous Cube",
+    "category": "combatant",
+    "type": "Ooze",
+    "threatTier": "Tough",
+    "tierRating": 2,
+    "hp": 46,
+    "dr": 2,
+    "speeds": [
+      {
+        "value": 15,
+        "unit": "ft",
+        "mode": "walk"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Pseudopod",
+        "diceExpr": "2d6+2",
+        "damageType": "Acid",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Ooze Cube",
+        "description": "The cube takes up its entire space. Other creatures can enter the space, but a creature that does so is subjected to the cube's Engulf and has disadvantage on the saving throw. Creatures inside the cube can be seen but have total cover. A creature within 5 feet of the cube can take an action to…"
+      },
+      {
+        "name": "Transparent",
+        "description": "Even when the cube is in plain sight, it takes a successful DC 15 Wisdom (Perception) check to spot a cube that has neither moved nor attacked. A creature that tries to enter the cube's space while unaware of the cube is surprised by the cube."
+      },
+      {
+        "name": "Engulf",
+        "description": "The cube moves up to its speed. While doing so, it can enter Large or smaller creatures' spaces. Whenever the cube enters a creature's space, the creature must make a DC 12 Dexterity saving throw. On a successful save, the creature can… (Once per encounter.)"
+      },
+      {
+        "name": "Steadfast Form",
+        "description": "Cannot be blinded, charmed, deafened, exhausted, frightened, prone."
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Caverns"
+    ],
+    "notes": "Tough (TR 2), Ooze. D&D 5e SRD conversion."
+  },
+  {
+    "id": "ghast",
+    "slug": "ghast",
+    "name": "Ghast",
+    "category": "combatant",
+    "type": "Undead",
+    "threatTier": "Tough",
+    "tierRating": 2,
+    "hp": 20,
+    "dr": 2,
+    "speeds": [
+      {
+        "value": 30,
+        "unit": "ft",
+        "mode": "walk"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Bite",
+        "diceExpr": "1d8",
+        "damageType": "Piercing",
+        "note": ""
+      },
+      {
+        "name": "Claws",
+        "diceExpr": "1d6",
+        "damageType": "Slashing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Stench",
+        "description": "Any creature that starts its turn within 5 ft. of the ghast must succeed on a DC 10 Constitution saving throw or be poisoned until the start of its next turn. On a successful saving throw, the creature is immune to the ghast's Stench for 24 hours."
+      },
+      {
+        "name": "Turn Defiance",
+        "description": "The ghast and any ghouls within 30 ft. of it have advantage on saving throws against effects that turn undead."
+      },
+      {
+        "name": "Undying Husk",
+        "description": "Immune to Poison damage; cannot be poisoned or exhausted."
+      },
+      {
+        "name": "Necrotic-Hardened",
+        "description": "Takes half damage from Necrotic attacks"
+      },
+      {
+        "name": "Steadfast Form",
+        "description": "Cannot be charmed."
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Ruins",
+      "Crypts"
+    ],
+    "notes": "Tough (TR 2), Undead. D&D 5e SRD conversion."
+  },
+  {
+    "id": "ghost",
+    "slug": "ghost",
+    "name": "Ghost",
+    "category": "combatant",
+    "type": "Undead",
+    "threatTier": "Tough",
+    "tierRating": 3,
+    "hp": 25,
+    "dr": 3,
+    "speeds": [
+      {
+        "value": 0,
+        "unit": "ft",
+        "mode": "walk"
+      },
+      {
+        "value": 40,
+        "unit": "ft",
+        "mode": "hover"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Withering Touch",
+        "diceExpr": "4d6",
+        "damageType": "Necrotic",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Ethereal Sight",
+        "description": "The ghost can see 60 ft. into the Ethereal Plane when it is on the Material Plane, and vice versa."
+      },
+      {
+        "name": "Incorporeal Movement",
+        "description": "The ghost can move through other creatures and objects as if they were difficult terrain. It takes 5 (1d10) force damage if it ends its turn inside an object."
+      },
+      {
+        "name": "Horrifying Visage",
+        "description": "Each non-undead creature within 60 ft. of the ghost that can see it must succeed on a DC 13 Wisdom saving throw or be frightened for 1 minute. If the save fails by 5 or more, the target also ages 1d4 × 10 years. A frightened target can… (Once per encounter.)"
+      },
+      {
+        "name": "Possession",
+        "description": "One humanoid that the ghost can see within 5 ft. of it must succeed on a DC 13 Charisma saving throw or be possessed by the ghost; the ghost then disappears, and the target is incapacitated and loses control of its body. The ghost now… (Once per encounter.)"
+      },
+      {
+        "name": "Undying Husk",
+        "description": "Immune to Poison damage; cannot be exhausted or poisoned."
+      },
+      {
+        "name": "Coldward",
+        "description": "Immune to Cold damage"
+      },
+      {
+        "name": "Necroticward",
+        "description": "Immune to Necrotic damage"
+      },
+      {
+        "name": "Acid-Hardened",
+        "description": "Takes half damage from Acid attacks"
+      },
+      {
+        "name": "Fire-Hardened",
+        "description": "Takes half damage from Fire attacks"
+      },
+      {
+        "name": "Lightning-Hardened",
+        "description": "Takes half damage from Lightning attacks"
+      },
+      {
+        "name": "Thunder-Hardened",
+        "description": "Takes half damage from Thunder attacks"
+      },
+      {
+        "name": "Mundane Ward",
+        "description": "Takes half damage from nonmagical weapons"
+      },
+      {
+        "name": "Steadfast Form",
+        "description": "Cannot be charmed, frightened, grappled, paralyzed, petrified, prone, restrained."
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Ruins",
+      "Crypts"
+    ],
+    "notes": "Tough (TR 3), Undead. D&D 5e SRD conversion."
+  },
+  {
+    "id": "ghoul",
+    "slug": "ghoul",
+    "name": "Ghoul",
+    "category": "combatant",
+    "type": "Undead",
+    "threatTier": "Tough",
+    "tierRating": 2,
+    "hp": 16,
+    "dr": 2,
+    "speeds": [
+      {
+        "value": 30,
+        "unit": "ft",
+        "mode": "walk"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Bite",
+        "diceExpr": "1d6+1",
+        "damageType": "Piercing",
+        "note": ""
+      },
+      {
+        "name": "Claws",
+        "diceExpr": "1d4+1",
+        "damageType": "Slashing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Undying Husk",
+        "description": "Immune to Poison damage; cannot be poisoned or exhausted."
+      },
+      {
+        "name": "Steadfast Form",
+        "description": "Cannot be charmed."
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Ruins",
+      "Crypts"
+    ],
+    "notes": "Tough (TR 2), Undead. D&D 5e SRD conversion."
+  },
+  {
+    "id": "giant-ape",
+    "slug": "giant-ape",
+    "name": "Giant Ape",
+    "category": "combatant",
+    "type": "Beast",
+    "threatTier": "Deadly",
+    "tierRating": 4,
+    "hp": 70,
+    "dr": 4,
+    "speeds": [
+      {
+        "value": 40,
+        "unit": "ft",
+        "mode": "walk"
+      },
+      {
+        "value": 40,
+        "unit": "ft",
+        "mode": "climb"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Fist",
+        "diceExpr": "3d10+2",
+        "damageType": "Bludgeoning",
+        "note": ""
+      }
+    ],
+    "abilities": [],
+    "soulCore": null,
+    "native": [
+      "Wilderness"
+    ],
+    "notes": "Deadly (TR 4), Beast. D&D 5e SRD conversion."
+  },
+  {
+    "id": "giant-badger",
+    "slug": "giant-badger",
+    "name": "Giant Badger",
+    "category": "combatant",
+    "type": "Beast",
+    "threatTier": "Easy",
+    "tierRating": 1,
+    "hp": 16,
+    "dr": 1,
+    "speeds": [
+      {
+        "value": 30,
+        "unit": "ft",
+        "mode": "walk"
+      },
+      {
+        "value": 10,
+        "unit": "ft",
+        "mode": "burrow"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Bite",
+        "diceExpr": "1d4",
+        "damageType": "Piercing",
+        "note": ""
+      },
+      {
+        "name": "Claws",
+        "diceExpr": "1d4",
+        "damageType": "Slashing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Keen Smell",
+        "description": "The badger has advantage on Wisdom (Perception) checks that rely on smell."
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Wilderness"
+    ],
+    "notes": "Easy (TR 1), Beast. D&D 5e SRD conversion."
+  },
+  {
+    "id": "giant-bat",
+    "slug": "giant-bat",
+    "name": "Giant Bat",
+    "category": "combatant",
+    "type": "Beast",
+    "threatTier": "Easy",
+    "tierRating": 1,
+    "hp": 16,
+    "dr": 2,
+    "speeds": [
+      {
+        "value": 10,
+        "unit": "ft",
+        "mode": "walk"
+      },
+      {
+        "value": 60,
+        "unit": "ft",
+        "mode": "fly"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Bite",
+        "diceExpr": "1d6+2",
+        "damageType": "Piercing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Echolocation",
+        "description": "The bat can't use its blindsight while deafened."
+      },
+      {
+        "name": "Keen Hearing",
+        "description": "The bat has advantage on Wisdom (Perception) checks that rely on hearing."
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Wilderness"
+    ],
+    "notes": "Easy (TR 1), Beast. D&D 5e SRD conversion."
+  },
+  {
+    "id": "giant-boar",
+    "slug": "giant-boar",
+    "name": "Giant Boar",
+    "category": "combatant",
+    "type": "Beast",
+    "threatTier": "Tough",
+    "tierRating": 2,
+    "hp": 23,
+    "dr": 2,
+    "speeds": [
+      {
+        "value": 40,
+        "unit": "ft",
+        "mode": "walk"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Tusk",
+        "diceExpr": "2d6+2",
+        "damageType": "Slashing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Charge",
+        "description": "If the boar moves at least 20 ft. straight toward a target and then hits it with a tusk attack on the same turn, the target takes an extra 7 (2d6) slashing damage. If the target is a creature, it must succeed on a DC 13 Strength saving throw or be knocked prone."
+      },
+      {
+        "name": "Relentless",
+        "description": "If the boar takes 10 damage or less that would reduce it to 0 hit points, it is reduced to 1 hit point instead."
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Wilderness"
+    ],
+    "notes": "Tough (TR 2), Beast. D&D 5e SRD conversion."
+  },
+  {
+    "id": "giant-centipede",
+    "slug": "giant-centipede",
+    "name": "Giant Centipede",
+    "category": "combatant",
+    "type": "Beast",
+    "threatTier": "Easy",
+    "tierRating": 1,
+    "hp": 16,
+    "dr": 2,
+    "speeds": [
+      {
+        "value": 30,
+        "unit": "ft",
+        "mode": "walk"
+      },
+      {
+        "value": 30,
+        "unit": "ft",
+        "mode": "climb"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Bite",
+        "diceExpr": "1d4+2",
+        "damageType": "Piercing",
+        "note": ""
+      }
+    ],
+    "abilities": [],
+    "soulCore": null,
+    "native": [
+      "Wilderness"
+    ],
+    "notes": "Easy (TR 1), Beast. D&D 5e SRD conversion."
+  },
+  {
+    "id": "giant-constrictor-snake",
+    "slug": "giant-constrictor-snake",
+    "name": "Giant Constrictor Snake",
+    "category": "combatant",
+    "type": "Beast",
+    "threatTier": "Tough",
+    "tierRating": 2,
+    "hp": 33,
+    "dr": 2,
+    "speeds": [
+      {
+        "value": 30,
+        "unit": "ft",
+        "mode": "walk"
+      },
+      {
+        "value": 30,
+        "unit": "ft",
+        "mode": "swim"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Bite",
+        "diceExpr": "1d6",
+        "damageType": "Piercing",
+        "note": ""
+      },
+      {
+        "name": "Constrict",
+        "diceExpr": "1d8",
+        "damageType": "Bludgeoning",
+        "note": ""
+      }
+    ],
+    "abilities": [],
+    "soulCore": null,
+    "native": [
+      "Wilderness"
+    ],
+    "notes": "Tough (TR 2), Beast. D&D 5e SRD conversion."
+  },
+  {
+    "id": "giant-crab",
+    "slug": "giant-crab",
+    "name": "Giant Crab",
+    "category": "combatant",
+    "type": "Beast",
+    "threatTier": "Easy",
+    "tierRating": 1,
+    "hp": 16,
+    "dr": 2,
+    "speeds": [
+      {
+        "value": 30,
+        "unit": "ft",
+        "mode": "walk"
+      },
+      {
+        "value": 30,
+        "unit": "ft",
+        "mode": "swim"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Claw",
+        "diceExpr": "1d6+2",
+        "damageType": "Bludgeoning",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Amphibious",
+        "description": "The crab can breathe air and water."
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Wilderness"
+    ],
+    "notes": "Easy (TR 1), Beast. D&D 5e SRD conversion."
+  },
+  {
+    "id": "giant-crocodile",
+    "slug": "giant-crocodile",
+    "name": "Giant Crocodile",
+    "category": "combatant",
+    "type": "Beast",
+    "threatTier": "Deadly",
+    "tierRating": 4,
+    "hp": 47,
+    "dr": 4,
+    "speeds": [
+      {
+        "value": 30,
+        "unit": "ft",
+        "mode": "walk"
+      },
+      {
+        "value": 50,
+        "unit": "ft",
+        "mode": "swim"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Bite",
+        "diceExpr": "2d10+1",
+        "damageType": "Piercing",
+        "note": ""
+      },
+      {
+        "name": "Tail",
+        "diceExpr": "1d8+4",
+        "damageType": "Bludgeoning",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Hold Breath",
+        "description": "The crocodile can hold its breath for 30 minutes."
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Wilderness"
+    ],
+    "notes": "Deadly (TR 4), Beast. D&D 5e SRD conversion."
+  },
+  {
+    "id": "giant-eagle",
+    "slug": "giant-eagle",
+    "name": "Giant Eagle",
+    "category": "combatant",
+    "type": "Beast",
+    "threatTier": "Tough",
+    "tierRating": 2,
+    "hp": 16,
+    "dr": 2,
+    "speeds": [
+      {
+        "value": 10,
+        "unit": "ft",
+        "mode": "walk"
+      },
+      {
+        "value": 80,
+        "unit": "ft",
+        "mode": "fly"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Beak",
+        "diceExpr": "1d6",
+        "damageType": "Piercing",
+        "note": ""
+      },
+      {
+        "name": "Talons",
+        "diceExpr": "1d6+2",
+        "damageType": "Slashing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Keen Sight",
+        "description": "The eagle has advantage on Wisdom (Perception) checks that rely on sight."
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Wilderness"
+    ],
+    "notes": "Tough (TR 2), Beast. D&D 5e SRD conversion."
+  },
+  {
+    "id": "giant-elk",
+    "slug": "giant-elk",
+    "name": "Giant Elk",
+    "category": "combatant",
+    "type": "Beast",
+    "threatTier": "Tough",
+    "tierRating": 2,
+    "hp": 23,
+    "dr": 2,
+    "speeds": [
+      {
+        "value": 60,
+        "unit": "ft",
+        "mode": "walk"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Ram",
+        "diceExpr": "1d4",
+        "damageType": "Bludgeoning",
+        "note": ""
+      },
+      {
+        "name": "Hooves",
+        "diceExpr": "1d8+1",
+        "damageType": "Bludgeoning",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Charge",
+        "description": "If the elk moves at least 20 ft. straight toward a target and then hits it with a ram attack on the same turn, the target takes an extra 7 (2d6) damage. If the target is a creature, it must succeed on a DC 14 Strength saving throw or be knocked prone."
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Wilderness"
+    ],
+    "notes": "Tough (TR 2), Beast. D&D 5e SRD conversion."
+  },
+  {
+    "id": "giant-fire-beetle",
+    "slug": "giant-fire-beetle",
+    "name": "Giant Fire Beetle",
+    "category": "combatant",
+    "type": "Beast",
+    "threatTier": "Easy",
+    "tierRating": 1,
+    "hp": 16,
+    "dr": 2,
+    "speeds": [
+      {
+        "value": 30,
+        "unit": "ft",
+        "mode": "walk"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Bite",
+        "diceExpr": "1d6+2",
+        "damageType": "Slashing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Illumination",
+        "description": "The beetle sheds bright light in a 10-foot radius and dim light for an additional 10 ft.."
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Wilderness"
+    ],
+    "notes": "Easy (TR 1), Beast. D&D 5e SRD conversion."
+  },
+  {
+    "id": "giant-frog",
+    "slug": "giant-frog",
+    "name": "Giant Frog",
+    "category": "combatant",
+    "type": "Beast",
+    "threatTier": "Easy",
+    "tierRating": 1,
+    "hp": 16,
+    "dr": 1,
+    "speeds": [
+      {
+        "value": 30,
+        "unit": "ft",
+        "mode": "walk"
+      },
+      {
+        "value": 30,
+        "unit": "ft",
+        "mode": "swim"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Bite",
+        "diceExpr": "1d6+2",
+        "damageType": "Piercing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Amphibious",
+        "description": "The frog can breathe air and water"
+      },
+      {
+        "name": "Standing Leap",
+        "description": "The frog's long jump is up to 20 ft. and its high jump is up to 10 ft., with or without a running start."
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Wilderness"
+    ],
+    "notes": "Easy (TR 1), Beast. D&D 5e SRD conversion."
+  },
+  {
+    "id": "giant-goat",
+    "slug": "giant-goat",
+    "name": "Giant Goat",
+    "category": "combatant",
+    "type": "Beast",
+    "threatTier": "Easy",
+    "tierRating": 1,
+    "hp": 16,
+    "dr": 1,
+    "speeds": [
+      {
+        "value": 40,
+        "unit": "ft",
+        "mode": "walk"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Ram",
+        "diceExpr": "1d4+2",
+        "damageType": "Bludgeoning",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Charge",
+        "description": "If the goat moves at least 20 ft. straight toward a target and then hits it with a ram attack on the same turn, the target takes an extra 5 (2d4) bludgeoning damage. If the target is a creature, it must succeed on a DC 13 Strength saving throw or be knocked prone."
+      },
+      {
+        "name": "Sure-Footed",
+        "description": "The goat has advantage on Strength and Dexterity saving throws made against effects that would knock it prone."
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Wilderness"
+    ],
+    "notes": "Easy (TR 1), Beast. D&D 5e SRD conversion."
+  },
+  {
+    "id": "giant-hyena",
+    "slug": "giant-hyena",
+    "name": "Giant Hyena",
+    "category": "combatant",
+    "type": "Beast",
+    "threatTier": "Tough",
+    "tierRating": 2,
+    "hp": 25,
+    "dr": 2,
+    "speeds": [
+      {
+        "value": 50,
+        "unit": "ft",
+        "mode": "walk"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Bite",
+        "diceExpr": "2d6+2",
+        "damageType": "Piercing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Rampage",
+        "description": "When the hyena reduces a creature to 0 hit points with a melee attack on its turn, the hyena can take a bonus action to move up to half its speed and make a bite attack."
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Wilderness"
+    ],
+    "notes": "Tough (TR 2), Beast. D&D 5e SRD conversion."
+  },
+  {
+    "id": "giant-lizard",
+    "slug": "giant-lizard",
+    "name": "Giant Lizard",
+    "category": "combatant",
+    "type": "Beast",
+    "threatTier": "Easy",
+    "tierRating": 1,
+    "hp": 16,
+    "dr": 1,
+    "speeds": [
+      {
+        "value": 30,
+        "unit": "ft",
+        "mode": "walk"
+      },
+      {
+        "value": 30,
+        "unit": "ft",
+        "mode": "climb"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Bite",
+        "diceExpr": "1d8",
+        "damageType": "Piercing",
+        "note": ""
+      }
+    ],
+    "abilities": [],
+    "soulCore": null,
+    "native": [
+      "Wilderness"
+    ],
+    "notes": "Easy (TR 1), Beast. D&D 5e SRD conversion."
+  },
+  {
+    "id": "giant-octopus",
+    "slug": "giant-octopus",
+    "name": "Giant Octopus",
+    "category": "combatant",
+    "type": "Beast",
+    "threatTier": "Tough",
+    "tierRating": 2,
+    "hp": 29,
+    "dr": 2,
+    "speeds": [
+      {
+        "value": 10,
+        "unit": "ft",
+        "mode": "walk"
+      },
+      {
+        "value": 60,
+        "unit": "ft",
+        "mode": "swim"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Tentacles",
+        "diceExpr": "2d6+2",
+        "damageType": "Bludgeoning",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Hold Breath",
+        "description": "While out of water, the octopus can hold its breath for 1 hour."
+      },
+      {
+        "name": "Underwater Camouflage",
+        "description": "The octopus has advantage on Dexterity (Stealth) checks made while underwater."
+      },
+      {
+        "name": "Water Breathing",
+        "description": "The octopus can breathe only underwater."
+      },
+      {
+        "name": "Ink Cloud",
+        "description": "A 20-foot-radius cloud of ink extends all around the octopus if it is underwater. The area is heavily obscured for 1 minute, although a significant current can disperse the ink. After releasing the ink, the octopus can use the Dash action… (Once per encounter.)"
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Coastal Waters",
+      "Wilderness"
+    ],
+    "notes": "Tough (TR 2), Beast. D&D 5e SRD conversion."
+  },
+  {
+    "id": "giant-owl",
+    "slug": "giant-owl",
+    "name": "Giant Owl",
+    "category": "combatant",
+    "type": "Beast",
+    "threatTier": "Easy",
+    "tierRating": 1,
+    "hp": 16,
+    "dr": 1,
+    "speeds": [
+      {
+        "value": 5,
+        "unit": "ft",
+        "mode": "walk"
+      },
+      {
+        "value": 60,
+        "unit": "ft",
+        "mode": "fly"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Talons",
+        "diceExpr": "1d6+2",
+        "damageType": "Slashing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Flyby",
+        "description": "The owl doesn't provoke opportunity attacks when it flies out of an enemy's reach."
+      },
+      {
+        "name": "Keen Hearing and Sight",
+        "description": "The owl has advantage on Wisdom (Perception) checks that rely on hearing or sight."
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Wilderness"
+    ],
+    "notes": "Easy (TR 1), Beast. D&D 5e SRD conversion."
+  },
+  {
+    "id": "giant-poisonous-snake",
+    "slug": "giant-poisonous-snake",
+    "name": "Giant Poisonous Snake",
+    "category": "combatant",
+    "type": "Beast",
+    "threatTier": "Easy",
+    "tierRating": 1,
+    "hp": 16,
+    "dr": 2,
+    "speeds": [
+      {
+        "value": 30,
+        "unit": "ft",
+        "mode": "walk"
+      },
+      {
+        "value": 30,
+        "unit": "ft",
+        "mode": "swim"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Bite",
+        "diceExpr": "1d4+2",
+        "damageType": "Piercing",
+        "note": ""
+      }
+    ],
+    "abilities": [],
+    "soulCore": null,
+    "native": [
+      "Wilderness"
+    ],
+    "notes": "Easy (TR 1), Beast. D&D 5e SRD conversion."
+  },
+  {
+    "id": "giant-rat",
+    "slug": "giant-rat",
+    "name": "Giant Rat",
+    "category": "combatant",
+    "type": "Beast",
+    "threatTier": "Easy",
+    "tierRating": 1,
+    "hp": 16,
+    "dr": 1,
+    "speeds": [
+      {
+        "value": 30,
+        "unit": "ft",
+        "mode": "walk"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Bite",
+        "diceExpr": "1d4+2",
+        "damageType": "Piercing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Keen Smell",
+        "description": "The rat has advantage on Wisdom (Perception) checks that rely on smell."
+      },
+      {
+        "name": "Pack Tactics",
+        "description": "The rat has advantage on an attack roll against a creature if at least one of the rat's allies is within 5 ft. of the creature and the ally isn't incapacitated."
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Wilderness"
+    ],
+    "notes": "Easy (TR 1), Beast. D&D 5e SRD conversion."
+  },
+  {
+    "id": "giant-rat-diseased",
+    "slug": "giant-rat-diseased",
+    "name": "Giant Rat (Diseased)",
+    "category": "combatant",
+    "type": "Beast",
+    "threatTier": "Easy",
+    "tierRating": 1,
+    "hp": 16,
+    "dr": 1,
+    "speeds": [
+      {
+        "value": 30,
+        "unit": "ft",
+        "mode": "walk"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Bite",
+        "diceExpr": "1d4+2",
+        "damageType": "Piercing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Keen Smell",
+        "description": "The rat has advantage on Wisdom (Perception) checks that rely on smell."
+      },
+      {
+        "name": "Pack Tactics",
+        "description": "The rat has advantage on an attack roll against a creature if at least one of the rat's allies is within 5 ft. of the creature and the ally isn't incapacitated."
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Wilderness"
+    ],
+    "notes": "Easy (TR 1), Beast. D&D 5e SRD conversion."
+  },
+  {
+    "id": "giant-scorpion",
+    "slug": "giant-scorpion",
+    "name": "Giant Scorpion",
+    "category": "combatant",
+    "type": "Beast",
+    "threatTier": "Tough",
+    "tierRating": 3,
+    "hp": 29,
+    "dr": 3,
+    "speeds": [
+      {
+        "value": 40,
+        "unit": "ft",
+        "mode": "walk"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Claw",
+        "diceExpr": "1d8+4",
+        "damageType": "Bludgeoning",
+        "note": ""
+      },
+      {
+        "name": "Sting",
+        "diceExpr": "1d8",
+        "damageType": "Piercing",
+        "note": ""
+      }
+    ],
+    "abilities": [],
+    "soulCore": null,
+    "native": [
+      "Wilderness"
+    ],
+    "notes": "Tough (TR 3), Beast. D&D 5e SRD conversion."
+  },
+  {
+    "id": "giant-sea-horse",
+    "slug": "giant-sea-horse",
+    "name": "Giant Sea Horse",
+    "category": "combatant",
+    "type": "Beast",
+    "threatTier": "Easy",
+    "tierRating": 1,
+    "hp": 16,
+    "dr": 2,
+    "speeds": [
+      {
+        "value": 0,
+        "unit": "ft",
+        "mode": "walk"
+      },
+      {
+        "value": 40,
+        "unit": "ft",
+        "mode": "swim"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Ram",
+        "diceExpr": "1d6+2",
+        "damageType": "Bludgeoning",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Charge",
+        "description": "If the sea horse moves at least 20 ft. straight toward a target and then hits it with a ram attack on the same turn, the target takes an extra 7 (2d6) bludgeoning damage. If the target is a creature, it must succeed on a DC 11 Strength saving throw or be knocked prone."
+      },
+      {
+        "name": "Water Breathing",
+        "description": "The sea horse can breathe only underwater."
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Coastal Waters",
+      "Wilderness"
+    ],
+    "notes": "Easy (TR 1), Beast. D&D 5e SRD conversion."
+  },
+  {
+    "id": "giant-shark",
+    "slug": "giant-shark",
+    "name": "Giant Shark",
+    "category": "combatant",
+    "type": "Beast",
+    "threatTier": "Deadly",
+    "tierRating": 4,
+    "hp": 69,
+    "dr": 4,
+    "speeds": [
+      {
+        "value": 0,
+        "unit": "ft",
+        "mode": "walk"
+      },
+      {
+        "value": 50,
+        "unit": "ft",
+        "mode": "swim"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Bite",
+        "diceExpr": "3d10+2",
+        "damageType": "Piercing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Blood Frenzy",
+        "description": "The shark has advantage on melee attack rolls against any creature that doesn't have all its hit points."
+      },
+      {
+        "name": "Water Breathing",
+        "description": "The shark can breathe only underwater."
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Coastal Waters",
+      "Wilderness"
+    ],
+    "notes": "Deadly (TR 4), Beast. D&D 5e SRD conversion."
+  },
+  {
+    "id": "giant-spider",
+    "slug": "giant-spider",
+    "name": "Giant Spider",
+    "category": "combatant",
+    "type": "Beast",
+    "threatTier": "Tough",
+    "tierRating": 2,
+    "hp": 16,
+    "dr": 2,
+    "speeds": [
+      {
+        "value": 30,
+        "unit": "ft",
+        "mode": "walk"
+      },
+      {
+        "value": 30,
+        "unit": "ft",
+        "mode": "climb"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Bite",
+        "diceExpr": "1d8+4",
+        "damageType": "Piercing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Spider Climb",
+        "description": "The spider can climb difficult surfaces, including upside down on ceilings, without needing to make an ability check."
+      },
+      {
+        "name": "Web Sense",
+        "description": "While in contact with a web, the spider knows the exact location of any other creature in contact with the same web."
+      },
+      {
+        "name": "Web Walker",
+        "description": "The spider ignores movement restrictions caused by webbing."
+      },
+      {
+        "name": "Web",
+        "description": "Ranged Weapon Attack: +5 to hit, range 30/60 ft., one creature. Hit: The target is restrained by webbing. As an action, the restrained target can make a DC 12 Strength check, bursting the webbing on a success. The webbing can also be… (Once per encounter.)"
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Wilderness"
+    ],
+    "notes": "Tough (TR 2), Beast. D&D 5e SRD conversion."
+  },
+  {
+    "id": "giant-toad",
+    "slug": "giant-toad",
+    "name": "Giant Toad",
+    "category": "combatant",
+    "type": "Beast",
+    "threatTier": "Tough",
+    "tierRating": 2,
+    "hp": 21,
+    "dr": 2,
+    "speeds": [
+      {
+        "value": 20,
+        "unit": "ft",
+        "mode": "walk"
+      },
+      {
+        "value": 40,
+        "unit": "ft",
+        "mode": "swim"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Bite",
+        "diceExpr": "2d10",
+        "damageType": "Piercing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Amphibious",
+        "description": "The toad can breathe air and water"
+      },
+      {
+        "name": "Standing Leap",
+        "description": "The toad's long jump is up to 20 ft. and its high jump is up to 10 ft., with or without a running start."
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Wilderness"
+    ],
+    "notes": "Tough (TR 2), Beast. D&D 5e SRD conversion."
+  },
+  {
+    "id": "giant-vulture",
+    "slug": "giant-vulture",
+    "name": "Giant Vulture",
+    "category": "combatant",
+    "type": "Beast",
+    "threatTier": "Tough",
+    "tierRating": 2,
+    "hp": 16,
+    "dr": 2,
+    "speeds": [
+      {
+        "value": 10,
+        "unit": "ft",
+        "mode": "walk"
+      },
+      {
+        "value": 60,
+        "unit": "ft",
+        "mode": "fly"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Beak",
+        "diceExpr": "1d4+1",
+        "damageType": "Piercing",
+        "note": ""
+      },
+      {
+        "name": "Talons",
+        "diceExpr": "1d6+1",
+        "damageType": "Slashing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Keen Sight and Smell",
+        "description": "The vulture has advantage on Wisdom (Perception) checks that rely on sight or smell."
+      },
+      {
+        "name": "Pack Tactics",
+        "description": "The vulture has advantage on an attack roll against a creature if at least one of the vulture's allies is within 5 ft. of the creature and the ally isn't incapacitated."
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Wilderness"
+    ],
+    "notes": "Tough (TR 2), Beast. D&D 5e SRD conversion."
+  },
+  {
+    "id": "giant-wasp",
+    "slug": "giant-wasp",
+    "name": "Giant Wasp",
+    "category": "combatant",
+    "type": "Beast",
+    "threatTier": "Easy",
+    "tierRating": 1,
+    "hp": 16,
+    "dr": 1,
+    "speeds": [
+      {
+        "value": 10,
+        "unit": "ft",
+        "mode": "walk"
+      },
+      {
+        "value": 50,
+        "unit": "ft",
+        "mode": "fly"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Sting",
+        "diceExpr": "1d6+2",
+        "damageType": "Piercing",
+        "note": ""
+      }
+    ],
+    "abilities": [],
+    "soulCore": null,
+    "native": [
+      "Wilderness"
+    ],
+    "notes": "Easy (TR 1), Beast. D&D 5e SRD conversion."
+  },
+  {
+    "id": "giant-weasel",
+    "slug": "giant-weasel",
+    "name": "Giant Weasel",
+    "category": "combatant",
+    "type": "Beast",
+    "threatTier": "Easy",
+    "tierRating": 1,
+    "hp": 16,
+    "dr": 2,
+    "speeds": [
+      {
+        "value": 40,
+        "unit": "ft",
+        "mode": "walk"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Bite",
+        "diceExpr": "1d4+2",
+        "damageType": "Piercing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Keen Hearing and Smell",
+        "description": "The weasel has advantage on Wisdom (Perception) checks that rely on hearing or smell."
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Wilderness"
+    ],
+    "notes": "Easy (TR 1), Beast. D&D 5e SRD conversion."
+  },
+  {
+    "id": "giant-wolf-spider",
+    "slug": "giant-wolf-spider",
+    "name": "Giant Wolf Spider",
+    "category": "combatant",
+    "type": "Beast",
+    "threatTier": "Easy",
+    "tierRating": 1,
+    "hp": 16,
+    "dr": 2,
+    "speeds": [
+      {
+        "value": 40,
+        "unit": "ft",
+        "mode": "walk"
+      },
+      {
+        "value": 40,
+        "unit": "ft",
+        "mode": "climb"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Bite",
+        "diceExpr": "1d6+2",
+        "damageType": "Piercing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Spider Climb",
+        "description": "The spider can climb difficult surfaces, including upside down on ceilings, without needing to make an ability check."
+      },
+      {
+        "name": "Web Sense",
+        "description": "While in contact with a web, the spider knows the exact location of any other creature in contact with the same web."
+      },
+      {
+        "name": "Web Walker",
+        "description": "The spider ignores movement restrictions caused by webbing."
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Wilderness"
+    ],
+    "notes": "Easy (TR 1), Beast. D&D 5e SRD conversion."
+  },
+  {
+    "id": "gibbering-mouther",
+    "slug": "gibbering-mouther",
+    "name": "Gibbering Mouther",
+    "category": "combatant",
+    "type": "Aberration",
+    "threatTier": "Tough",
+    "tierRating": 2,
+    "hp": 37,
+    "dr": 2,
+    "speeds": [
+      {
+        "value": 10,
+        "unit": "ft",
+        "mode": "walk"
+      },
+      {
+        "value": 10,
+        "unit": "ft",
+        "mode": "swim"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Bites",
+        "diceExpr": "2d6+2",
+        "damageType": "Piercing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Aberrant Ground",
+        "description": "The ground in a 10-foot radius around the mouther is doughlike difficult terrain. Each creature that starts its turn in that area must succeed on a DC 10 Strength saving throw or have its speed reduced to 0 until the start of its next turn."
+      },
+      {
+        "name": "Gibbering",
+        "description": "The mouther babbles incoherently while it can see any creature and isn't incapacitated. Each creature that starts its turn within 20 feet of the mouther and can hear the gibbering must succeed on a DC 10 Wisdom saving throw. On a failure, the creature can't take reactions until the start of its…"
+      },
+      {
+        "name": "Blinding Spittle",
+        "description": "The mouther spits a chemical glob at a point it can see within 15 feet of it. The glob explodes in a blinding flash of light on impact. Each creature within 5 feet of the flash must succeed on a DC 13 Dexterity saving throw or be blinded… (Once per encounter.)"
+      },
+      {
+        "name": "Steadfast Form",
+        "description": "Cannot be prone."
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "The Underdark"
+    ],
+    "notes": "Tough (TR 2), Aberration. D&D 5e SRD conversion."
+  },
+  {
+    "id": "glabrezu",
+    "slug": "glabrezu",
+    "name": "Glabrezu",
+    "category": "combatant",
+    "type": "Fiend",
+    "threatTier": "Deadly",
+    "tierRating": 5,
+    "hp": 70,
+    "dr": 5,
+    "speeds": [
+      {
+        "value": 40,
+        "unit": "ft",
+        "mode": "walk"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Pincer",
+        "diceExpr": "3d10+2",
+        "damageType": "Bludgeoning",
+        "note": ""
+      },
+      {
+        "name": "Fist",
+        "diceExpr": "3d4+1",
+        "damageType": "Bludgeoning",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Innate Spellcasting",
+        "description": "The glabrezu's spellcasting ability is Intelligence (spell save DC 16). (Innate magic — see notes.)"
+      },
+      {
+        "name": "Magic Resistance",
+        "description": "The glabrezu has advantage on saving throws against spells and other magical effects."
+      },
+      {
+        "name": "Hardened Vitality",
+        "description": "Immune to Poison damage; cannot be poisoned."
+      },
+      {
+        "name": "Cold-Hardened",
+        "description": "Takes half damage from Cold attacks"
+      },
+      {
+        "name": "Fire-Hardened",
+        "description": "Takes half damage from Fire attacks"
+      },
+      {
+        "name": "Lightning-Hardened",
+        "description": "Takes half damage from Lightning attacks"
+      },
+      {
+        "name": "Mundane Ward",
+        "description": "Takes half damage from nonmagical weapons"
+      }
+    ],
+    "soulCore": {
+      "type": "Infernal",
+      "dc": 17
+    },
+    "native": [
+      "The Lower Planes"
+    ],
+    "notes": "Deadly (TR 5), Fiend. D&D 5e SRD conversion."
+  },
+  {
+    "id": "gladiator",
+    "slug": "gladiator",
+    "name": "Gladiator",
+    "category": "combatant",
+    "type": "Humanoid",
+    "threatTier": "Deadly",
+    "tierRating": 4,
+    "hp": 62,
+    "dr": 4,
+    "speeds": [
+      {
+        "value": 30,
+        "unit": "ft",
+        "mode": "walk"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Shield Bash",
+        "diceExpr": "8d4",
+        "damageType": "Bludgeoning",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Brave",
+        "description": "The gladiator has advantage on saving throws against being frightened."
+      },
+      {
+        "name": "Brute",
+        "description": "A melee weapon deals one extra die of its damage when the gladiator hits with it (included in the attack)."
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Settlements"
+    ],
+    "notes": "Deadly (TR 4), Humanoid. D&D 5e SRD conversion."
+  },
+  {
+    "id": "gnoll",
+    "slug": "gnoll",
+    "name": "Gnoll",
+    "category": "combatant",
+    "type": "Humanoid",
+    "threatTier": "Easy",
+    "tierRating": 1,
+    "hp": 16,
+    "dr": 2,
+    "speeds": [
+      {
+        "value": 30,
+        "unit": "ft",
+        "mode": "walk"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Bite",
+        "diceExpr": "1d4",
+        "damageType": "Piercing",
+        "note": ""
+      },
+      {
+        "name": "Longbow",
+        "diceExpr": "1d4",
+        "damageType": "Piercing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Rampage",
+        "description": "When the gnoll reduces a creature to 0 hit points with a melee attack on its turn, the gnoll can take a bonus action to move up to half its speed and make a bite attack."
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Settlements"
+    ],
+    "notes": "Easy (TR 1), Humanoid. D&D 5e SRD conversion."
+  },
+  {
+    "id": "goat",
+    "slug": "goat",
+    "name": "Goat",
+    "category": "combatant",
+    "type": "Beast",
+    "threatTier": "Easy",
+    "tierRating": 1,
+    "hp": 16,
+    "dr": 1,
+    "speeds": [
+      {
+        "value": 40,
+        "unit": "ft",
+        "mode": "walk"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Ram",
+        "diceExpr": "1d4+2",
+        "damageType": "Bludgeoning",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Charge",
+        "description": "If the goat moves at least 20 ft. straight toward a target and then hits it with a ram attack on the same turn, the target takes an extra 2 (1d4) bludgeoning damage. If the target is a creature, it must succeed on a DC 10 Strength saving throw or be knocked prone."
+      },
+      {
+        "name": "Sure-Footed",
+        "description": "The goat has advantage on Strength and Dexterity saving throws made against effects that would knock it prone."
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Wilderness"
+    ],
+    "notes": "Easy (TR 1), Beast. D&D 5e SRD conversion."
+  },
+  {
+    "id": "goblin",
+    "slug": "goblin",
+    "name": "Goblin",
+    "category": "combatant",
+    "type": "Humanoid",
+    "threatTier": "Easy",
+    "tierRating": 1,
+    "hp": 16,
+    "dr": 2,
+    "speeds": [
+      {
+        "value": 30,
+        "unit": "ft",
+        "mode": "walk"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Scimitar",
+        "diceExpr": "1d4",
+        "damageType": "Slashing",
+        "note": ""
+      },
+      {
+        "name": "Shortbow",
+        "diceExpr": "1d4",
+        "damageType": "Piercing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Nimble Escape",
+        "description": "The goblin can take the Disengage or Hide action as a bonus action on each of its turns."
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Settlements"
+    ],
+    "notes": "Easy (TR 1), Humanoid. D&D 5e SRD conversion."
+  },
+  {
+    "id": "goblin-warrior",
+    "slug": "goblin-warrior",
+    "name": "Goblin Warrior",
+    "category": "combatant",
+    "type": "Humanoid",
+    "threatTier": "Tough",
+    "tierRating": 2,
+    "hp": 5,
+    "dr": 5,
+    "speeds": [
+      {
+        "value": 30,
+        "unit": "ft",
+        "mode": "walk"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Short Sword",
+        "diceExpr": "1d6+1",
+        "damageType": "Slashing",
+        "note": ""
+      },
+      {
+        "name": "Shortbow",
+        "diceExpr": "1d6",
+        "damageType": "Piercing",
+        "note": "Range 80/320"
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Nimble Escape",
+        "description": "Can disengage or hide as a bonus action"
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Caves",
+      "Ruins"
+    ],
+    "notes": "Tough (TR 2), Humanoid. D&D 5e SRD conversion."
+  },
+  {
+    "id": "gold-dragon-wyrmling",
+    "slug": "gold-dragon-wyrmling",
+    "name": "Gold Dragon Wyrmling",
+    "category": "combatant",
+    "type": "Dragon",
+    "threatTier": "Tough",
+    "tierRating": 3,
+    "hp": 33,
+    "dr": 4,
+    "speeds": [
+      {
+        "value": 30,
+        "unit": "ft",
+        "mode": "walk"
+      },
+      {
+        "value": 60,
+        "unit": "ft",
+        "mode": "fly"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Bite",
+        "diceExpr": "2d10+2",
+        "damageType": "Piercing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Amphibious",
+        "description": "The dragon can breathe air and water."
+      },
+      {
+        "name": "Breath Weapons",
+        "description": "The dragon uses one of the following breath weapons. Fire Breath. The dragon exhales fire in a 15-foot cone. Each creature in that area must make a DC 13 Dexterity saving throw, taking 22 (4d10) fire damage on a failed save, or half as… (Once per encounter.)"
+      },
+      {
+        "name": "Fireward",
+        "description": "Immune to Fire damage"
+      }
+    ],
+    "soulCore": {
+      "type": "Infernal",
+      "dc": 15
+    },
+    "native": [
+      "Mountains"
+    ],
+    "notes": "Tough (TR 3), Dragon. D&D 5e SRD conversion."
+  },
+  {
+    "id": "gorgon",
+    "slug": "gorgon",
+    "name": "Gorgon",
+    "category": "combatant",
+    "type": "Monstrosity",
+    "threatTier": "Deadly",
+    "tierRating": 4,
+    "hp": 63,
+    "dr": 4,
+    "speeds": [
+      {
+        "value": 40,
+        "unit": "ft",
+        "mode": "walk"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Gore",
+        "diceExpr": "2d12",
+        "damageType": "Piercing",
+        "note": ""
+      },
+      {
+        "name": "Hooves",
+        "diceExpr": "2d10",
+        "damageType": "Bludgeoning",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Trampling Charge",
+        "description": "If the gorgon moves at least 20 feet straight toward a creature and then hits it with a gore attack on the same turn, that target must succeed on a DC 16 Strength saving throw or be knocked prone. If the target is prone, the gorgon can make one attack with its hooves against it as a bonus action."
+      },
+      {
+        "name": "Petrifying Breath",
+        "description": "The gorgon exhales petrifying gas in a 30-foot cone. Each creature in that area must succeed on a DC 13 Constitution saving throw. On a failed save, a target begins to turn to stone and is restrained. The restrained target must repeat the… (Once per encounter.)"
+      },
+      {
+        "name": "Steadfast Form",
+        "description": "Cannot be petrified."
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Wilderness"
+    ],
+    "notes": "Deadly (TR 4), Monstrosity. D&D 5e SRD conversion."
+  },
+  {
+    "id": "gray-ooze",
+    "slug": "gray-ooze",
+    "name": "Gray Ooze",
+    "category": "combatant",
+    "type": "Ooze",
+    "threatTier": "Easy",
+    "tierRating": 1,
+    "hp": 16,
+    "dr": 1,
+    "speeds": [
+      {
+        "value": 10,
+        "unit": "ft",
+        "mode": "walk"
+      },
+      {
+        "value": 10,
+        "unit": "ft",
+        "mode": "climb"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Pseudopod",
+        "diceExpr": "1d6+2",
+        "damageType": "Bludgeoning",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Amorphous",
+        "description": "The ooze can move through a space as narrow as 1 inch wide without squeezing."
+      },
+      {
+        "name": "Corrode Metal",
+        "description": "Any nonmagical weapon made of metal that hits the ooze corrodes. After dealing damage, the weapon takes a permanent and cumulative -1 penalty to damage rolls. If its penalty drops to -5, the weapon is destroyed. Nonmagical ammunition made of metal that hits the ooze is destroyed after dealing…"
+      },
+      {
+        "name": "False Appearance",
+        "description": "While the ooze remains motionless, it is indistinguishable from an oily pool or wet rock."
+      },
+      {
+        "name": "Acid-Hardened",
+        "description": "Takes half damage from Acid attacks"
+      },
+      {
+        "name": "Cold-Hardened",
+        "description": "Takes half damage from Cold attacks"
+      },
+      {
+        "name": "Fire-Hardened",
+        "description": "Takes half damage from Fire attacks"
+      },
+      {
+        "name": "Steadfast Form",
+        "description": "Cannot be blinded, charmed, deafened, exhausted, frightened, prone."
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Caverns"
+    ],
+    "notes": "Easy (TR 1), Ooze. D&D 5e SRD conversion."
+  },
+  {
+    "id": "green-dragon-wyrmling",
+    "slug": "green-dragon-wyrmling",
+    "name": "Green Dragon Wyrmling",
+    "category": "combatant",
+    "type": "Dragon",
+    "threatTier": "Tough",
+    "tierRating": 2,
+    "hp": 21,
+    "dr": 3,
+    "speeds": [
+      {
+        "value": 30,
+        "unit": "ft",
+        "mode": "walk"
+      },
+      {
+        "value": 60,
+        "unit": "ft",
+        "mode": "fly"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Bite",
+        "diceExpr": "2d10",
+        "damageType": "Piercing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Amphibious",
+        "description": "The dragon can breathe air and water."
+      },
+      {
+        "name": "Poison Breath",
+        "description": "The dragon exhales poisonous gas in a 15-foot cone. Each creature in that area must make a DC 11 Constitution saving throw, taking 21 (6d6) poison damage on a failed save, or half as much damage on a successful one. (Once per encounter.)"
+      },
+      {
+        "name": "Hardened Vitality",
+        "description": "Immune to Poison damage; cannot be poisoned."
+      }
+    ],
+    "soulCore": {
+      "type": "Venom",
+      "dc": 14
+    },
+    "native": [
+      "Mountains"
+    ],
+    "notes": "Tough (TR 2), Dragon. D&D 5e SRD conversion."
+  },
+  {
+    "id": "green-hag",
+    "slug": "green-hag",
+    "name": "Green Hag",
+    "category": "combatant",
+    "type": "Fey",
+    "threatTier": "Tough",
+    "tierRating": 3,
+    "hp": 45,
+    "dr": 4,
+    "speeds": [
+      {
+        "value": 30,
+        "unit": "ft",
+        "mode": "walk"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Claws",
+        "diceExpr": "3d8",
+        "damageType": "Slashing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Amphibious",
+        "description": "The hag can breathe air and water."
+      },
+      {
+        "name": "Innate Spellcasting",
+        "description": "The hag's innate spellcasting ability is Charisma (spell save DC 12). (Innate magic — see notes.)"
+      },
+      {
+        "name": "Mimicry",
+        "description": "The hag can mimic animal sounds and humanoid voices. A creature that hears the sounds can tell they are imitations with a successful DC 14 Wisdom (Insight) check."
+      }
+    ],
+    "soulCore": {
+      "type": "Naturebound",
+      "dc": 15
+    },
+    "native": [
+      "Forests"
+    ],
+    "notes": "Tough (TR 3), Fey. D&D 5e SRD conversion."
+  },
+  {
+    "id": "grick",
+    "slug": "grick",
+    "name": "Grick",
+    "category": "combatant",
+    "type": "Monstrosity",
+    "threatTier": "Tough",
+    "tierRating": 2,
+    "hp": 16,
+    "dr": 2,
+    "speeds": [
+      {
+        "value": 30,
+        "unit": "ft",
+        "mode": "walk"
+      },
+      {
+        "value": 30,
+        "unit": "ft",
+        "mode": "climb"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Tentacles",
+        "diceExpr": "1d6+3",
+        "damageType": "Slashing",
+        "note": ""
+      },
+      {
+        "name": "Beak",
+        "diceExpr": "1d6",
+        "damageType": "Piercing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Stone Camouflage",
+        "description": "The grick has advantage on Dexterity (Stealth) checks made to hide in rocky terrain."
+      },
+      {
+        "name": "Mundane Ward",
+        "description": "Takes half damage from nonmagical weapons"
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Wilderness"
+    ],
+    "notes": "Tough (TR 2), Monstrosity. D&D 5e SRD conversion."
+  },
+  {
+    "id": "griffon",
+    "slug": "griffon",
+    "name": "Griffon",
+    "category": "combatant",
+    "type": "Monstrosity",
+    "threatTier": "Tough",
+    "tierRating": 2,
+    "hp": 32,
+    "dr": 2,
+    "speeds": [
+      {
+        "value": 30,
+        "unit": "ft",
+        "mode": "walk"
+      },
+      {
+        "value": 80,
+        "unit": "ft",
+        "mode": "fly"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Beak",
+        "diceExpr": "1d6",
+        "damageType": "Piercing",
+        "note": ""
+      },
+      {
+        "name": "Claws",
+        "diceExpr": "1d6+1",
+        "damageType": "Slashing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Keen Sight",
+        "description": "The griffon has advantage on Wisdom (Perception) checks that rely on sight."
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Wilderness"
+    ],
+    "notes": "Tough (TR 2), Monstrosity. D&D 5e SRD conversion."
+  },
+  {
+    "id": "grimlock",
+    "slug": "grimlock",
+    "name": "Grimlock",
+    "category": "combatant",
+    "type": "Humanoid",
+    "threatTier": "Easy",
+    "tierRating": 1,
+    "hp": 16,
+    "dr": 1,
+    "speeds": [
+      {
+        "value": 30,
+        "unit": "ft",
+        "mode": "walk"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Spiked Bone Club",
+        "diceExpr": "1d4+2",
+        "damageType": "Bludgeoning",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Blind Senses",
+        "description": "The grimlock can't use its blindsight while deafened and unable to smell."
+      },
+      {
+        "name": "Keen Hearing and Smell",
+        "description": "The grimlock has advantage on Wisdom (Perception) checks that rely on hearing or smell."
+      },
+      {
+        "name": "Stone Camouflage",
+        "description": "The grimlock has advantage on Dexterity (Stealth) checks made to hide in rocky terrain."
+      },
+      {
+        "name": "Steadfast Form",
+        "description": "Cannot be blinded."
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Settlements"
+    ],
+    "notes": "Easy (TR 1), Humanoid. D&D 5e SRD conversion."
+  },
+  {
+    "id": "guard",
+    "slug": "guard",
+    "name": "Guard",
+    "category": "combatant",
+    "type": "Humanoid",
+    "threatTier": "Easy",
+    "tierRating": 1,
+    "hp": 16,
+    "dr": 2,
+    "speeds": [
+      {
+        "value": 30,
+        "unit": "ft",
+        "mode": "walk"
+      }
+    ],
+    "attacks": [],
+    "abilities": [],
+    "soulCore": null,
+    "native": [
+      "Settlements"
+    ],
+    "notes": "Easy (TR 1), Humanoid. D&D 5e SRD conversion."
+  },
+  {
+    "id": "guardian-naga",
+    "slug": "guardian-naga",
+    "name": "Guardian Naga",
+    "category": "combatant",
+    "type": "Monstrosity",
+    "threatTier": "Deadly",
+    "tierRating": 5,
+    "hp": 70,
+    "dr": 5,
+    "speeds": [
+      {
+        "value": 40,
+        "unit": "ft",
+        "mode": "walk"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Bite",
+        "diceExpr": "6d8",
+        "damageType": "Piercing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Rejuvenation",
+        "description": "If it dies, the naga returns to life in 1d6 days and regains all its hit points. Only a wish spell can prevent this trait from functioning."
+      },
+      {
+        "name": "Spellcasting",
+        "description": "The naga is an 11th-level spellcaster. (Innate magic — see notes.)"
+      },
+      {
+        "name": "Hardened Vitality",
+        "description": "Immune to Poison damage; cannot be poisoned."
+      },
+      {
+        "name": "Steadfast Form",
+        "description": "Cannot be charmed."
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Wilderness"
+    ],
+    "notes": "Deadly (TR 5), Monstrosity. D&D 5e SRD conversion."
+  },
+  {
+    "id": "gynosphinx",
+    "slug": "gynosphinx",
+    "name": "Gynosphinx",
+    "category": "combatant",
+    "type": "Monstrosity",
+    "threatTier": "Legendary",
+    "tierRating": 6,
+    "hp": 75,
+    "dr": 6,
+    "speeds": [
+      {
+        "value": 40,
+        "unit": "ft",
+        "mode": "walk"
+      },
+      {
+        "value": 60,
+        "unit": "ft",
+        "mode": "fly"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Claw",
+        "diceExpr": "7d8+2",
+        "damageType": "Slashing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Inscrutable",
+        "description": "The sphinx is immune to any effect that would sense its emotions or read its thoughts, as well as any divination spell that it refuses. Wisdom (Insight) checks made to ascertain the sphinx's intentions or sincerity have disadvantage."
+      },
+      {
+        "name": "Magic Weapons",
+        "description": "The sphinx's weapon attacks are magical."
+      },
+      {
+        "name": "Spellcasting",
+        "description": "The sphinx is a 9th-level spellcaster. (Innate magic — see notes.)"
+      },
+      {
+        "name": "Psychicward",
+        "description": "Immune to Psychic damage"
+      },
+      {
+        "name": "Mundane Ward",
+        "description": "Takes half damage from nonmagical weapons"
+      },
+      {
+        "name": "Steadfast Form",
+        "description": "Cannot be charmed, frightened."
+      },
+      {
+        "name": "Legendary Trait",
+        "description": "Acts twice between each player's turn (bonus minor actions). Unshakeable 3/long rest (negate a failed save or a critical hit against it). [Extrapolated TR6 band — unplaytested.]"
+      }
+    ],
+    "soulCore": {
+      "type": "Naturebound",
+      "dc": 18
+    },
+    "native": [
+      "Wilderness"
+    ],
+    "notes": "Legendary (TR 6), Monstrosity. D&D 5e SRD conversion."
+  },
+  {
+    "id": "half-red-dragon-veteran",
+    "slug": "half-red-dragon-veteran",
+    "name": "Half-Red Dragon Veteran",
+    "category": "combatant",
+    "type": "Humanoid",
+    "threatTier": "Deadly",
+    "tierRating": 4,
+    "hp": 36,
+    "dr": 4,
+    "speeds": [
+      {
+        "value": 30,
+        "unit": "ft",
+        "mode": "walk"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Shortsword",
+        "diceExpr": "5d6+2",
+        "damageType": "Piercing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Fire Breath",
+        "description": "The veteran exhales fire in a 15-foot cone. Each creature in that area must make a DC 15 Dexterity saving throw, taking 24 (7d6) fire damage on a failed save, or half as much damage on a successful one. (Once per encounter.)"
+      },
+      {
+        "name": "Fire-Hardened",
+        "description": "Takes half damage from Fire attacks"
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Settlements"
+    ],
+    "notes": "Deadly (TR 4), Humanoid. D&D 5e SRD conversion."
+  },
+  {
+    "id": "harpy",
+    "slug": "harpy",
+    "name": "Harpy",
+    "category": "combatant",
+    "type": "Monstrosity",
+    "threatTier": "Tough",
+    "tierRating": 2,
+    "hp": 21,
+    "dr": 2,
+    "speeds": [
+      {
+        "value": 20,
+        "unit": "ft",
+        "mode": "walk"
+      },
+      {
+        "value": 40,
+        "unit": "ft",
+        "mode": "fly"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Claws",
+        "diceExpr": "1d4+2",
+        "damageType": "Slashing",
+        "note": ""
+      },
+      {
+        "name": "Club",
+        "diceExpr": "1d4+1",
+        "damageType": "Bludgeoning",
+        "note": ""
+      }
+    ],
+    "abilities": [],
+    "soulCore": null,
+    "native": [
+      "Wilderness"
+    ],
+    "notes": "Tough (TR 2), Monstrosity. D&D 5e SRD conversion."
+  },
+  {
+    "id": "hawk",
+    "slug": "hawk",
+    "name": "Hawk",
+    "category": "combatant",
+    "type": "Beast",
+    "threatTier": "Easy",
+    "tierRating": 1,
+    "hp": 16,
+    "dr": 2,
+    "speeds": [
+      {
+        "value": 10,
+        "unit": "ft",
+        "mode": "walk"
+      },
+      {
+        "value": 60,
+        "unit": "ft",
+        "mode": "fly"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Talons",
+        "diceExpr": "1d6+2",
+        "damageType": "Slashing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Keen Sight",
+        "description": "The hawk has advantage on Wisdom (Perception) checks that rely on sight."
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Wilderness"
+    ],
+    "notes": "Easy (TR 1), Beast. D&D 5e SRD conversion."
+  },
+  {
+    "id": "hell-hound",
+    "slug": "hell-hound",
+    "name": "Hell Hound",
+    "category": "combatant",
+    "type": "Fiend",
+    "threatTier": "Tough",
+    "tierRating": 3,
+    "hp": 25,
+    "dr": 3,
+    "speeds": [
+      {
+        "value": 50,
+        "unit": "ft",
+        "mode": "walk"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Bite",
+        "diceExpr": "3d8",
+        "damageType": "Piercing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Keen Hearing and Smell",
+        "description": "The hound has advantage on Wisdom (Perception) checks that rely on hearing or smell."
+      },
+      {
+        "name": "Pack Tactics",
+        "description": "The hound has advantage on an attack roll against a creature if at least one of the hound's allies is within 5 ft. of the creature and the ally isn't incapacitated."
+      },
+      {
+        "name": "Fire Breath",
+        "description": "The hound exhales fire in a 15-foot cone. Each creature in that area must make a DC 12 Dexterity saving throw, taking 21 (6d6) fire damage on a failed save, or half as much damage on a successful one. (Once per encounter.)"
+      },
+      {
+        "name": "Fireward",
+        "description": "Immune to Fire damage"
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "The Nine Hells",
+      "The Lower Planes"
+    ],
+    "notes": "Tough (TR 3), Fiend. D&D 5e SRD conversion."
+  },
+  {
+    "id": "hezrou",
+    "slug": "hezrou",
+    "name": "Hezrou",
+    "category": "combatant",
+    "type": "Fiend",
+    "threatTier": "Deadly",
+    "tierRating": 5,
+    "hp": 70,
+    "dr": 5,
+    "speeds": [
+      {
+        "value": 30,
+        "unit": "ft",
+        "mode": "walk"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Bite",
+        "diceExpr": "2d10",
+        "damageType": "Piercing",
+        "note": ""
+      },
+      {
+        "name": "Claws",
+        "diceExpr": "5d6",
+        "damageType": "Slashing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Magic Resistance",
+        "description": "The hezrou has advantage on saving throws against spells and other magical effects."
+      },
+      {
+        "name": "Stench",
+        "description": "Any creature that starts its turn within 10 feet of the hezrou must succeed on a DC 14 Constitution saving throw or be poisoned until the start of its next turn. On a successful saving throw, the creature is immune to the hezrou's stench for 24 hours."
+      },
+      {
+        "name": "Hardened Vitality",
+        "description": "Immune to Poison damage; cannot be poisoned."
+      },
+      {
+        "name": "Cold-Hardened",
+        "description": "Takes half damage from Cold attacks"
+      },
+      {
+        "name": "Fire-Hardened",
+        "description": "Takes half damage from Fire attacks"
+      },
+      {
+        "name": "Lightning-Hardened",
+        "description": "Takes half damage from Lightning attacks"
+      },
+      {
+        "name": "Mundane Ward",
+        "description": "Takes half damage from nonmagical weapons"
+      }
+    ],
+    "soulCore": {
+      "type": "Infernal",
+      "dc": 17
+    },
+    "native": [
+      "The Lower Planes"
+    ],
+    "notes": "Deadly (TR 5), Fiend. D&D 5e SRD conversion."
+  },
+  {
+    "id": "hill-giant",
+    "slug": "hill-giant",
+    "name": "Hill Giant",
+    "category": "combatant",
+    "type": "Giant",
+    "threatTier": "Deadly",
+    "tierRating": 4,
+    "hp": 58,
+    "dr": 4,
+    "speeds": [
+      {
+        "value": 40,
+        "unit": "ft",
+        "mode": "walk"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Greatclub",
+        "diceExpr": "4d8+1",
+        "damageType": "Bludgeoning",
+        "note": ""
+      }
+    ],
+    "abilities": [],
+    "soulCore": null,
+    "native": [
+      "Mountains"
+    ],
+    "notes": "Deadly (TR 4), Giant. D&D 5e SRD conversion."
+  },
+  {
+    "id": "hippogriff",
+    "slug": "hippogriff",
+    "name": "Hippogriff",
+    "category": "combatant",
+    "type": "Monstrosity",
+    "threatTier": "Tough",
+    "tierRating": 2,
+    "hp": 16,
+    "dr": 2,
+    "speeds": [
+      {
+        "value": 40,
+        "unit": "ft",
+        "mode": "walk"
+      },
+      {
+        "value": 60,
+        "unit": "ft",
+        "mode": "fly"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Beak",
+        "diceExpr": "1d6",
+        "damageType": "Piercing",
+        "note": ""
+      },
+      {
+        "name": "Claws",
+        "diceExpr": "1d6+1",
+        "damageType": "Slashing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Keen Sight",
+        "description": "The hippogriff has advantage on Wisdom (Perception) checks that rely on sight."
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Wilderness"
+    ],
+    "notes": "Tough (TR 2), Monstrosity. D&D 5e SRD conversion."
+  },
+  {
+    "id": "hobgoblin",
+    "slug": "hobgoblin",
+    "name": "Hobgoblin",
+    "category": "combatant",
+    "type": "Humanoid",
+    "threatTier": "Easy",
+    "tierRating": 1,
+    "hp": 16,
+    "dr": 2,
+    "speeds": [
+      {
+        "value": 30,
+        "unit": "ft",
+        "mode": "walk"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Longbow",
+        "diceExpr": "1d8",
+        "damageType": "Piercing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Martial Advantage",
+        "description": "Once per turn, the hobgoblin can deal an extra 7 (2d6) damage to a creature it hits with a weapon attack if that creature is within 5 ft. of an ally of the hobgoblin that isn't incapacitated."
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Settlements"
+    ],
+    "notes": "Easy (TR 1), Humanoid. D&D 5e SRD conversion."
+  },
+  {
+    "id": "homunculus",
+    "slug": "homunculus",
+    "name": "Homunculus",
+    "category": "combatant",
+    "type": "Construct",
+    "threatTier": "Easy",
+    "tierRating": 1,
+    "hp": 16,
+    "dr": 2,
+    "speeds": [
+      {
+        "value": 20,
+        "unit": "ft",
+        "mode": "walk"
+      },
+      {
+        "value": 40,
+        "unit": "ft",
+        "mode": "fly"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Bite",
+        "diceExpr": "1d6+2",
+        "damageType": "Piercing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Telepathic Bond",
+        "description": "While the homunculus is on the same plane of existence as its master, it can magically convey what it senses to its master, and the two can communicate telepathically."
+      },
+      {
+        "name": "Lifeless Frame",
+        "description": "Immune to Poison damage; cannot be poisoned."
+      },
+      {
+        "name": "Steadfast Form",
+        "description": "Cannot be charmed."
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Ruins"
+    ],
+    "notes": "Easy (TR 1), Construct. D&D 5e SRD conversion."
+  },
+  {
+    "id": "horned-devil",
+    "slug": "horned-devil",
+    "name": "Horned Devil",
+    "category": "combatant",
+    "type": "Fiend",
+    "threatTier": "Legendary",
+    "tierRating": 6,
+    "hp": 98,
+    "dr": 6,
+    "speeds": [
+      {
+        "value": 20,
+        "unit": "ft",
+        "mode": "walk"
+      },
+      {
+        "value": 60,
+        "unit": "ft",
+        "mode": "fly"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Fork",
+        "diceExpr": "3d8",
+        "damageType": "Piercing",
+        "note": ""
+      },
+      {
+        "name": "Tail",
+        "diceExpr": "1d8+4",
+        "damageType": "Piercing",
+        "note": ""
+      },
+      {
+        "name": "Hurl Flame",
+        "diceExpr": "3d6+1",
+        "damageType": "Fire",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Devil's Sight",
+        "description": "Magical darkness doesn't impede the devil's darkvision."
+      },
+      {
+        "name": "Magic Resistance",
+        "description": "The devil has advantage on saving throws against spells and other magical effects."
+      },
+      {
+        "name": "Hardened Vitality",
+        "description": "Immune to Poison damage; cannot be poisoned."
+      },
+      {
+        "name": "Fireward",
+        "description": "Immune to Fire damage"
+      },
+      {
+        "name": "Cold-Hardened",
+        "description": "Takes half damage from Cold attacks"
+      },
+      {
+        "name": "Mundane Ward",
+        "description": "Takes half damage from nonmagical weapons"
+      },
+      {
+        "name": "Legendary Trait",
+        "description": "Acts twice between each player's turn (bonus minor actions). Unshakeable 3/long rest (negate a failed save or a critical hit against it). [Extrapolated TR6 band — unplaytested.]"
+      }
+    ],
+    "soulCore": {
+      "type": "Infernal",
+      "dc": 18
+    },
+    "native": [
+      "The Lower Planes"
+    ],
+    "notes": "Legendary (TR 6), Fiend. D&D 5e SRD conversion."
+  },
+  {
+    "id": "hunter-shark",
+    "slug": "hunter-shark",
+    "name": "Hunter Shark",
+    "category": "combatant",
+    "type": "Beast",
+    "threatTier": "Tough",
+    "tierRating": 2,
+    "hp": 25,
+    "dr": 2,
+    "speeds": [
+      {
+        "value": 0,
+        "unit": "ft",
+        "mode": "walk"
+      },
+      {
+        "value": 40,
+        "unit": "ft",
+        "mode": "swim"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Bite",
+        "diceExpr": "1d8+4",
+        "damageType": "Piercing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Blood Frenzy",
+        "description": "The shark has advantage on melee attack rolls against any creature that doesn't have all its hit points."
+      },
+      {
+        "name": "Water Breathing",
+        "description": "The shark can breathe only underwater."
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Coastal Waters",
+      "Wilderness"
+    ],
+    "notes": "Tough (TR 2), Beast. D&D 5e SRD conversion."
+  },
+  {
+    "id": "hydra",
+    "slug": "hydra",
+    "name": "Hydra",
+    "category": "combatant",
+    "type": "Monstrosity",
+    "threatTier": "Deadly",
+    "tierRating": 5,
+    "hp": 70,
+    "dr": 5,
+    "speeds": [
+      {
+        "value": 30,
+        "unit": "ft",
+        "mode": "walk"
+      },
+      {
+        "value": 30,
+        "unit": "ft",
+        "mode": "swim"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Bite",
+        "diceExpr": "5d10",
+        "damageType": "Piercing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Hold Breath",
+        "description": "The hydra can hold its breath for 1 hour."
+      },
+      {
+        "name": "Multiple Heads",
+        "description": "The hydra has five heads. While it has more than one head, the hydra has advantage on saving throws against being blinded, charmed, deafened, frightened, stunned, and knocked unconscious. Whenever the hydra takes 25 or more damage in a single turn, one of its heads dies. If all its heads die, the…"
+      },
+      {
+        "name": "Reactive Heads",
+        "description": "For each head the hydra has beyond one, it gets an extra reaction that can be used only for opportunity attacks."
+      },
+      {
+        "name": "Wakeful",
+        "description": "While the hydra sleeps, at least one of its heads is awake."
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Wilderness"
+    ],
+    "notes": "Deadly (TR 5), Monstrosity. D&D 5e SRD conversion."
+  },
+  {
+    "id": "hyena",
+    "slug": "hyena",
+    "name": "Hyena",
+    "category": "combatant",
+    "type": "Beast",
+    "threatTier": "Easy",
+    "tierRating": 1,
+    "hp": 16,
+    "dr": 1,
+    "speeds": [
+      {
+        "value": 50,
+        "unit": "ft",
+        "mode": "walk"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Bite",
+        "diceExpr": "1d6+2",
+        "damageType": "Piercing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Pack Tactics",
+        "description": "The hyena has advantage on an attack roll against a creature if at least one of the hyena's allies is within 5 ft. of the creature and the ally isn't incapacitated."
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Wilderness"
+    ],
+    "notes": "Easy (TR 1), Beast. D&D 5e SRD conversion."
+  },
+  {
+    "id": "ice-devil",
+    "slug": "ice-devil",
+    "name": "Ice Devil",
+    "category": "combatant",
+    "type": "Fiend",
+    "threatTier": "Legendary",
+    "tierRating": 6,
+    "hp": 99,
+    "dr": 6,
+    "speeds": [
+      {
+        "value": 40,
+        "unit": "ft",
+        "mode": "walk"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Bite",
+        "diceExpr": "3d6+1",
+        "damageType": "Piercing",
+        "note": ""
+      },
+      {
+        "name": "Claws",
+        "diceExpr": "1d10+4",
+        "damageType": "Slashing",
+        "note": ""
+      },
+      {
+        "name": "Tail",
+        "diceExpr": "3d6+1",
+        "damageType": "Bludgeoning",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Devil's Sight",
+        "description": "Magical darkness doesn't impede the devil's darkvision."
+      },
+      {
+        "name": "Magic Resistance",
+        "description": "The devil has advantage on saving throws against spells and other magical effects."
+      },
+      {
+        "name": "Hardened Vitality",
+        "description": "Immune to Poison damage; cannot be poisoned."
+      },
+      {
+        "name": "Fireward",
+        "description": "Immune to Fire damage"
+      },
+      {
+        "name": "Mundane Ward",
+        "description": "Takes half damage from nonmagical weapons"
+      },
+      {
+        "name": "Legendary Trait",
+        "description": "Acts twice between each player's turn (bonus minor actions). Unshakeable 3/long rest (negate a failed save or a critical hit against it). [Extrapolated TR6 band — unplaytested.]"
+      }
+    ],
+    "soulCore": {
+      "type": "Infernal",
+      "dc": 18
+    },
+    "native": [
+      "Frozen Wastes",
+      "The Lower Planes"
+    ],
+    "notes": "Legendary (TR 6), Fiend. D&D 5e SRD conversion."
+  },
+  {
+    "id": "ice-mephit",
+    "slug": "ice-mephit",
+    "name": "Ice Mephit",
+    "category": "combatant",
+    "type": "Elemental",
+    "threatTier": "Easy",
+    "tierRating": 1,
+    "hp": 16,
+    "dr": 1,
+    "speeds": [
+      {
+        "value": 30,
+        "unit": "ft",
+        "mode": "walk"
+      },
+      {
+        "value": 30,
+        "unit": "ft",
+        "mode": "fly"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Claws",
+        "diceExpr": "1d4+2",
+        "damageType": "Slashing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Death Burst",
+        "description": "When the mephit dies, it explodes in a burst of jagged ice. Each creature within 5 ft. of it must make a DC 10 Dexterity saving throw, taking 4 (1d8) slashing damage on a failed save, or half as much damage on a successful one."
+      },
+      {
+        "name": "False Appearance",
+        "description": "While the mephit remains motionless, it is indistinguishable from an ordinary shard of ice."
+      },
+      {
+        "name": "Innate Spellcasting",
+        "description": "The mephit can innately cast fog cloud, requiring no material components. (Innate magic — see notes.)"
+      },
+      {
+        "name": "Frost Breath",
+        "description": "The mephit exhales a 15-foot cone of cold air. Each creature in that area must succeed on a DC 10 Dexterity saving throw, taking 5 (2d4) cold damage on a failed save, or half as much damage on a successful one. (Once per encounter.)"
+      },
+      {
+        "name": "Hardened Vitality",
+        "description": "Immune to Poison damage; cannot be poisoned."
+      },
+      {
+        "name": "Coldward",
+        "description": "Immune to Cold damage"
+      },
+      {
+        "name": "Brittle Frame",
+        "description": "Takes double damage from Bludgeoning attacks"
+      },
+      {
+        "name": "Tinder-Dry",
+        "description": "Takes double damage from Fire attacks"
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Frozen Wastes",
+      "Elemental Planes"
+    ],
+    "notes": "Easy (TR 1), Elemental. D&D 5e SRD conversion."
+  },
+  {
+    "id": "imp",
+    "slug": "imp",
+    "name": "Imp",
+    "category": "combatant",
+    "type": "Fiend",
+    "threatTier": "Tough",
+    "tierRating": 2,
+    "hp": 16,
+    "dr": 2,
+    "speeds": [
+      {
+        "value": 20,
+        "unit": "ft",
+        "mode": "walk"
+      },
+      {
+        "value": 40,
+        "unit": "ft",
+        "mode": "fly"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Sting (Bite in Beast Form)",
+        "diceExpr": "3d4+1",
+        "damageType": "Piercing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Shapechanger",
+        "description": "The imp can use its action to polymorph into a beast form that resembles a rat (speed 20 ft.), a raven (20 ft., fly 60 ft.), or a spider (20 ft., climb 20 ft.), or back into its true form. Its statistics are the same in each form, except for the speed changes noted. Any equipment it is wearing or…"
+      },
+      {
+        "name": "Devil's Sight",
+        "description": "Magical darkness doesn't impede the imp's darkvision."
+      },
+      {
+        "name": "Magic Resistance",
+        "description": "The imp has advantage on saving throws against spells and other magical effects."
+      },
+      {
+        "name": "Hardened Vitality",
+        "description": "Immune to Poison damage; cannot be poisoned."
+      },
+      {
+        "name": "Fireward",
+        "description": "Immune to Fire damage"
+      },
+      {
+        "name": "Cold-Hardened",
+        "description": "Takes half damage from Cold attacks"
+      },
+      {
+        "name": "Mundane Ward",
+        "description": "Takes half damage from nonmagical weapons"
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "The Lower Planes"
+    ],
+    "notes": "Tough (TR 2), Fiend. D&D 5e SRD conversion."
+  },
+  {
+    "id": "invisible-stalker",
+    "slug": "invisible-stalker",
+    "name": "Invisible Stalker",
+    "category": "combatant",
+    "type": "Elemental",
+    "threatTier": "Deadly",
+    "tierRating": 4,
+    "hp": 57,
+    "dr": 4,
+    "speeds": [
+      {
+        "value": 50,
+        "unit": "ft",
+        "mode": "walk"
+      },
+      {
+        "value": 50,
+        "unit": "ft",
+        "mode": "hover"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Slam",
+        "diceExpr": "5d6+2",
+        "damageType": "Bludgeoning",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Invisibility",
+        "description": "The stalker is invisible."
+      },
+      {
+        "name": "Faultless Tracker",
+        "description": "The stalker is given a quarry by its summoner. The stalker knows the direction and distance to its quarry as long as the two of them are on the same plane of existence. The stalker also knows the location of its summoner."
+      },
+      {
+        "name": "Hardened Vitality",
+        "description": "Immune to Poison damage; cannot be exhausted or poisoned."
+      },
+      {
+        "name": "Mundane Ward",
+        "description": "Takes half damage from nonmagical weapons"
+      },
+      {
+        "name": "Steadfast Form",
+        "description": "Cannot be grappled, paralyzed, petrified, prone, restrained, unconscious."
+      }
+    ],
+    "soulCore": {
+      "type": "Venom",
+      "dc": 16
+    },
+    "native": [
+      "Elemental Planes"
+    ],
+    "notes": "Deadly (TR 4), Elemental. D&D 5e SRD conversion."
+  },
+  {
+    "id": "iron-golem",
+    "slug": "iron-golem",
+    "name": "Iron Golem",
+    "category": "combatant",
+    "type": "Construct",
+    "threatTier": "Legendary",
+    "tierRating": 6,
+    "hp": 105,
+    "dr": 6,
+    "speeds": [
+      {
+        "value": 30,
+        "unit": "ft",
+        "mode": "walk"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Slam",
+        "diceExpr": "3d8+2",
+        "damageType": "Bludgeoning",
+        "note": ""
+      },
+      {
+        "name": "Sword",
+        "diceExpr": "3d10+1",
+        "damageType": "Slashing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Fire Absorption",
+        "description": "Whenever the golem is subjected to fire damage, it takes no damage and instead regains a number of hit points equal to the fire damage dealt."
+      },
+      {
+        "name": "Immutable Form",
+        "description": "The golem is immune to any spell or effect that would alter its form."
+      },
+      {
+        "name": "Magic Resistance",
+        "description": "The golem has advantage on saving throws against spells and other magical effects."
+      },
+      {
+        "name": "Magic Weapons",
+        "description": "The golem's weapon attacks are magical."
+      },
+      {
+        "name": "Poison Breath",
+        "description": "The golem exhales poisonous gas in a 15-foot cone. Each creature in that area must make a DC 19 Constitution saving throw, taking 45 (10d8) poison damage on a failed save, or half as much damage on a successful one. (Once per encounter.)"
+      },
+      {
+        "name": "Lifeless Frame",
+        "description": "Immune to Poison damage; cannot be exhausted or poisoned."
+      },
+      {
+        "name": "Fireward",
+        "description": "Immune to Fire damage"
+      },
+      {
+        "name": "Psychicward",
+        "description": "Immune to Psychic damage"
+      },
+      {
+        "name": "Spectral Resilience",
+        "description": "Immune to nonmagical weapon damage"
+      },
+      {
+        "name": "Steadfast Form",
+        "description": "Cannot be charmed, frightened, paralyzed, petrified."
+      },
+      {
+        "name": "Legendary Trait",
+        "description": "Acts twice between each player's turn (bonus minor actions). Unshakeable 3/long rest (negate a failed save or a critical hit against it). [Extrapolated TR6 band — unplaytested.]"
+      }
+    ],
+    "soulCore": {
+      "type": "Earthen",
+      "dc": 18
+    },
+    "native": [
+      "Ruins"
+    ],
+    "notes": "Legendary (TR 6), Construct. D&D 5e SRD conversion."
+  },
+  {
+    "id": "jackal",
+    "slug": "jackal",
+    "name": "Jackal",
+    "category": "combatant",
+    "type": "Beast",
+    "threatTier": "Easy",
+    "tierRating": 1,
+    "hp": 16,
+    "dr": 1,
+    "speeds": [
+      {
+        "value": 40,
+        "unit": "ft",
+        "mode": "walk"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Bite",
+        "diceExpr": "1d4+2",
+        "damageType": "Piercing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Keen Hearing and Smell",
+        "description": "The jackal has advantage on Wisdom (Perception) checks that rely on hearing or smell."
+      },
+      {
+        "name": "Pack Tactics",
+        "description": "The jackal has advantage on an attack roll against a creature if at least one of the jackal's allies is within 5 ft. of the creature and the ally isn't incapacitated."
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Wilderness"
+    ],
+    "notes": "Easy (TR 1), Beast. D&D 5e SRD conversion."
+  },
+  {
+    "id": "killer-whale",
+    "slug": "killer-whale",
+    "name": "Killer Whale",
+    "category": "combatant",
+    "type": "Beast",
+    "threatTier": "Tough",
+    "tierRating": 3,
+    "hp": 50,
+    "dr": 3,
+    "speeds": [
+      {
+        "value": 0,
+        "unit": "ft",
+        "mode": "walk"
+      },
+      {
+        "value": 60,
+        "unit": "ft",
+        "mode": "swim"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Bite",
+        "diceExpr": "4d6",
+        "damageType": "Piercing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Echolocation",
+        "description": "The whale can't use its blindsight while deafened."
+      },
+      {
+        "name": "Hold Breath",
+        "description": "The whale can hold its breath for 30 minutes"
+      },
+      {
+        "name": "Keen Hearing",
+        "description": "The whale has advantage on Wisdom (Perception) checks that rely on hearing."
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Wilderness"
+    ],
+    "notes": "Tough (TR 3), Beast. D&D 5e SRD conversion."
+  },
+  {
+    "id": "knight",
+    "slug": "knight",
+    "name": "Knight",
+    "category": "combatant",
+    "type": "Humanoid",
+    "threatTier": "Tough",
+    "tierRating": 3,
+    "hp": 29,
+    "dr": 4,
+    "speeds": [
+      {
+        "value": 30,
+        "unit": "ft",
+        "mode": "walk"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Greatsword",
+        "diceExpr": "4d6",
+        "damageType": "Slashing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Brave",
+        "description": "The knight has advantage on saving throws against being frightened."
+      },
+      {
+        "name": "Leadership",
+        "description": "For 1 minute, the knight can utter a special command or warning whenever a nonhostile creature that it can see within 30 ft. of it makes an attack roll or a saving throw. The creature can add a d4 to its roll provided it can hear and… (Once per encounter.)"
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Settlements"
+    ],
+    "notes": "Tough (TR 3), Humanoid. D&D 5e SRD conversion."
+  },
+  {
+    "id": "kobold",
+    "slug": "kobold",
+    "name": "Kobold",
+    "category": "combatant",
+    "type": "Humanoid",
+    "threatTier": "Easy",
+    "tierRating": 1,
+    "hp": 16,
+    "dr": 1,
+    "speeds": [
+      {
+        "value": 30,
+        "unit": "ft",
+        "mode": "walk"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Dagger",
+        "diceExpr": "1d4",
+        "damageType": "Piercing",
+        "note": ""
+      },
+      {
+        "name": "Sling",
+        "diceExpr": "1d4",
+        "damageType": "Bludgeoning",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Sunlight Sensitivity",
+        "description": "While in sunlight, the kobold has disadvantage on attack rolls, as well as on Wisdom (Perception) checks that rely on sight."
+      },
+      {
+        "name": "Pack Tactics",
+        "description": "The kobold has advantage on an attack roll against a creature if at least one of the kobold's allies is within 5 ft. of the creature and the ally isn't incapacitated."
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Settlements"
+    ],
+    "notes": "Easy (TR 1), Humanoid. D&D 5e SRD conversion."
+  },
+  {
+    "id": "kraken",
+    "slug": "kraken",
+    "name": "Kraken",
+    "category": "combatant",
+    "type": "Monstrosity",
+    "threatTier": "Legendary",
+    "tierRating": 7,
+    "hp": 105,
+    "dr": 7,
+    "speeds": [
+      {
+        "value": 20,
+        "unit": "ft",
+        "mode": "walk"
+      },
+      {
+        "value": 60,
+        "unit": "ft",
+        "mode": "swim"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Bite",
+        "diceExpr": "5d8",
+        "damageType": "Piercing",
+        "note": ""
+      },
+      {
+        "name": "Tentacle",
+        "diceExpr": "5d6+1",
+        "damageType": "Bludgeoning",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Amphibious",
+        "description": "The kraken can breathe air and water."
+      },
+      {
+        "name": "Freedom of Movement",
+        "description": "The kraken ignores difficult terrain, and magical effects can't reduce its speed or cause it to be restrained. It can spend 5 feet of movement to escape from nonmagical restraints or being grappled."
+      },
+      {
+        "name": "Siege Monster",
+        "description": "The kraken deals double damage to objects and structures."
+      },
+      {
+        "name": "Lightning Storm",
+        "description": "The kraken magically creates three bolts of lightning, each of which can strike a target the kraken can see within 120 feet of it. A target must make a DC 23 Dexterity saving throw, taking 22 (4d10) lightning damage on a failed save, or… (Once per encounter.)"
+      },
+      {
+        "name": "Lightningward",
+        "description": "Immune to Lightning damage"
+      },
+      {
+        "name": "Spectral Resilience",
+        "description": "Immune to nonmagical weapon damage"
+      },
+      {
+        "name": "Steadfast Form",
+        "description": "Cannot be frightened, paralyzed."
+      },
+      {
+        "name": "Legendary Trait",
+        "description": "Acts twice between each player's turn (bonus minor actions). Unshakeable 3/long rest (negate a failed save or a critical hit against it). [Extrapolated TR7 band — unplaytested.]"
+      }
+    ],
+    "soulCore": {
+      "type": "Naturebound",
+      "dc": 19
+    },
+    "native": [
+      "Wilderness"
+    ],
+    "notes": "Legendary (TR 7), Monstrosity. D&D 5e SRD conversion."
+  },
+  {
+    "id": "lamia",
+    "slug": "lamia",
+    "name": "Lamia",
+    "category": "combatant",
+    "type": "Monstrosity",
+    "threatTier": "Tough",
+    "tierRating": 3,
+    "hp": 53,
+    "dr": 3,
+    "speeds": [
+      {
+        "value": 30,
+        "unit": "ft",
+        "mode": "walk"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Claws",
+        "diceExpr": "2d10",
+        "damageType": "Slashing",
+        "note": ""
+      },
+      {
+        "name": "Dagger",
+        "diceExpr": "1d4+1",
+        "damageType": "Piercing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Innate Spellcasting",
+        "description": "The lamia's innate spellcasting ability is Charisma (spell save DC 13). (Innate magic — see notes.)"
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Wilderness"
+    ],
+    "notes": "Tough (TR 3), Monstrosity. D&D 5e SRD conversion."
+  },
+  {
+    "id": "lemure",
+    "slug": "lemure",
+    "name": "Lemure",
+    "category": "combatant",
+    "type": "Fiend",
+    "threatTier": "Easy",
+    "tierRating": 1,
+    "hp": 16,
+    "dr": 1,
+    "speeds": [
+      {
+        "value": 15,
+        "unit": "ft",
+        "mode": "walk"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Fist",
+        "diceExpr": "1d4+2",
+        "damageType": "Bludgeoning",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Devil's Sight",
+        "description": "Magical darkness doesn't impede the lemure's darkvision."
+      },
+      {
+        "name": "Hellish Rejuvenation",
+        "description": "A lemure that dies in the Nine Hells comes back to life with all its hit points in 1d10 days unless it is killed by a good-aligned creature with a bless spell cast on that creature or its remains are sprinkled with holy water."
+      },
+      {
+        "name": "Hardened Vitality",
+        "description": "Immune to Poison damage; cannot be poisoned."
+      },
+      {
+        "name": "Fireward",
+        "description": "Immune to Fire damage"
+      },
+      {
+        "name": "Cold-Hardened",
+        "description": "Takes half damage from Cold attacks"
+      },
+      {
+        "name": "Steadfast Form",
+        "description": "Cannot be charmed, frightened."
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "The Nine Hells",
+      "The Lower Planes"
+    ],
+    "notes": "Easy (TR 1), Fiend. D&D 5e SRD conversion."
+  },
+  {
+    "id": "lich",
+    "slug": "lich",
+    "name": "Lich",
+    "category": "combatant",
+    "type": "Undead",
+    "threatTier": "Legendary",
+    "tierRating": 7,
+    "hp": 74,
+    "dr": 7,
+    "speeds": [
+      {
+        "value": 30,
+        "unit": "ft",
+        "mode": "walk"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Paralyzing Touch",
+        "diceExpr": "12d6",
+        "damageType": "Cold",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Legendary Resistance",
+        "description": "If the lich fails a saving throw, it can choose to succeed instead."
+      },
+      {
+        "name": "Rejuvenation",
+        "description": "If it has a phylactery, a destroyed lich gains a new body in 1d10 days, regaining all its hit points and becoming active again. The new body appears within 5 feet of the phylactery."
+      },
+      {
+        "name": "Spellcasting",
+        "description": "The lich is an 18th-level spellcaster. (Innate magic — see notes.)"
+      },
+      {
+        "name": "Turn Resistance",
+        "description": "The lich has advantage on saving throws against any effect that turns undead."
+      },
+      {
+        "name": "Undying Husk",
+        "description": "Immune to Poison damage; cannot be exhausted or poisoned."
+      },
+      {
+        "name": "Spectral Resilience",
+        "description": "Immune to nonmagical weapon damage"
+      },
+      {
+        "name": "Cold-Hardened",
+        "description": "Takes half damage from Cold attacks"
+      },
+      {
+        "name": "Lightning-Hardened",
+        "description": "Takes half damage from Lightning attacks"
+      },
+      {
+        "name": "Necrotic-Hardened",
+        "description": "Takes half damage from Necrotic attacks"
+      },
+      {
+        "name": "Steadfast Form",
+        "description": "Cannot be charmed, frightened, paralyzed."
+      },
+      {
+        "name": "Legendary Trait",
+        "description": "Acts twice between each player's turn (bonus minor actions). Unshakeable 3/long rest (negate a failed save or a critical hit against it). [Extrapolated TR7 band — unplaytested.]"
+      }
+    ],
+    "soulCore": {
+      "type": "Shadow",
+      "dc": 19
+    },
+    "native": [
+      "Ruins",
+      "Crypts"
+    ],
+    "notes": "Legendary (TR 7), Undead. D&D 5e SRD conversion."
+  },
+  {
+    "id": "lion",
+    "slug": "lion",
+    "name": "Lion",
+    "category": "combatant",
+    "type": "Beast",
+    "threatTier": "Tough",
+    "tierRating": 2,
+    "hp": 16,
+    "dr": 2,
+    "speeds": [
+      {
+        "value": 50,
+        "unit": "ft",
+        "mode": "walk"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Bite",
+        "diceExpr": "1d8",
+        "damageType": "Piercing",
+        "note": ""
+      },
+      {
+        "name": "Claw",
+        "diceExpr": "1d6",
+        "damageType": "Slashing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Keen Smell",
+        "description": "The lion has advantage on Wisdom (Perception) checks that rely on smell."
+      },
+      {
+        "name": "Pack Tactics",
+        "description": "The lion has advantage on an attack roll against a creature if at least one of the lion's allies is within 5 ft. of the creature and the ally isn't incapacitated."
+      },
+      {
+        "name": "Pounce",
+        "description": "If the lion moves at least 20 ft. straight toward a creature and then hits it with a claw attack on the same turn, that target must succeed on a DC 13 Strength saving throw or be knocked prone. If the target is prone, the lion can make one bite attack against it as a bonus action."
+      },
+      {
+        "name": "Running Leap",
+        "description": "With a 10-foot running start, the lion can long jump up to 25 ft.."
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Wilderness"
+    ],
+    "notes": "Tough (TR 2), Beast. D&D 5e SRD conversion."
+  },
+  {
+    "id": "lizard",
+    "slug": "lizard",
+    "name": "Lizard",
+    "category": "combatant",
+    "type": "Beast",
+    "threatTier": "Easy",
+    "tierRating": 1,
+    "hp": 16,
+    "dr": 1,
+    "speeds": [
+      {
+        "value": 20,
+        "unit": "ft",
+        "mode": "walk"
+      },
+      {
+        "value": 20,
+        "unit": "ft",
+        "mode": "climb"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Bite",
+        "diceExpr": "1d6+2",
+        "damageType": "Piercing",
+        "note": ""
+      }
+    ],
+    "abilities": [],
+    "soulCore": null,
+    "native": [
+      "Wilderness"
+    ],
+    "notes": "Easy (TR 1), Beast. D&D 5e SRD conversion."
+  },
+  {
+    "id": "lizardfolk",
+    "slug": "lizardfolk",
+    "name": "Lizardfolk",
+    "category": "combatant",
+    "type": "Humanoid",
+    "threatTier": "Easy",
+    "tierRating": 1,
+    "hp": 16,
+    "dr": 2,
+    "speeds": [
+      {
+        "value": 30,
+        "unit": "ft",
+        "mode": "walk"
+      },
+      {
+        "value": 30,
+        "unit": "ft",
+        "mode": "swim"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Bite",
+        "diceExpr": "1d4",
+        "damageType": "Piercing",
+        "note": ""
+      },
+      {
+        "name": "Heavy Club",
+        "diceExpr": "1d4",
+        "damageType": "Bludgeoning",
+        "note": ""
+      },
+      {
+        "name": "Javelin",
+        "diceExpr": "1d4",
+        "damageType": "Piercing",
+        "note": ""
+      },
+      {
+        "name": "Spiked Shield",
+        "diceExpr": "1d4",
+        "damageType": "Piercing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Hold Breath",
+        "description": "The lizardfolk can hold its breath for 15 minutes."
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Settlements"
+    ],
+    "notes": "Easy (TR 1), Humanoid. D&D 5e SRD conversion."
+  },
+  {
+    "id": "mage",
+    "slug": "mage",
+    "name": "Mage",
+    "category": "combatant",
+    "type": "Humanoid",
+    "threatTier": "Deadly",
+    "tierRating": 4,
+    "hp": 22,
+    "dr": 4,
+    "speeds": [
+      {
+        "value": 30,
+        "unit": "ft",
+        "mode": "walk"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Dagger",
+        "diceExpr": "8d4",
+        "damageType": "Piercing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Spellcasting",
+        "description": "The mage is a 9th-level spellcaster. (Innate magic — see notes.)"
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Frozen Wastes",
+      "Settlements"
+    ],
+    "notes": "Deadly (TR 4), Humanoid. D&D 5e SRD conversion."
+  },
+  {
+    "id": "magma-mephit",
+    "slug": "magma-mephit",
+    "name": "Magma Mephit",
+    "category": "combatant",
+    "type": "Elemental",
+    "threatTier": "Easy",
+    "tierRating": 1,
+    "hp": 16,
+    "dr": 1,
+    "speeds": [
+      {
+        "value": 30,
+        "unit": "ft",
+        "mode": "walk"
+      },
+      {
+        "value": 30,
+        "unit": "ft",
+        "mode": "fly"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Claws",
+        "diceExpr": "1d4+2",
+        "damageType": "Slashing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Death Burst",
+        "description": "When the mephit dies, it explodes in a burst of lava. Each creature within 5 ft. of it must make a DC 11 Dexterity saving throw, taking 7 (2d6) fire damage on a failed save, or half as much damage on a successful one."
+      },
+      {
+        "name": "False Appearance",
+        "description": "While the mephit remains motionless, it is indistinguishable from an ordinary mound of magma."
+      },
+      {
+        "name": "Innate Spellcasting",
+        "description": "The mephit can innately cast heat metal (spell save DC 10), requiring no material components. (Innate magic — see notes.)"
+      },
+      {
+        "name": "Fire Breath",
+        "description": "The mephit exhales a 15-foot cone of fire. Each creature in that area must make a DC 11 Dexterity saving throw, taking 7 (2d6) fire damage on a failed save, or half as much damage on a successful one. (Once per encounter.)"
+      },
+      {
+        "name": "Hardened Vitality",
+        "description": "Immune to Poison damage; cannot be poisoned."
+      },
+      {
+        "name": "Fireward",
+        "description": "Immune to Fire damage"
+      },
+      {
+        "name": "Frost-Brittle",
+        "description": "Takes double damage from Cold attacks"
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Elemental Planes"
+    ],
+    "notes": "Easy (TR 1), Elemental. D&D 5e SRD conversion."
+  },
+  {
+    "id": "magmin",
+    "slug": "magmin",
+    "name": "Magmin",
+    "category": "combatant",
+    "type": "Elemental",
+    "threatTier": "Easy",
+    "tierRating": 1,
+    "hp": 16,
+    "dr": 2,
+    "speeds": [
+      {
+        "value": 30,
+        "unit": "ft",
+        "mode": "walk"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Touch",
+        "diceExpr": "1d6+2",
+        "damageType": "Fire",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Death Burst",
+        "description": "When the magmin dies, it explodes in a burst of fire and magma. Each creature within 10 ft. of it must make a DC 11 Dexterity saving throw, taking 7 (2d6) fire damage on a failed save, or half as much damage on a successful one. Flammable objects that aren't being worn or carried in that area are…"
+      },
+      {
+        "name": "Ignited Illumination",
+        "description": "As a bonus action, the magmin can set itself ablaze or extinguish its flames. While ablaze, the magmin sheds bright light in a 10-foot radius and dim light for an additional 10 ft."
+      },
+      {
+        "name": "Fireward",
+        "description": "Immune to Fire damage"
+      },
+      {
+        "name": "Mundane Ward",
+        "description": "Takes half damage from nonmagical weapons"
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Elemental Planes"
+    ],
+    "notes": "Easy (TR 1), Elemental. D&D 5e SRD conversion."
+  },
+  {
+    "id": "mammoth",
+    "slug": "mammoth",
+    "name": "Mammoth",
+    "category": "combatant",
+    "type": "Beast",
+    "threatTier": "Deadly",
+    "tierRating": 4,
+    "hp": 69,
+    "dr": 4,
+    "speeds": [
+      {
+        "value": 40,
+        "unit": "ft",
+        "mode": "walk"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Gore",
+        "diceExpr": "1d8+4",
+        "damageType": "Piercing",
+        "note": ""
+      },
+      {
+        "name": "Stomp",
+        "diceExpr": "2d10",
+        "damageType": "Bludgeoning",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Trampling Charge",
+        "description": "If the mammoth moves at least 20 ft. straight toward a creature and then hits it with a gore attack on the same turn, that target must succeed on a DC 18 Strength saving throw or be knocked prone. If the target is prone, the mammoth can make one stomp attack against it as a bonus action."
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Wilderness"
+    ],
+    "notes": "Deadly (TR 4), Beast. D&D 5e SRD conversion."
+  },
+  {
+    "id": "manticore",
+    "slug": "manticore",
+    "name": "Manticore",
+    "category": "combatant",
+    "type": "Monstrosity",
+    "threatTier": "Tough",
+    "tierRating": 3,
+    "hp": 37,
+    "dr": 3,
+    "speeds": [
+      {
+        "value": 30,
+        "unit": "ft",
+        "mode": "walk"
+      },
+      {
+        "value": 50,
+        "unit": "ft",
+        "mode": "fly"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Bite",
+        "diceExpr": "1d8",
+        "damageType": "Piercing",
+        "note": ""
+      },
+      {
+        "name": "Claw",
+        "diceExpr": "1d6",
+        "damageType": "Slashing",
+        "note": ""
+      },
+      {
+        "name": "Tail Spike",
+        "diceExpr": "1d8",
+        "damageType": "Piercing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Tail Spike Regrowth",
+        "description": "The manticore has twenty-four tail spikes. Used spikes regrow when the manticore finishes a long rest."
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Wilderness"
+    ],
+    "notes": "Tough (TR 3), Monstrosity. D&D 5e SRD conversion."
+  },
+  {
+    "id": "marilith",
+    "slug": "marilith",
+    "name": "Marilith",
+    "category": "combatant",
+    "type": "Fiend",
+    "threatTier": "Legendary",
+    "tierRating": 6,
+    "hp": 104,
+    "dr": 6,
+    "speeds": [
+      {
+        "value": 40,
+        "unit": "ft",
+        "mode": "walk"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Longsword",
+        "diceExpr": "6d8+1",
+        "damageType": "Slashing",
+        "note": ""
+      },
+      {
+        "name": "Tail",
+        "diceExpr": "1d10",
+        "damageType": "Bludgeoning",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Magic Resistance",
+        "description": "The marilith has advantage on saving throws against spells and other magical effects."
+      },
+      {
+        "name": "Magic Weapons",
+        "description": "The marilith's weapon attacks are magical."
+      },
+      {
+        "name": "Reactive",
+        "description": "The marilith can take one reaction on every turn in combat."
+      },
+      {
+        "name": "Hardened Vitality",
+        "description": "Immune to Poison damage; cannot be poisoned."
+      },
+      {
+        "name": "Cold-Hardened",
+        "description": "Takes half damage from Cold attacks"
+      },
+      {
+        "name": "Fire-Hardened",
+        "description": "Takes half damage from Fire attacks"
+      },
+      {
+        "name": "Lightning-Hardened",
+        "description": "Takes half damage from Lightning attacks"
+      },
+      {
+        "name": "Mundane Ward",
+        "description": "Takes half damage from nonmagical weapons"
+      },
+      {
+        "name": "Legendary Trait",
+        "description": "Acts twice between each player's turn (bonus minor actions). Unshakeable 3/long rest (negate a failed save or a critical hit against it). [Extrapolated TR6 band — unplaytested.]"
+      }
+    ],
+    "soulCore": {
+      "type": "Infernal",
+      "dc": 18
+    },
+    "native": [
+      "The Lower Planes"
+    ],
+    "notes": "Legendary (TR 6), Fiend. D&D 5e SRD conversion."
+  },
+  {
+    "id": "mastiff",
+    "slug": "mastiff",
+    "name": "Mastiff",
+    "category": "combatant",
+    "type": "Beast",
+    "threatTier": "Easy",
+    "tierRating": 1,
+    "hp": 16,
+    "dr": 1,
+    "speeds": [
+      {
+        "value": 40,
+        "unit": "ft",
+        "mode": "walk"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Bite",
+        "diceExpr": "1d6+2",
+        "damageType": "Piercing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Keen Hearing and Smell",
+        "description": "The mastiff has advantage on Wisdom (Perception) checks that rely on hearing or smell."
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Wilderness"
+    ],
+    "notes": "Easy (TR 1), Beast. D&D 5e SRD conversion."
+  },
+  {
+    "id": "medusa",
+    "slug": "medusa",
+    "name": "Medusa",
+    "category": "combatant",
+    "type": "Monstrosity",
+    "threatTier": "Deadly",
+    "tierRating": 4,
+    "hp": 70,
+    "dr": 4,
+    "speeds": [
+      {
+        "value": 30,
+        "unit": "ft",
+        "mode": "walk"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Snake Hair",
+        "diceExpr": "1d10+4",
+        "damageType": "Piercing",
+        "note": ""
+      },
+      {
+        "name": "Shortsword",
+        "diceExpr": "1d4",
+        "damageType": "Piercing",
+        "note": ""
+      },
+      {
+        "name": "Longbow",
+        "diceExpr": "1d8+4",
+        "damageType": "Piercing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Petrifying Gaze",
+        "description": "When a creature that can see the medusa's eyes starts its turn within 30 ft. of the medusa, the medusa can force it to make a DC 14 Constitution saving throw if the medusa isn't incapacitated and can see the creature. If the saving throw fails by 5 or more, the creature is instantly petrified.…"
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Wilderness"
+    ],
+    "notes": "Deadly (TR 4), Monstrosity. D&D 5e SRD conversion."
+  },
+  {
+    "id": "merfolk",
+    "slug": "merfolk",
+    "name": "Merfolk",
+    "category": "combatant",
+    "type": "Humanoid",
+    "threatTier": "Easy",
+    "tierRating": 1,
+    "hp": 16,
+    "dr": 1,
+    "speeds": [
+      {
+        "value": 10,
+        "unit": "ft",
+        "mode": "walk"
+      },
+      {
+        "value": 40,
+        "unit": "ft",
+        "mode": "swim"
+      }
+    ],
+    "attacks": [],
+    "abilities": [
+      {
+        "name": "Amphibious",
+        "description": "The merfolk can breathe air and water."
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Settlements"
+    ],
+    "notes": "Easy (TR 1), Humanoid. D&D 5e SRD conversion."
+  },
+  {
+    "id": "merrow",
+    "slug": "merrow",
+    "name": "Merrow",
+    "category": "combatant",
+    "type": "Monstrosity",
+    "threatTier": "Tough",
+    "tierRating": 2,
+    "hp": 25,
+    "dr": 2,
+    "speeds": [
+      {
+        "value": 10,
+        "unit": "ft",
+        "mode": "walk"
+      },
+      {
+        "value": 40,
+        "unit": "ft",
+        "mode": "swim"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Bite",
+        "diceExpr": "1d4",
+        "damageType": "Piercing",
+        "note": ""
+      },
+      {
+        "name": "Claws",
+        "diceExpr": "1d4",
+        "damageType": "Slashing",
+        "note": ""
+      },
+      {
+        "name": "Harpoon",
+        "diceExpr": "1d6",
+        "damageType": "Piercing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Amphibious",
+        "description": "The merrow can breathe air and water."
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Wilderness"
+    ],
+    "notes": "Tough (TR 2), Monstrosity. D&D 5e SRD conversion."
+  },
+  {
+    "id": "mimic",
+    "slug": "mimic",
+    "name": "Mimic",
+    "category": "combatant",
+    "type": "Monstrosity",
+    "threatTier": "Tough",
+    "tierRating": 2,
+    "hp": 32,
+    "dr": 2,
+    "speeds": [
+      {
+        "value": 15,
+        "unit": "ft",
+        "mode": "walk"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Pseudopod",
+        "diceExpr": "1d6",
+        "damageType": "Bludgeoning",
+        "note": ""
+      },
+      {
+        "name": "Bite",
+        "diceExpr": "1d8+1",
+        "damageType": "Piercing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Shapechanger",
+        "description": "The mimic can use its action to polymorph into an object or back into its true, amorphous form. Its statistics are the same in each form. Any equipment it is wearing or carrying isn 't transformed. It reverts to its true form if it dies."
+      },
+      {
+        "name": "Adhesive (Object Form Only)",
+        "description": "The mimic adheres to anything that touches it. A Huge or smaller creature adhered to the mimic is also grappled by it (escape DC 13). Ability checks made to escape this grapple have disadvantage."
+      },
+      {
+        "name": "False Appearance (Object Form Only)",
+        "description": "While the mimic remains motionless, it is indistinguishable from an ordinary object."
+      },
+      {
+        "name": "Grappler",
+        "description": "The mimic has advantage on attack rolls against any creature grappled by it."
+      },
+      {
+        "name": "Acidward",
+        "description": "Immune to Acid damage"
+      },
+      {
+        "name": "Steadfast Form",
+        "description": "Cannot be prone."
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Wilderness"
+    ],
+    "notes": "Tough (TR 2), Monstrosity. D&D 5e SRD conversion."
+  },
+  {
+    "id": "minotaur",
+    "slug": "minotaur",
+    "name": "Minotaur",
+    "category": "combatant",
+    "type": "Monstrosity",
+    "threatTier": "Tough",
+    "tierRating": 3,
+    "hp": 42,
+    "dr": 3,
+    "speeds": [
+      {
+        "value": 40,
+        "unit": "ft",
+        "mode": "walk"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Greataxe",
+        "diceExpr": "1d12+1",
+        "damageType": "Slashing",
+        "note": ""
+      },
+      {
+        "name": "Gore",
+        "diceExpr": "1d8+1",
+        "damageType": "Piercing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Charge",
+        "description": "If the minotaur moves at least 10 ft. straight toward a target and then hits it with a gore attack on the same turn, the target takes an extra 9 (2d8) piercing damage. If the target is a creature, it must succeed on a DC 14 Strength saving throw or be pushed up to 10 ft. away and knocked prone."
+      },
+      {
+        "name": "Labyrinthine Recall",
+        "description": "The minotaur can perfectly recall any path it has traveled."
+      },
+      {
+        "name": "Reckless",
+        "description": "At the start of its turn, the minotaur can gain advantage on all melee weapon attack rolls it makes during that turn, but attack rolls against it have advantage until the start of its next turn."
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Wilderness"
+    ],
+    "notes": "Tough (TR 3), Monstrosity. D&D 5e SRD conversion."
+  },
+  {
+    "id": "minotaur-skeleton",
+    "slug": "minotaur-skeleton",
+    "name": "Minotaur Skeleton",
+    "category": "combatant",
+    "type": "Undead",
+    "threatTier": "Tough",
+    "tierRating": 2,
+    "hp": 37,
+    "dr": 2,
+    "speeds": [
+      {
+        "value": 40,
+        "unit": "ft",
+        "mode": "walk"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Greataxe",
+        "diceExpr": "1d8",
+        "damageType": "Slashing",
+        "note": ""
+      },
+      {
+        "name": "Gore",
+        "diceExpr": "1d6",
+        "damageType": "Piercing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Charge",
+        "description": "If the skeleton moves at least 10 feet straight toward a target and then hits it with a gore attack on the same turn, the target takes an extra 9 (2d8) piercing damage. If the target is a creature, it must succeed on a DC 14 Strength saving throw or be pushed up to 10 feet away and knocked prone."
+      },
+      {
+        "name": "Undying Husk",
+        "description": "Immune to Poison damage; cannot be exhausted or poisoned."
+      },
+      {
+        "name": "Brittle Frame",
+        "description": "Takes double damage from Bludgeoning attacks"
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Ruins",
+      "Crypts"
+    ],
+    "notes": "Tough (TR 2), Undead. D&D 5e SRD conversion."
+  },
+  {
+    "id": "mule",
+    "slug": "mule",
+    "name": "Mule",
+    "category": "combatant",
+    "type": "Beast",
+    "threatTier": "Easy",
+    "tierRating": 1,
+    "hp": 16,
+    "dr": 1,
+    "speeds": [
+      {
+        "value": 40,
+        "unit": "ft",
+        "mode": "walk"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Hooves",
+        "diceExpr": "1d4+2",
+        "damageType": "Bludgeoning",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Beast of Burden",
+        "description": "The mule is considered to be a Large animal for the purpose of determining its carrying capacity."
+      },
+      {
+        "name": "Sure-Footed",
+        "description": "The mule has advantage on Strength and Dexterity saving throws made against effects that would knock it prone."
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Settlements",
+      "Wilderness"
+    ],
+    "notes": "Easy (TR 1), Beast. D&D 5e SRD conversion."
+  },
+  {
+    "id": "mummy",
+    "slug": "mummy",
+    "name": "Mummy",
+    "category": "combatant",
+    "type": "Undead",
+    "threatTier": "Tough",
+    "tierRating": 3,
+    "hp": 32,
+    "dr": 3,
+    "speeds": [
+      {
+        "value": 20,
+        "unit": "ft",
+        "mode": "walk"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Rotting Fist",
+        "diceExpr": "4d6",
+        "damageType": "Bludgeoning",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Dreadful Glare",
+        "description": "The mummy targets one creature it can see within 60 ft. of it. If the target can see the mummy, it must succeed on a DC 11 Wisdom saving throw against this magic or become frightened until the end of the mummy's next turn. If the target… (Once per encounter.)"
+      },
+      {
+        "name": "Undying Husk",
+        "description": "Immune to Poison damage; cannot be exhausted or poisoned."
+      },
+      {
+        "name": "Necroticward",
+        "description": "Immune to Necrotic damage"
+      },
+      {
+        "name": "Mundane Ward",
+        "description": "Takes half damage from nonmagical weapons"
+      },
+      {
+        "name": "Tinder-Dry",
+        "description": "Takes double damage from Fire attacks"
+      },
+      {
+        "name": "Steadfast Form",
+        "description": "Cannot be charmed, frightened, paralyzed."
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Ruins",
+      "Crypts"
+    ],
+    "notes": "Tough (TR 3), Undead. D&D 5e SRD conversion."
+  },
+  {
+    "id": "mummy-lord",
+    "slug": "mummy-lord",
+    "name": "Mummy Lord",
+    "category": "combatant",
+    "type": "Undead",
+    "threatTier": "Legendary",
+    "tierRating": 6,
+    "hp": 53,
+    "dr": 6,
+    "speeds": [
+      {
+        "value": 20,
+        "unit": "ft",
+        "mode": "walk"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Rotting Fist",
+        "diceExpr": "10d6",
+        "damageType": "Bludgeoning",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Magic Resistance",
+        "description": "The mummy lord has advantage on saving throws against spells and other magical effects."
+      },
+      {
+        "name": "Rejuvenation",
+        "description": "A destroyed mummy lord gains a new body in 24 hours if its heart is intact, regaining all its hit points and becoming active again. The new body appears within 5 feet of the mummy lord's heart."
+      },
+      {
+        "name": "Spellcasting",
+        "description": "The mummy lord is a 10th-level spellcaster. (Innate magic — see notes.)"
+      },
+      {
+        "name": "Dreadful Glare",
+        "description": "The mummy lord targets one creature it can see within 60 feet of it. If the target can see the mummy lord, it must succeed on a DC 16 Wisdom saving throw against this magic or become frightened until the end of the mummy's next turn. If… (Once per encounter.)"
+      },
+      {
+        "name": "Undying Husk",
+        "description": "Immune to Poison damage; cannot be exhausted or poisoned."
+      },
+      {
+        "name": "Necroticward",
+        "description": "Immune to Necrotic damage"
+      },
+      {
+        "name": "Spectral Resilience",
+        "description": "Immune to nonmagical weapon damage"
+      },
+      {
+        "name": "Tinder-Dry",
+        "description": "Takes double damage from Fire attacks"
+      },
+      {
+        "name": "Steadfast Form",
+        "description": "Cannot be charmed, frightened, paralyzed."
+      },
+      {
+        "name": "Legendary Trait",
+        "description": "Acts twice between each player's turn (bonus minor actions). Unshakeable 3/long rest (negate a failed save or a critical hit against it). [Extrapolated TR6 band — unplaytested.]"
+      }
+    ],
+    "soulCore": {
+      "type": "Shadow",
+      "dc": 18
+    },
+    "native": [
+      "Ruins",
+      "Crypts"
+    ],
+    "notes": "Legendary (TR 6), Undead. D&D 5e SRD conversion."
+  },
+  {
+    "id": "nalfeshnee",
+    "slug": "nalfeshnee",
+    "name": "Nalfeshnee",
+    "category": "combatant",
+    "type": "Fiend",
+    "threatTier": "Legendary",
+    "tierRating": 6,
+    "hp": 101,
+    "dr": 6,
+    "speeds": [
+      {
+        "value": 20,
+        "unit": "ft",
+        "mode": "walk"
+      },
+      {
+        "value": 30,
+        "unit": "ft",
+        "mode": "fly"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Bite",
+        "diceExpr": "3d10+1",
+        "damageType": "Piercing",
+        "note": ""
+      },
+      {
+        "name": "Claw",
+        "diceExpr": "5d6",
+        "damageType": "Slashing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Magic Resistance",
+        "description": "The nalfeshnee has advantage on saving throws against spells and other magical effects."
+      },
+      {
+        "name": "Horror Nimbus",
+        "description": "The nalfeshnee magically emits scintillating, multicolored light. Each creature within 15 feet of the nalfeshnee that can see the light must succeed on a DC 15 Wisdom saving throw or be frightened for 1 minute. A creature can repeat the… (Once per encounter.)"
+      },
+      {
+        "name": "Hardened Vitality",
+        "description": "Immune to Poison damage; cannot be poisoned."
+      },
+      {
+        "name": "Cold-Hardened",
+        "description": "Takes half damage from Cold attacks"
+      },
+      {
+        "name": "Fire-Hardened",
+        "description": "Takes half damage from Fire attacks"
+      },
+      {
+        "name": "Lightning-Hardened",
+        "description": "Takes half damage from Lightning attacks"
+      },
+      {
+        "name": "Mundane Ward",
+        "description": "Takes half damage from nonmagical weapons"
+      },
+      {
+        "name": "Legendary Trait",
+        "description": "Acts twice between each player's turn (bonus minor actions). Unshakeable 3/long rest (negate a failed save or a critical hit against it). [Extrapolated TR6 band — unplaytested.]"
+      }
+    ],
+    "soulCore": {
+      "type": "Infernal",
+      "dc": 18
+    },
+    "native": [
+      "The Lower Planes"
+    ],
+    "notes": "Legendary (TR 6), Fiend. D&D 5e SRD conversion."
+  },
+  {
+    "id": "night-hag",
+    "slug": "night-hag",
+    "name": "Night Hag",
+    "category": "combatant",
+    "type": "Fiend",
+    "threatTier": "Deadly",
+    "tierRating": 4,
+    "hp": 62,
+    "dr": 4,
+    "speeds": [
+      {
+        "value": 30,
+        "unit": "ft",
+        "mode": "walk"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Claws (Hag Form Only)",
+        "diceExpr": "4d8+1",
+        "damageType": "Slashing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Innate Spellcasting",
+        "description": "The hag's innate spellcasting ability is Charisma (spell save DC 14, +6 to hit with spell attacks). (Innate magic — see notes.)"
+      },
+      {
+        "name": "Magic Resistance",
+        "description": "The hag has advantage on saving throws against spells and other magical effects."
+      },
+      {
+        "name": "Night Hag Items",
+        "description": "A night hag carries two very rare magic items that she must craft for herself If either object is lost, the night hag will go to great lengths to retrieve it, as creating a new tool takes time and effort. Heartstone: This lustrous black gem allows a night hag to become ethereal while it is in her…"
+      },
+      {
+        "name": "Cold-Hardened",
+        "description": "Takes half damage from Cold attacks"
+      },
+      {
+        "name": "Fire-Hardened",
+        "description": "Takes half damage from Fire attacks"
+      },
+      {
+        "name": "Mundane Ward",
+        "description": "Takes half damage from nonmagical weapons"
+      },
+      {
+        "name": "Steadfast Form",
+        "description": "Cannot be charmed."
+      }
+    ],
+    "soulCore": {
+      "type": "Infernal",
+      "dc": 16
+    },
+    "native": [
+      "The Lower Planes"
+    ],
+    "notes": "Deadly (TR 4), Fiend. D&D 5e SRD conversion."
+  },
+  {
+    "id": "nightmare",
+    "slug": "nightmare",
+    "name": "Nightmare",
+    "category": "combatant",
+    "type": "Fiend",
+    "threatTier": "Tough",
+    "tierRating": 3,
+    "hp": 37,
+    "dr": 3,
+    "speeds": [
+      {
+        "value": 60,
+        "unit": "ft",
+        "mode": "walk"
+      },
+      {
+        "value": 90,
+        "unit": "ft",
+        "mode": "fly"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Hooves",
+        "diceExpr": "3d8",
+        "damageType": "Bludgeoning",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Confer Fire Resistance",
+        "description": "The nightmare can grant resistance to fire damage to anyone riding it."
+      },
+      {
+        "name": "Illumination",
+        "description": "The nightmare sheds bright light in a 10-foot radius and dim light for an additional 10 feet."
+      },
+      {
+        "name": "Fireward",
+        "description": "Immune to Fire damage"
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "The Lower Planes"
+    ],
+    "notes": "Tough (TR 3), Fiend. D&D 5e SRD conversion."
+  },
+  {
+    "id": "noble",
+    "slug": "noble",
+    "name": "Noble",
+    "category": "combatant",
+    "type": "Humanoid",
+    "threatTier": "Easy",
+    "tierRating": 1,
+    "hp": 16,
+    "dr": 2,
+    "speeds": [
+      {
+        "value": 30,
+        "unit": "ft",
+        "mode": "walk"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Rapier",
+        "diceExpr": "1d8",
+        "damageType": "Piercing",
+        "note": ""
+      }
+    ],
+    "abilities": [],
+    "soulCore": null,
+    "native": [
+      "Settlements"
+    ],
+    "notes": "Easy (TR 1), Humanoid. D&D 5e SRD conversion."
+  },
+  {
+    "id": "ochre-jelly",
+    "slug": "ochre-jelly",
+    "name": "Ochre Jelly",
+    "category": "combatant",
+    "type": "Ooze",
+    "threatTier": "Tough",
+    "tierRating": 2,
+    "hp": 25,
+    "dr": 2,
+    "speeds": [
+      {
+        "value": 10,
+        "unit": "ft",
+        "mode": "walk"
+      },
+      {
+        "value": 10,
+        "unit": "ft",
+        "mode": "climb"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Pseudopod",
+        "diceExpr": "2d6+2",
+        "damageType": "Bludgeoning",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Amorphous",
+        "description": "The jelly can move through a space as narrow as 1 inch wide without squeezing."
+      },
+      {
+        "name": "Spider Climb",
+        "description": "The jelly can climb difficult surfaces, including upside down on ceilings, without needing to make an ability check."
+      },
+      {
+        "name": "Lightningward",
+        "description": "Immune to Lightning damage"
+      },
+      {
+        "name": "Slashingward",
+        "description": "Immune to Slashing damage"
+      },
+      {
+        "name": "Acid-Hardened",
+        "description": "Takes half damage from Acid attacks"
+      },
+      {
+        "name": "Steadfast Form",
+        "description": "Cannot be blinded, charmed, exhausted, frightened, prone."
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Caverns"
+    ],
+    "notes": "Tough (TR 2), Ooze. D&D 5e SRD conversion."
+  },
+  {
+    "id": "octopus",
+    "slug": "octopus",
+    "name": "Octopus",
+    "category": "combatant",
+    "type": "Beast",
+    "threatTier": "Easy",
+    "tierRating": 1,
+    "hp": 16,
+    "dr": 1,
+    "speeds": [
+      {
+        "value": 5,
+        "unit": "ft",
+        "mode": "walk"
+      },
+      {
+        "value": 30,
+        "unit": "ft",
+        "mode": "swim"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Tentacles",
+        "diceExpr": "1d6+2",
+        "damageType": "Bludgeoning",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Hold Breath",
+        "description": "While out of water, the octopus can hold its breath for 30 minutes."
+      },
+      {
+        "name": "Underwater Camouflage",
+        "description": "The octopus has advantage on Dexterity (Stealth) checks made while underwater."
+      },
+      {
+        "name": "Water Breathing",
+        "description": "The octopus can breathe only underwater."
+      },
+      {
+        "name": "Ink Cloud",
+        "description": "A 5-foot-radius cloud of ink extends all around the octopus if it is underwater. The area is heavily obscured for 1 minute, although a significant current can disperse the ink. After releasing the ink, the octopus can use the Dash action… (Once per encounter.)"
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Coastal Waters",
+      "Wilderness"
+    ],
+    "notes": "Easy (TR 1), Beast. D&D 5e SRD conversion."
+  },
+  {
+    "id": "ogre",
+    "slug": "ogre",
+    "name": "Ogre",
+    "category": "combatant",
+    "type": "Giant",
+    "threatTier": "Tough",
+    "tierRating": 2,
+    "hp": 32,
+    "dr": 2,
+    "speeds": [
+      {
+        "value": 40,
+        "unit": "ft",
+        "mode": "walk"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Greatclub",
+        "diceExpr": "1d8",
+        "damageType": "Bludgeoning",
+        "note": ""
+      },
+      {
+        "name": "Javelin",
+        "diceExpr": "1d6",
+        "damageType": "Piercing",
+        "note": ""
+      }
+    ],
+    "abilities": [],
+    "soulCore": null,
+    "native": [
+      "Mountains"
+    ],
+    "notes": "Tough (TR 2), Giant. D&D 5e SRD conversion."
+  },
+  {
+    "id": "ogre-zombie",
+    "slug": "ogre-zombie",
+    "name": "Ogre Zombie",
+    "category": "combatant",
+    "type": "Undead",
+    "threatTier": "Tough",
+    "tierRating": 2,
+    "hp": 47,
+    "dr": 2,
+    "speeds": [
+      {
+        "value": 30,
+        "unit": "ft",
+        "mode": "walk"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Morningstar",
+        "diceExpr": "1d8+4",
+        "damageType": "Bludgeoning",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Undead Fortitude",
+        "description": "If damage reduces the zombie to 0 hit points, it must make a Constitution saving throw with a DC of 5+the damage taken, unless the damage is radiant or from a critical hit. On a success, the zombie drops to 1 hit point instead."
+      },
+      {
+        "name": "Undying Husk",
+        "description": "Immune to Poison damage; cannot be poisoned."
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Ruins",
+      "Crypts"
+    ],
+    "notes": "Tough (TR 2), Undead. D&D 5e SRD conversion."
+  },
+  {
+    "id": "oni",
+    "slug": "oni",
+    "name": "Oni",
+    "category": "combatant",
+    "type": "Giant",
+    "threatTier": "Deadly",
+    "tierRating": 4,
+    "hp": 61,
+    "dr": 4,
+    "speeds": [
+      {
+        "value": 30,
+        "unit": "ft",
+        "mode": "walk"
+      },
+      {
+        "value": 30,
+        "unit": "ft",
+        "mode": "fly"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Claw (Oni Form Only)",
+        "diceExpr": "1d8+4",
+        "damageType": "Slashing",
+        "note": ""
+      },
+      {
+        "name": "Glaive",
+        "diceExpr": "2d10+1",
+        "damageType": "Slashing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Innate Spellcasting",
+        "description": "The oni's innate spellcasting ability is Charisma (spell save DC 13). (Innate magic — see notes.)"
+      },
+      {
+        "name": "Magic Weapons",
+        "description": "The oni's weapon attacks are magical."
+      },
+      {
+        "name": "Regeneration",
+        "description": "The oni regains 10 hit points at the start of its turn if it has at least 1 hit point."
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Mountains"
+    ],
+    "notes": "Deadly (TR 4), Giant. D&D 5e SRD conversion."
+  },
+  {
+    "id": "orc",
+    "slug": "orc",
+    "name": "Orc",
+    "category": "combatant",
+    "type": "Humanoid",
+    "threatTier": "Easy",
+    "tierRating": 1,
+    "hp": 16,
+    "dr": 2,
+    "speeds": [
+      {
+        "value": 30,
+        "unit": "ft",
+        "mode": "walk"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Greataxe",
+        "diceExpr": "1d4",
+        "damageType": "Slashing",
+        "note": ""
+      },
+      {
+        "name": "Javelin",
+        "diceExpr": "1d4",
+        "damageType": "Piercing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Aggressive",
+        "description": "As a bonus action, the orc can move up to its speed toward a hostile creature that it can see."
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Settlements"
+    ],
+    "notes": "Easy (TR 1), Humanoid. D&D 5e SRD conversion."
+  },
+  {
+    "id": "otyugh",
+    "slug": "otyugh",
+    "name": "Otyugh",
+    "category": "combatant",
+    "type": "Aberration",
+    "threatTier": "Deadly",
+    "tierRating": 4,
+    "hp": 63,
+    "dr": 4,
+    "speeds": [
+      {
+        "value": 30,
+        "unit": "ft",
+        "mode": "walk"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Bite",
+        "diceExpr": "1d8+2",
+        "damageType": "Piercing",
+        "note": ""
+      },
+      {
+        "name": "Tentacle",
+        "diceExpr": "3d8",
+        "damageType": "Bludgeoning",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Limited Telepathy",
+        "description": "The otyugh can magically transmit simple messages and images to any creature within 120 ft. of it that can understand a language. This form of telepathy doesn't allow the receiving creature to telepathically respond."
+      },
+      {
+        "name": "Tentacle Slam",
+        "description": "The otyugh slams creatures grappled by it into each other or a solid surface. Each creature must succeed on a DC 14 Constitution saving throw or take 10 (2d6 + 3) bludgeoning damage and be stunned until the end of the otyugh's next turn.… (Once per encounter.)"
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "The Underdark"
+    ],
+    "notes": "Deadly (TR 4), Aberration. D&D 5e SRD conversion."
+  },
+  {
+    "id": "owl",
+    "slug": "owl",
+    "name": "Owl",
+    "category": "combatant",
+    "type": "Beast",
+    "threatTier": "Easy",
+    "tierRating": 1,
+    "hp": 16,
+    "dr": 1,
+    "speeds": [
+      {
+        "value": 5,
+        "unit": "ft",
+        "mode": "walk"
+      },
+      {
+        "value": 60,
+        "unit": "ft",
+        "mode": "fly"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Talons",
+        "diceExpr": "1d6+2",
+        "damageType": "Slashing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Flyby",
+        "description": "The owl doesn't provoke opportunity attacks when it flies out of an enemy's reach."
+      },
+      {
+        "name": "Keen Hearing and Sight",
+        "description": "The owl has advantage on Wisdom (Perception) checks that rely on hearing or sight."
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Wilderness"
+    ],
+    "notes": "Easy (TR 1), Beast. D&D 5e SRD conversion."
+  },
+  {
+    "id": "owlbear",
+    "slug": "owlbear",
+    "name": "Owlbear",
+    "category": "combatant",
+    "type": "Monstrosity",
+    "threatTier": "Tough",
+    "tierRating": 3,
+    "hp": 32,
+    "dr": 3,
+    "speeds": [
+      {
+        "value": 40,
+        "unit": "ft",
+        "mode": "walk"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Beak",
+        "diceExpr": "1d10",
+        "damageType": "Piercing",
+        "note": ""
+      },
+      {
+        "name": "Claws",
+        "diceExpr": "1d8+4",
+        "damageType": "Slashing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Keen Sight and Smell",
+        "description": "The owlbear has advantage on Wisdom (Perception) checks that rely on sight or smell."
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Wilderness"
+    ],
+    "notes": "Tough (TR 3), Monstrosity. D&D 5e SRD conversion."
+  },
+  {
+    "id": "panther",
+    "slug": "panther",
+    "name": "Panther",
+    "category": "combatant",
+    "type": "Beast",
+    "threatTier": "Easy",
+    "tierRating": 1,
+    "hp": 16,
+    "dr": 1,
+    "speeds": [
+      {
+        "value": 50,
+        "unit": "ft",
+        "mode": "walk"
+      },
+      {
+        "value": 40,
+        "unit": "ft",
+        "mode": "climb"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Bite",
+        "diceExpr": "1d4",
+        "damageType": "Piercing",
+        "note": ""
+      },
+      {
+        "name": "Claw",
+        "diceExpr": "1d4",
+        "damageType": "Slashing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Keen Smell",
+        "description": "The panther has advantage on Wisdom (Perception) checks that rely on smell."
+      },
+      {
+        "name": "Pounce",
+        "description": "If the panther moves at least 20 ft. straight toward a creature and then hits it with a claw attack on the same turn, that target must succeed on a DC 12 Strength saving throw or be knocked prone. If the target is prone, the panther can make one bite attack against it as a bonus action."
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Wilderness"
+    ],
+    "notes": "Easy (TR 1), Beast. D&D 5e SRD conversion."
+  },
+  {
+    "id": "pegasus",
+    "slug": "pegasus",
+    "name": "Pegasus",
+    "category": "combatant",
+    "type": "Celestial",
+    "threatTier": "Tough",
+    "tierRating": 2,
+    "hp": 32,
+    "dr": 2,
+    "speeds": [
+      {
+        "value": 60,
+        "unit": "ft",
+        "mode": "walk"
+      },
+      {
+        "value": 90,
+        "unit": "ft",
+        "mode": "fly"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Hooves",
+        "diceExpr": "2d6+2",
+        "damageType": "Bludgeoning",
+        "note": ""
+      }
+    ],
+    "abilities": [],
+    "soulCore": {
+      "type": "Radiant",
+      "dc": 14
+    },
+    "native": [
+      "The Upper Planes"
+    ],
+    "notes": "Tough (TR 2), Celestial. D&D 5e SRD conversion."
+  },
+  {
+    "id": "phase-spider",
+    "slug": "phase-spider",
+    "name": "Phase Spider",
+    "category": "combatant",
+    "type": "Monstrosity",
+    "threatTier": "Tough",
+    "tierRating": 3,
+    "hp": 18,
+    "dr": 3,
+    "speeds": [
+      {
+        "value": 30,
+        "unit": "ft",
+        "mode": "walk"
+      },
+      {
+        "value": 30,
+        "unit": "ft",
+        "mode": "climb"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Bite",
+        "diceExpr": "2d10+2",
+        "damageType": "Piercing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Ethereal Jaunt",
+        "description": "As a bonus action, the spider can magically shift from the Material Plane to the Ethereal Plane, or vice versa."
+      },
+      {
+        "name": "Spider Climb",
+        "description": "The spider can climb difficult surfaces, including upside down on ceilings, without needing to make an ability check."
+      },
+      {
+        "name": "Web Walker",
+        "description": "The spider ignores movement restrictions caused by webbing."
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Wilderness"
+    ],
+    "notes": "Tough (TR 3), Monstrosity. D&D 5e SRD conversion."
+  },
+  {
+    "id": "pit-fiend",
+    "slug": "pit-fiend",
+    "name": "Pit Fiend",
+    "category": "combatant",
+    "type": "Fiend",
+    "threatTier": "Legendary",
+    "tierRating": 7,
+    "hp": 105,
+    "dr": 7,
+    "speeds": [
+      {
+        "value": 30,
+        "unit": "ft",
+        "mode": "walk"
+      },
+      {
+        "value": 60,
+        "unit": "ft",
+        "mode": "fly"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Bite",
+        "diceExpr": "3d6+1",
+        "damageType": "Piercing",
+        "note": ""
+      },
+      {
+        "name": "Claw",
+        "diceExpr": "1d8+4",
+        "damageType": "Slashing",
+        "note": ""
+      },
+      {
+        "name": "Mace",
+        "diceExpr": "2d6+1",
+        "damageType": "Bludgeoning",
+        "note": ""
+      },
+      {
+        "name": "Tail",
+        "diceExpr": "2d10+2",
+        "damageType": "Bludgeoning",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Fear Aura",
+        "description": "Any creature hostile to the pit fiend that starts its turn within 20 feet of the pit fiend must make a DC 21 Wisdom saving throw, unless the pit fiend is incapacitated. On a failed save, the creature is frightened until the start of its next turn. If a creature's saving throw is successful, the…"
+      },
+      {
+        "name": "Magic Resistance",
+        "description": "The pit fiend has advantage on saving throws against spells and other magical effects."
+      },
+      {
+        "name": "Magic Weapons",
+        "description": "The pit fiend's weapon attacks are magical."
+      },
+      {
+        "name": "Innate Spellcasting",
+        "description": "The pit fiend's spellcasting ability is Charisma (spell save DC 21). (Innate magic — see notes.)"
+      },
+      {
+        "name": "Hardened Vitality",
+        "description": "Immune to Poison damage; cannot be poisoned."
+      },
+      {
+        "name": "Fireward",
+        "description": "Immune to Fire damage"
+      },
+      {
+        "name": "Cold-Hardened",
+        "description": "Takes half damage from Cold attacks"
+      },
+      {
+        "name": "Mundane Ward",
+        "description": "Takes half damage from nonmagical weapons"
+      },
+      {
+        "name": "Legendary Trait",
+        "description": "Acts twice between each player's turn (bonus minor actions). Unshakeable 3/long rest (negate a failed save or a critical hit against it). [Extrapolated TR7 band — unplaytested.]"
+      }
+    ],
+    "soulCore": {
+      "type": "Infernal",
+      "dc": 19
+    },
+    "native": [
+      "The Lower Planes"
+    ],
+    "notes": "Legendary (TR 7), Fiend. D&D 5e SRD conversion."
+  },
+  {
+    "id": "planetar",
+    "slug": "planetar",
+    "name": "Planetar",
+    "category": "combatant",
+    "type": "Celestial",
+    "threatTier": "Legendary",
+    "tierRating": 6,
+    "hp": 105,
+    "dr": 6,
+    "speeds": [
+      {
+        "value": 40,
+        "unit": "ft",
+        "mode": "walk"
+      },
+      {
+        "value": 120,
+        "unit": "ft",
+        "mode": "fly"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Greatsword",
+        "diceExpr": "10d6",
+        "damageType": "Slashing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Angelic Weapons",
+        "description": "The planetar's weapon attacks are magical. When the planetar hits with any weapon, the weapon deals an extra 5d8 radiant damage (included in the attack)."
+      },
+      {
+        "name": "Divine Awareness",
+        "description": "The planetar knows if it hears a lie."
+      },
+      {
+        "name": "Innate Spellcasting",
+        "description": "The planetar's spellcasting ability is Charisma (spell save DC 20). (Innate magic — see notes.)"
+      },
+      {
+        "name": "Magic Resistance",
+        "description": "The planetar has advantage on saving throws against spells and other magical effects."
+      },
+      {
+        "name": "Radiant-Hardened",
+        "description": "Takes half damage from Radiant attacks"
+      },
+      {
+        "name": "Mundane Ward",
+        "description": "Takes half damage from nonmagical weapons"
+      },
+      {
+        "name": "Steadfast Form",
+        "description": "Cannot be charmed, exhausted, frightened."
+      },
+      {
+        "name": "Legendary Trait",
+        "description": "Acts twice between each player's turn (bonus minor actions). Unshakeable 3/long rest (negate a failed save or a critical hit against it). [Extrapolated TR6 band — unplaytested.]"
+      }
+    ],
+    "soulCore": {
+      "type": "Radiant",
+      "dc": 18
+    },
+    "native": [
+      "The Upper Planes"
+    ],
+    "notes": "Legendary (TR 6), Celestial. D&D 5e SRD conversion."
+  },
+  {
+    "id": "plesiosaurus",
+    "slug": "plesiosaurus",
+    "name": "Plesiosaurus",
+    "category": "combatant",
+    "type": "Beast",
+    "threatTier": "Tough",
+    "tierRating": 2,
+    "hp": 37,
+    "dr": 2,
+    "speeds": [
+      {
+        "value": 20,
+        "unit": "ft",
+        "mode": "walk"
+      },
+      {
+        "value": 40,
+        "unit": "ft",
+        "mode": "swim"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Bite",
+        "diceExpr": "2d6+2",
+        "damageType": "Piercing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Hold Breath",
+        "description": "The plesiosaurus can hold its breath for 1 hour."
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Wilderness"
+    ],
+    "notes": "Tough (TR 2), Beast. D&D 5e SRD conversion."
+  },
+  {
+    "id": "poisonous-snake",
+    "slug": "poisonous-snake",
+    "name": "Poisonous Snake",
+    "category": "combatant",
+    "type": "Beast",
+    "threatTier": "Easy",
+    "tierRating": 1,
+    "hp": 16,
+    "dr": 2,
+    "speeds": [
+      {
+        "value": 30,
+        "unit": "ft",
+        "mode": "walk"
+      },
+      {
+        "value": 30,
+        "unit": "ft",
+        "mode": "swim"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Bite",
+        "diceExpr": "1d6+2",
+        "damageType": "Piercing",
+        "note": ""
+      }
+    ],
+    "abilities": [],
+    "soulCore": null,
+    "native": [
+      "Wilderness"
+    ],
+    "notes": "Easy (TR 1), Beast. D&D 5e SRD conversion."
+  },
+  {
+    "id": "polar-bear",
+    "slug": "polar-bear",
+    "name": "Polar Bear",
+    "category": "combatant",
+    "type": "Beast",
+    "threatTier": "Tough",
+    "tierRating": 2,
+    "hp": 23,
+    "dr": 2,
+    "speeds": [
+      {
+        "value": 40,
+        "unit": "ft",
+        "mode": "walk"
+      },
+      {
+        "value": 30,
+        "unit": "ft",
+        "mode": "swim"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Bite",
+        "diceExpr": "1d6",
+        "damageType": "Piercing",
+        "note": ""
+      },
+      {
+        "name": "Claws",
+        "diceExpr": "1d6+1",
+        "damageType": "Slashing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Keen Smell",
+        "description": "The bear has advantage on Wisdom (Perception) checks that rely on smell."
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Wilderness"
+    ],
+    "notes": "Tough (TR 2), Beast. D&D 5e SRD conversion."
+  },
+  {
+    "id": "pony",
+    "slug": "pony",
+    "name": "Pony",
+    "category": "combatant",
+    "type": "Beast",
+    "threatTier": "Easy",
+    "tierRating": 1,
+    "hp": 16,
+    "dr": 1,
+    "speeds": [
+      {
+        "value": 40,
+        "unit": "ft",
+        "mode": "walk"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Hooves",
+        "diceExpr": "1d4+2",
+        "damageType": "Bludgeoning",
+        "note": ""
+      }
+    ],
+    "abilities": [],
+    "soulCore": null,
+    "native": [
+      "Wilderness"
+    ],
+    "notes": "Easy (TR 1), Beast. D&D 5e SRD conversion."
+  },
+  {
+    "id": "priest",
+    "slug": "priest",
+    "name": "Priest",
+    "category": "combatant",
+    "type": "Humanoid",
+    "threatTier": "Tough",
+    "tierRating": 2,
+    "hp": 16,
+    "dr": 2,
+    "speeds": [
+      {
+        "value": 25,
+        "unit": "ft",
+        "mode": "walk"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Mace",
+        "diceExpr": "2d6+2",
+        "damageType": "Bludgeoning",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Divine Eminence",
+        "description": "As a bonus action, the priest can expend a spell slot to cause its melee weapon attacks to magically deal an extra 10 (3d6) radiant damage to a target on a hit. This benefit lasts until the end of the turn. If the priest expends a spell slot of 2nd level or higher, the extra damage increases by 1d6…"
+      },
+      {
+        "name": "Spellcasting",
+        "description": "The priest is a 5th-level spellcaster. (Innate magic — see notes.)"
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Settlements"
+    ],
+    "notes": "Tough (TR 2), Humanoid. D&D 5e SRD conversion."
+  },
+  {
+    "id": "pseudodragon",
+    "slug": "pseudodragon",
+    "name": "Pseudodragon",
+    "category": "combatant",
+    "type": "Dragon",
+    "threatTier": "Easy",
+    "tierRating": 1,
+    "hp": 16,
+    "dr": 2,
+    "speeds": [
+      {
+        "value": 15,
+        "unit": "ft",
+        "mode": "walk"
+      },
+      {
+        "value": 60,
+        "unit": "ft",
+        "mode": "fly"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Bite",
+        "diceExpr": "1d4",
+        "damageType": "Piercing",
+        "note": ""
+      },
+      {
+        "name": "Sting",
+        "diceExpr": "1d4",
+        "damageType": "Piercing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Keen Senses",
+        "description": "The pseudodragon has advantage on Wisdom (Perception) checks that rely on sight, hearing, or smell."
+      },
+      {
+        "name": "Magic Resistance",
+        "description": "The pseudodragon has advantage on saving throws against spells and other magical effects."
+      },
+      {
+        "name": "Limited Telepathy",
+        "description": "The pseudodragon can magically communicate simple ideas, emotions, and images telepathically with any creature within 100 ft. of it that can understand a language."
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Mountains"
+    ],
+    "notes": "Easy (TR 1), Dragon. D&D 5e SRD conversion."
+  },
+  {
+    "id": "purple-worm",
+    "slug": "purple-worm",
+    "name": "Purple Worm",
+    "category": "combatant",
+    "type": "Monstrosity",
+    "threatTier": "Legendary",
+    "tierRating": 6,
+    "hp": 105,
+    "dr": 6,
+    "speeds": [
+      {
+        "value": 50,
+        "unit": "ft",
+        "mode": "walk"
+      },
+      {
+        "value": 30,
+        "unit": "ft",
+        "mode": "burrow"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Bite",
+        "diceExpr": "4d8",
+        "damageType": "Piercing",
+        "note": ""
+      },
+      {
+        "name": "Tail Stinger",
+        "diceExpr": "4d6+2",
+        "damageType": "Piercing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Tunneler",
+        "description": "The worm can burrow through solid rock at half its burrow speed and leaves a 10-foot-diameter tunnel in its wake."
+      },
+      {
+        "name": "Legendary Trait",
+        "description": "Acts twice between each player's turn (bonus minor actions). Unshakeable 3/long rest (negate a failed save or a critical hit against it). [Extrapolated TR6 band — unplaytested.]"
+      }
+    ],
+    "soulCore": {
+      "type": "Naturebound",
+      "dc": 18
+    },
+    "native": [
+      "Wilderness"
+    ],
+    "notes": "Legendary (TR 6), Monstrosity. D&D 5e SRD conversion."
+  },
+  {
+    "id": "quasit",
+    "slug": "quasit",
+    "name": "Quasit",
+    "category": "combatant",
+    "type": "Fiend",
+    "threatTier": "Tough",
+    "tierRating": 2,
+    "hp": 16,
+    "dr": 2,
+    "speeds": [
+      {
+        "value": 40,
+        "unit": "ft",
+        "mode": "walk"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Claw (Bite in Beast Form)",
+        "diceExpr": "3d4+1",
+        "damageType": "Piercing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Shapechanger",
+        "description": "The quasit can use its action to polymorph into a beast form that resembles a bat (speed 10 ft. fly 40 ft.), a centipede (40 ft., climb 40 ft.), or a toad (40 ft., swim 40 ft.), or back into its true form . Its statistics are the same in each form, except for the speed changes noted. Any equipment…"
+      },
+      {
+        "name": "Magic Resistance",
+        "description": "The quasit has advantage on saving throws against spells and other magical effects."
+      },
+      {
+        "name": "Scare",
+        "description": "One creature of the quasit's choice within 20 ft. of it must succeed on a DC 10 Wisdom saving throw or be frightened for 1 minute. The target can repeat the saving throw at the end of each of its turns, with disadvantage if the quasit is… (Once per encounter.)"
+      },
+      {
+        "name": "Hardened Vitality",
+        "description": "Immune to Poison damage; cannot be poisoned."
+      },
+      {
+        "name": "Cold-Hardened",
+        "description": "Takes half damage from Cold attacks"
+      },
+      {
+        "name": "Fire-Hardened",
+        "description": "Takes half damage from Fire attacks"
+      },
+      {
+        "name": "Lightning-Hardened",
+        "description": "Takes half damage from Lightning attacks"
+      },
+      {
+        "name": "Mundane Ward",
+        "description": "Takes half damage from nonmagical weapons"
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "The Lower Planes"
+    ],
+    "notes": "Tough (TR 2), Fiend. D&D 5e SRD conversion."
+  },
+  {
+    "id": "quipper",
+    "slug": "quipper",
+    "name": "Quipper",
+    "category": "combatant",
+    "type": "Beast",
+    "threatTier": "Easy",
+    "tierRating": 1,
+    "hp": 16,
+    "dr": 2,
+    "speeds": [
+      {
+        "value": 0,
+        "unit": "ft",
+        "mode": "walk"
+      },
+      {
+        "value": 40,
+        "unit": "ft",
+        "mode": "swim"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Bite",
+        "diceExpr": "1d6+2",
+        "damageType": "Piercing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Blood Frenzy",
+        "description": "The quipper has advantage on melee attack rolls against any creature that doesn't have all its hit points."
+      },
+      {
+        "name": "Water Breathing",
+        "description": "The quipper can breathe only underwater."
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Coastal Waters",
+      "Wilderness"
+    ],
+    "notes": "Easy (TR 1), Beast. D&D 5e SRD conversion."
+  },
+  {
+    "id": "rakshasa",
+    "slug": "rakshasa",
+    "name": "Rakshasa",
+    "category": "combatant",
+    "type": "Fiend",
+    "threatTier": "Legendary",
+    "tierRating": 6,
+    "hp": 61,
+    "dr": 6,
+    "speeds": [
+      {
+        "value": 40,
+        "unit": "ft",
+        "mode": "walk"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Claw",
+        "diceExpr": "10d6",
+        "damageType": "Slashing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Limited Magic Immunity",
+        "description": "The rakshasa can't be affected or detected by spells of 6th level or lower unless it wishes to be. It has advantage on saving throws against all other spells and magical effects."
+      },
+      {
+        "name": "Innate Spellcasting",
+        "description": "The rakshasa's innate spellcasting ability is Charisma (spell save DC 18, +10 to hit with spell attacks). (Innate magic — see notes.)"
+      },
+      {
+        "name": "Spectral Resilience",
+        "description": "Immune to nonmagical weapon damage"
+      },
+      {
+        "name": "Piercing from magic weapons wielded by good creatures Frailty",
+        "description": "Takes double damage from Piercing from magic weapons wielded by good creatures attacks"
+      },
+      {
+        "name": "Legendary Trait",
+        "description": "Acts twice between each player's turn (bonus minor actions). Unshakeable 3/long rest (negate a failed save or a critical hit against it). [Extrapolated TR6 band — unplaytested.]"
+      }
+    ],
+    "soulCore": {
+      "type": "Infernal",
+      "dc": 18
+    },
+    "native": [
+      "The Lower Planes"
+    ],
+    "notes": "Legendary (TR 6), Fiend. D&D 5e SRD conversion."
+  },
+  {
+    "id": "rat",
+    "slug": "rat",
+    "name": "Rat",
+    "category": "combatant",
+    "type": "Beast",
+    "threatTier": "Easy",
+    "tierRating": 1,
+    "hp": 16,
+    "dr": 1,
+    "speeds": [
+      {
+        "value": 20,
+        "unit": "ft",
+        "mode": "walk"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Bite",
+        "diceExpr": "1d6+2",
+        "damageType": "Piercing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Keen Smell",
+        "description": "The rat has advantage on Wisdom (Perception) checks that rely on smell."
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Wilderness"
+    ],
+    "notes": "Easy (TR 1), Beast. D&D 5e SRD conversion."
+  },
+  {
+    "id": "raven",
+    "slug": "raven",
+    "name": "Raven",
+    "category": "combatant",
+    "type": "Beast",
+    "threatTier": "Easy",
+    "tierRating": 1,
+    "hp": 16,
+    "dr": 1,
+    "speeds": [
+      {
+        "value": 10,
+        "unit": "ft",
+        "mode": "walk"
+      },
+      {
+        "value": 50,
+        "unit": "ft",
+        "mode": "fly"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Beak",
+        "diceExpr": "1d6+2",
+        "damageType": "Piercing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Mimicry",
+        "description": "The raven can mimic simple sounds it has heard, such as a person whispering, a baby crying, or an animal chittering. A creature that hears the sounds can tell they are imitations with a successful DC 10 Wisdom (Insight) check."
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Wilderness"
+    ],
+    "notes": "Easy (TR 1), Beast. D&D 5e SRD conversion."
+  },
+  {
+    "id": "red-dragon-wyrmling",
+    "slug": "red-dragon-wyrmling",
+    "name": "Red Dragon Wyrmling",
+    "category": "combatant",
+    "type": "Dragon",
+    "threatTier": "Tough",
+    "tierRating": 3,
+    "hp": 41,
+    "dr": 4,
+    "speeds": [
+      {
+        "value": 30,
+        "unit": "ft",
+        "mode": "walk"
+      },
+      {
+        "value": 60,
+        "unit": "ft",
+        "mode": "fly"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Bite",
+        "diceExpr": "2d10+2",
+        "damageType": "Piercing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Fire Breath",
+        "description": "The dragon exhales fire in a 15-foot cone. Each creature in that area must make a DC 13 Dexterity saving throw, taking 24 (7d6) fire damage on a failed save, or half as much damage on a successful one. (Once per encounter.)"
+      },
+      {
+        "name": "Fireward",
+        "description": "Immune to Fire damage"
+      }
+    ],
+    "soulCore": {
+      "type": "Infernal",
+      "dc": 15
+    },
+    "native": [
+      "Mountains"
+    ],
+    "notes": "Tough (TR 3), Dragon. D&D 5e SRD conversion."
+  },
+  {
+    "id": "reef-shark",
+    "slug": "reef-shark",
+    "name": "Reef Shark",
+    "category": "combatant",
+    "type": "Beast",
+    "threatTier": "Easy",
+    "tierRating": 1,
+    "hp": 16,
+    "dr": 1,
+    "speeds": [
+      {
+        "value": 0,
+        "unit": "ft",
+        "mode": "walk"
+      },
+      {
+        "value": 40,
+        "unit": "ft",
+        "mode": "swim"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Bite",
+        "diceExpr": "1d8",
+        "damageType": "Piercing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Pack Tactics",
+        "description": "The shark has advantage on an attack roll against a creature if at least one of the shark's allies is within 5 ft. of the creature and the ally isn't incapacitated."
+      },
+      {
+        "name": "Water Breathing",
+        "description": "The shark can breathe only underwater."
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Coastal Waters",
+      "Wilderness"
+    ],
+    "notes": "Easy (TR 1), Beast. D&D 5e SRD conversion."
+  },
+  {
+    "id": "remorhaz",
+    "slug": "remorhaz",
+    "name": "Remorhaz",
+    "category": "combatant",
+    "type": "Monstrosity",
+    "threatTier": "Legendary",
+    "tierRating": 6,
+    "hp": 105,
+    "dr": 6,
+    "speeds": [
+      {
+        "value": 30,
+        "unit": "ft",
+        "mode": "walk"
+      },
+      {
+        "value": 20,
+        "unit": "ft",
+        "mode": "burrow"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Bite",
+        "diceExpr": "6d10",
+        "damageType": "Piercing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Heated Body",
+        "description": "A creature that touches the remorhaz or hits it with a melee attack while within 5 feet of it takes 10 (3d6) fire damage."
+      },
+      {
+        "name": "Coldward",
+        "description": "Immune to Cold damage"
+      },
+      {
+        "name": "Fireward",
+        "description": "Immune to Fire damage"
+      },
+      {
+        "name": "Legendary Trait",
+        "description": "Acts twice between each player's turn (bonus minor actions). Unshakeable 3/long rest (negate a failed save or a critical hit against it). [Extrapolated TR6 band — unplaytested.]"
+      }
+    ],
+    "soulCore": {
+      "type": "Naturebound",
+      "dc": 18
+    },
+    "native": [
+      "Wilderness"
+    ],
+    "notes": "Legendary (TR 6), Monstrosity. D&D 5e SRD conversion."
+  },
+  {
+    "id": "rhinoceros",
+    "slug": "rhinoceros",
+    "name": "Rhinoceros",
+    "category": "combatant",
+    "type": "Beast",
+    "threatTier": "Tough",
+    "tierRating": 2,
+    "hp": 25,
+    "dr": 2,
+    "speeds": [
+      {
+        "value": 40,
+        "unit": "ft",
+        "mode": "walk"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Gore",
+        "diceExpr": "1d8+4",
+        "damageType": "Bludgeoning",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Charge",
+        "description": "If the rhinoceros moves at least 20 ft. straight toward a target and then hits it with a gore attack on the same turn, the target takes an extra 9 (2d8) bludgeoning damage. If the target is a creature, it must succeed on a DC 15 Strength saving throw or be knocked prone."
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Wilderness"
+    ],
+    "notes": "Tough (TR 2), Beast. D&D 5e SRD conversion."
+  },
+  {
+    "id": "riding-horse",
+    "slug": "riding-horse",
+    "name": "Riding Horse",
+    "category": "combatant",
+    "type": "Beast",
+    "threatTier": "Easy",
+    "tierRating": 1,
+    "hp": 16,
+    "dr": 1,
+    "speeds": [
+      {
+        "value": 60,
+        "unit": "ft",
+        "mode": "walk"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Hooves",
+        "diceExpr": "1d4+2",
+        "damageType": "Bludgeoning",
+        "note": ""
+      }
+    ],
+    "abilities": [],
+    "soulCore": null,
+    "native": [
+      "Wilderness"
+    ],
+    "notes": "Easy (TR 1), Beast. D&D 5e SRD conversion."
+  },
+  {
+    "id": "roc",
+    "slug": "roc",
+    "name": "Roc",
+    "category": "combatant",
+    "type": "Monstrosity",
+    "threatTier": "Legendary",
+    "tierRating": 6,
+    "hp": 105,
+    "dr": 6,
+    "speeds": [
+      {
+        "value": 20,
+        "unit": "ft",
+        "mode": "walk"
+      },
+      {
+        "value": 120,
+        "unit": "ft",
+        "mode": "fly"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Beak",
+        "diceExpr": "4d8",
+        "damageType": "Piercing",
+        "note": ""
+      },
+      {
+        "name": "Talons",
+        "diceExpr": "4d6+1",
+        "damageType": "Slashing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Keen Sight",
+        "description": "The roc has advantage on Wisdom (Perception) checks that rely on sight."
+      },
+      {
+        "name": "Legendary Trait",
+        "description": "Acts twice between each player's turn (bonus minor actions). Unshakeable 3/long rest (negate a failed save or a critical hit against it). [Extrapolated TR6 band — unplaytested.]"
+      }
+    ],
+    "soulCore": {
+      "type": "Naturebound",
+      "dc": 18
+    },
+    "native": [
+      "Wilderness"
+    ],
+    "notes": "Legendary (TR 6), Monstrosity. D&D 5e SRD conversion."
+  },
+  {
+    "id": "roper",
+    "slug": "roper",
+    "name": "Roper",
+    "category": "combatant",
+    "type": "Monstrosity",
+    "threatTier": "Deadly",
+    "tierRating": 4,
+    "hp": 51,
+    "dr": 5,
+    "speeds": [
+      {
+        "value": 10,
+        "unit": "ft",
+        "mode": "walk"
+      },
+      {
+        "value": 10,
+        "unit": "ft",
+        "mode": "climb"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Bite",
+        "diceExpr": "4d8+1",
+        "damageType": "Piercing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "False Appearance",
+        "description": "While the roper remains motionless, it is indistinguishable from a normal cave formation, such as a stalagmite."
+      },
+      {
+        "name": "Grasping Tendrils",
+        "description": "The roper can have up to six tendrils at a time. Each tendril can be attacked (AC 20; 10 hit points; immunity to poison and psychic damage). Destroying a tendril deals no damage to the roper, which can extrude a replacement tendril on its next turn. A tendril can also be broken if a creature takes…"
+      },
+      {
+        "name": "Spider Climb",
+        "description": "The roper can climb difficult surfaces, including upside down on ceilings, without needing to make an ability check."
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Caverns",
+      "Wilderness"
+    ],
+    "notes": "Deadly (TR 4), Monstrosity. D&D 5e SRD conversion."
+  },
+  {
+    "id": "rug-of-smothering",
+    "slug": "rug-of-smothering",
+    "name": "Rug of Smothering",
+    "category": "combatant",
+    "type": "Construct",
+    "threatTier": "Tough",
+    "tierRating": 2,
+    "hp": 18,
+    "dr": 2,
+    "speeds": [
+      {
+        "value": 10,
+        "unit": "ft",
+        "mode": "walk"
+      }
+    ],
+    "attacks": [],
+    "abilities": [
+      {
+        "name": "Antimagic Susceptibility",
+        "description": "The rug is incapacitated while in the area of an antimagic field. If targeted by dispel magic, the rug must succeed on a Constitution saving throw against the caster's spell save DC or fall unconscious for 1 minute."
+      },
+      {
+        "name": "Damage Transfer",
+        "description": "While it is grappling a creature, the rug takes only half the damage dealt to it, and the creature grappled by the rug takes the other half."
+      },
+      {
+        "name": "False Appearance",
+        "description": "While the rug remains motionless, it is indistinguishable from a normal rug."
+      },
+      {
+        "name": "Lifeless Frame",
+        "description": "Immune to Poison damage; cannot be poisoned."
+      },
+      {
+        "name": "Psychicward",
+        "description": "Immune to Psychic damage"
+      },
+      {
+        "name": "Steadfast Form",
+        "description": "Cannot be blinded, charmed, frightened, paralyzed, petrified."
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Ruins"
+    ],
+    "notes": "Tough (TR 2), Construct. D&D 5e SRD conversion."
+  },
+  {
+    "id": "rust-monster",
+    "slug": "rust-monster",
+    "name": "Rust Monster",
+    "category": "combatant",
+    "type": "Monstrosity",
+    "threatTier": "Easy",
+    "tierRating": 1,
+    "hp": 16,
+    "dr": 2,
+    "speeds": [
+      {
+        "value": 40,
+        "unit": "ft",
+        "mode": "walk"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Bite",
+        "diceExpr": "1d8",
+        "damageType": "Piercing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Iron Scent",
+        "description": "The rust monster can pinpoint, by scent, the location of ferrous metal within 30 feet of it."
+      },
+      {
+        "name": "Rust Metal",
+        "description": "Any nonmagical weapon made of metal that hits the rust monster corrodes. After dealing damage, the weapon takes a permanent and cumulative -1 penalty to damage rolls. If its penalty drops to -5, the weapon is destroyed. Nonmagical ammunition made of metal that hits the rust monster is destroyed…"
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Wilderness"
+    ],
+    "notes": "Easy (TR 1), Monstrosity. D&D 5e SRD conversion."
+  },
+  {
+    "id": "saber-toothed-tiger",
+    "slug": "saber-toothed-tiger",
+    "name": "Saber-Toothed Tiger",
+    "category": "combatant",
+    "type": "Beast",
+    "threatTier": "Tough",
+    "tierRating": 2,
+    "hp": 29,
+    "dr": 2,
+    "speeds": [
+      {
+        "value": 40,
+        "unit": "ft",
+        "mode": "walk"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Bite",
+        "diceExpr": "1d6",
+        "damageType": "Piercing",
+        "note": ""
+      },
+      {
+        "name": "Claw",
+        "diceExpr": "1d6+1",
+        "damageType": "Slashing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Keen Smell",
+        "description": "The tiger has advantage on Wisdom (Perception) checks that rely on smell."
+      },
+      {
+        "name": "Pounce",
+        "description": "If the tiger moves at least 20 ft. straight toward a creature and then hits it with a claw attack on the same turn, that target must succeed on a DC 14 Strength saving throw or be knocked prone. If the target is prone, the tiger can make one bite attack against it as a bonus action."
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Wilderness"
+    ],
+    "notes": "Tough (TR 2), Beast. D&D 5e SRD conversion."
+  },
+  {
+    "id": "sahuagin",
+    "slug": "sahuagin",
+    "name": "Sahuagin",
+    "category": "combatant",
+    "type": "Humanoid",
+    "threatTier": "Easy",
+    "tierRating": 1,
+    "hp": 16,
+    "dr": 1,
+    "speeds": [
+      {
+        "value": 30,
+        "unit": "ft",
+        "mode": "walk"
+      },
+      {
+        "value": 40,
+        "unit": "ft",
+        "mode": "swim"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Bite",
+        "diceExpr": "1d4",
+        "damageType": "Piercing",
+        "note": ""
+      },
+      {
+        "name": "Claws",
+        "diceExpr": "1d4",
+        "damageType": "Slashing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Blood Frenzy",
+        "description": "The sahuagin has advantage on melee attack rolls against any creature that doesn't have all its hit points."
+      },
+      {
+        "name": "Limited Amphibiousness",
+        "description": "The sahuagin can breathe air and water, but it needs to be submerged at least once every 4 hours to avoid suffocating."
+      },
+      {
+        "name": "Shark Telepathy",
+        "description": "The sahuagin can magically command any shark within 120 feet of it, using a limited telepathy."
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Settlements"
+    ],
+    "notes": "Easy (TR 1), Humanoid. D&D 5e SRD conversion."
+  },
+  {
+    "id": "salamander",
+    "slug": "salamander",
+    "name": "Salamander",
+    "category": "combatant",
+    "type": "Elemental",
+    "threatTier": "Deadly",
+    "tierRating": 4,
+    "hp": 50,
+    "dr": 4,
+    "speeds": [
+      {
+        "value": 30,
+        "unit": "ft",
+        "mode": "walk"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Spear",
+        "diceExpr": "1d6",
+        "damageType": "Fire",
+        "note": ""
+      },
+      {
+        "name": "Tail",
+        "diceExpr": "5d6",
+        "damageType": "Bludgeoning",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Heated Body",
+        "description": "A creature that touches the salamander or hits it with a melee attack while within 5 ft. of it takes 7 (2d6) fire damage."
+      },
+      {
+        "name": "Heated Weapons",
+        "description": "Any metal melee weapon the salamander wields deals an extra 3 (1d6) fire damage on a hit (included in the attack)."
+      },
+      {
+        "name": "Fireward",
+        "description": "Immune to Fire damage"
+      },
+      {
+        "name": "Mundane Ward",
+        "description": "Takes half damage from nonmagical weapons"
+      },
+      {
+        "name": "Frost-Brittle",
+        "description": "Takes double damage from Cold attacks"
+      }
+    ],
+    "soulCore": {
+      "type": "Infernal",
+      "dc": 16
+    },
+    "native": [
+      "Elemental Planes"
+    ],
+    "notes": "Deadly (TR 4), Elemental. D&D 5e SRD conversion."
+  },
+  {
+    "id": "satyr",
+    "slug": "satyr",
+    "name": "Satyr",
+    "category": "combatant",
+    "type": "Fey",
+    "threatTier": "Easy",
+    "tierRating": 1,
+    "hp": 17,
+    "dr": 2,
+    "speeds": [
+      {
+        "value": 40,
+        "unit": "ft",
+        "mode": "walk"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Ram",
+        "diceExpr": "1d4",
+        "damageType": "Bludgeoning",
+        "note": ""
+      },
+      {
+        "name": "Shortsword",
+        "diceExpr": "1d4",
+        "damageType": "Piercing",
+        "note": ""
+      },
+      {
+        "name": "Shortbow",
+        "diceExpr": "1d4",
+        "damageType": "Piercing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Magic Resistance",
+        "description": "The satyr has advantage on saving throws against spells and other magical effects."
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Forests"
+    ],
+    "notes": "Easy (TR 1), Fey. D&D 5e SRD conversion."
+  },
+  {
+    "id": "scorpion",
+    "slug": "scorpion",
+    "name": "Scorpion",
+    "category": "combatant",
+    "type": "Beast",
+    "threatTier": "Easy",
+    "tierRating": 1,
+    "hp": 16,
+    "dr": 1,
+    "speeds": [
+      {
+        "value": 10,
+        "unit": "ft",
+        "mode": "walk"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Sting",
+        "diceExpr": "1d6+2",
+        "damageType": "Piercing",
+        "note": ""
+      }
+    ],
+    "abilities": [],
+    "soulCore": null,
+    "native": [
+      "Wilderness"
+    ],
+    "notes": "Easy (TR 1), Beast. D&D 5e SRD conversion."
+  },
+  {
+    "id": "scout",
+    "slug": "scout",
+    "name": "Scout",
+    "category": "combatant",
+    "type": "Humanoid",
+    "threatTier": "Easy",
+    "tierRating": 1,
+    "hp": 16,
+    "dr": 2,
+    "speeds": [
+      {
+        "value": 30,
+        "unit": "ft",
+        "mode": "walk"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Shortsword",
+        "diceExpr": "1d4",
+        "damageType": "Piercing",
+        "note": ""
+      },
+      {
+        "name": "Longbow",
+        "diceExpr": "1d4",
+        "damageType": "Piercing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Keen Hearing and Sight",
+        "description": "The scout has advantage on Wisdom (Perception) checks that rely on hearing or sight."
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Settlements"
+    ],
+    "notes": "Easy (TR 1), Humanoid. D&D 5e SRD conversion."
+  },
+  {
+    "id": "sea-hag",
+    "slug": "sea-hag",
+    "name": "Sea Hag",
+    "category": "combatant",
+    "type": "Fey",
+    "threatTier": "Tough",
+    "tierRating": 2,
+    "hp": 29,
+    "dr": 2,
+    "speeds": [
+      {
+        "value": 30,
+        "unit": "ft",
+        "mode": "walk"
+      },
+      {
+        "value": 40,
+        "unit": "ft",
+        "mode": "swim"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Claws",
+        "diceExpr": "2d6+2",
+        "damageType": "Slashing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Amphibious",
+        "description": "The hag can breathe air and water."
+      },
+      {
+        "name": "Horrific Appearance",
+        "description": "Any humanoid that starts its turn within 30 feet of the hag and can see the hag's true form must make a DC 11 Wisdom saving throw. On a failed save, the creature is frightened for 1 minute. A creature can repeat the saving throw at the end of each of its turns, with disadvantage if the hag is…"
+      },
+      {
+        "name": "Death Glare",
+        "description": "The hag targets one frightened creature she can see within 30 ft. of her. If the target can see the hag, it must succeed on a DC 11 Wisdom saving throw against this magic or drop to 0 hit points. (Once per encounter.)"
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Coastal Waters",
+      "Forests"
+    ],
+    "notes": "Tough (TR 2), Fey. D&D 5e SRD conversion."
+  },
+  {
+    "id": "sea-horse",
+    "slug": "sea-horse",
+    "name": "Sea Horse",
+    "category": "combatant",
+    "type": "Beast",
+    "threatTier": "Non-combatant",
+    "tierRating": 0,
+    "hp": 16,
+    "dr": 1,
+    "speeds": [
+      {
+        "value": 0,
+        "unit": "ft",
+        "mode": "walk"
+      },
+      {
+        "value": 20,
+        "unit": "ft",
+        "mode": "swim"
+      }
+    ],
+    "attacks": [],
+    "abilities": [
+      {
+        "name": "Water Breathing",
+        "description": "The sea horse can breathe only underwater."
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Coastal Waters",
+      "Wilderness"
+    ],
+    "notes": "Non-combatant (TR 0), Beast. D&D 5e SRD conversion."
+  },
+  {
+    "id": "shadow",
+    "slug": "shadow",
+    "name": "Shadow",
+    "category": "combatant",
+    "type": "Undead",
+    "threatTier": "Easy",
+    "tierRating": 1,
+    "hp": 16,
+    "dr": 1,
+    "speeds": [
+      {
+        "value": 40,
+        "unit": "ft",
+        "mode": "walk"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Strength Drain",
+        "diceExpr": "1d6+2",
+        "damageType": "Necrotic",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Amorphous",
+        "description": "The shadow can move through a space as narrow as 1 inch wide without squeezing."
+      },
+      {
+        "name": "Shadow Stealth",
+        "description": "While in dim light or darkness, the shadow can take the Hide action as a bonus action. Its stealth bonus is also improved to +6."
+      },
+      {
+        "name": "Sunlight Weakness",
+        "description": "While in sunlight, the shadow has disadvantage on attack rolls, ability checks, and saving throws."
+      },
+      {
+        "name": "Undying Husk",
+        "description": "Immune to Poison damage; cannot be exhausted or poisoned."
+      },
+      {
+        "name": "Necroticward",
+        "description": "Immune to Necrotic damage"
+      },
+      {
+        "name": "Acid-Hardened",
+        "description": "Takes half damage from Acid attacks"
+      },
+      {
+        "name": "Cold-Hardened",
+        "description": "Takes half damage from Cold attacks"
+      },
+      {
+        "name": "Fire-Hardened",
+        "description": "Takes half damage from Fire attacks"
+      },
+      {
+        "name": "Lightning-Hardened",
+        "description": "Takes half damage from Lightning attacks"
+      },
+      {
+        "name": "Thunder-Hardened",
+        "description": "Takes half damage from Thunder attacks"
+      },
+      {
+        "name": "Mundane Ward",
+        "description": "Takes half damage from nonmagical weapons"
+      },
+      {
+        "name": "Light-Cursed",
+        "description": "Takes double damage from Radiant attacks"
+      },
+      {
+        "name": "Steadfast Form",
+        "description": "Cannot be frightened, grappled, paralyzed, petrified, prone, restrained."
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Ruins",
+      "Crypts"
+    ],
+    "notes": "Easy (TR 1), Undead. D&D 5e SRD conversion."
+  },
+  {
+    "id": "shambling-mound",
+    "slug": "shambling-mound",
+    "name": "Shambling Mound",
+    "category": "combatant",
+    "type": "Plant",
+    "threatTier": "Deadly",
+    "tierRating": 4,
+    "hp": 70,
+    "dr": 4,
+    "speeds": [
+      {
+        "value": 20,
+        "unit": "ft",
+        "mode": "walk"
+      },
+      {
+        "value": 20,
+        "unit": "ft",
+        "mode": "swim"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Slam",
+        "diceExpr": "4d8+1",
+        "damageType": "Bludgeoning",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Lightning Absorption",
+        "description": "Whenever the shambling mound is subjected to lightning damage, it takes no damage and regains a number of hit points equal to the lightning damage dealt."
+      },
+      {
+        "name": "Lightningward",
+        "description": "Immune to Lightning damage"
+      },
+      {
+        "name": "Cold-Hardened",
+        "description": "Takes half damage from Cold attacks"
+      },
+      {
+        "name": "Fire-Hardened",
+        "description": "Takes half damage from Fire attacks"
+      },
+      {
+        "name": "Steadfast Form",
+        "description": "Cannot be blinded, exhausted."
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Forests"
+    ],
+    "notes": "Deadly (TR 4), Plant. D&D 5e SRD conversion."
+  },
+  {
+    "id": "shield-guardian",
+    "slug": "shield-guardian",
+    "name": "Shield Guardian",
+    "category": "combatant",
+    "type": "Construct",
+    "threatTier": "Deadly",
+    "tierRating": 4,
+    "hp": 70,
+    "dr": 4,
+    "speeds": [
+      {
+        "value": 30,
+        "unit": "ft",
+        "mode": "walk"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Fist",
+        "diceExpr": "5d6+2",
+        "damageType": "Bludgeoning",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Bound",
+        "description": "The shield guardian is magically bound to an amulet. As long as the guardian and its amulet are on the same plane of existence, the amulet's wearer can telepathically call the guardian to travel to it, and the guardian knows the distance and direction to the amulet. If the guardian is within 60…"
+      },
+      {
+        "name": "Regeneration",
+        "description": "The shield guardian regains 10 hit points at the start of its turn if it has at least 1 hit. point."
+      },
+      {
+        "name": "Spell Storing",
+        "description": "A spellcaster who wears the shield guardian's amulet can cause the guardian to store one spell of 4th level or lower. To do so, the wearer must cast the spell on the guardian. The spell has no effect but is stored within the guardian. When commanded to do so by the wearer or when a situation arises…"
+      },
+      {
+        "name": "Lifeless Frame",
+        "description": "Immune to Poison damage; cannot be exhausted or poisoned."
+      },
+      {
+        "name": "Steadfast Form",
+        "description": "Cannot be charmed, frightened, paralyzed."
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Ruins"
+    ],
+    "notes": "Deadly (TR 4), Construct. D&D 5e SRD conversion."
+  },
+  {
+    "id": "shrieker",
+    "slug": "shrieker",
+    "name": "Shrieker",
+    "category": "combatant",
+    "type": "Plant",
+    "threatTier": "Non-combatant",
+    "tierRating": 0,
+    "hp": 16,
+    "dr": 1,
+    "speeds": [
+      {
+        "value": 0,
+        "unit": "ft",
+        "mode": "walk"
+      }
+    ],
+    "attacks": [],
+    "abilities": [
+      {
+        "name": "False Appearance",
+        "description": "While the shrieker remains motionless, it is indistinguishable from an ordinary fungus."
+      },
+      {
+        "name": "Steadfast Form",
+        "description": "Cannot be blinded, frightened."
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Forests"
+    ],
+    "notes": "Non-combatant (TR 0), Plant. D&D 5e SRD conversion."
+  },
+  {
+    "id": "silver-dragon-wyrmling",
+    "slug": "silver-dragon-wyrmling",
+    "name": "Silver Dragon Wyrmling",
+    "category": "combatant",
+    "type": "Dragon",
+    "threatTier": "Tough",
+    "tierRating": 2,
+    "hp": 25,
+    "dr": 3,
+    "speeds": [
+      {
+        "value": 30,
+        "unit": "ft",
+        "mode": "walk"
+      },
+      {
+        "value": 60,
+        "unit": "ft",
+        "mode": "fly"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Bite",
+        "diceExpr": "2d10",
+        "damageType": "Piercing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Breath Weapons",
+        "description": "The dragon uses one of the following breath weapons. Cold Breath. The dragon exhales an icy blast in a 15-foot cone. Each creature in that area must make a DC 13 Constitution saving throw, taking 18 (4d8) cold damage on a failed save, or… (Once per encounter.)"
+      },
+      {
+        "name": "Coldward",
+        "description": "Immune to Cold damage"
+      }
+    ],
+    "soulCore": {
+      "type": "Tidal",
+      "dc": 14
+    },
+    "native": [
+      "Mountains"
+    ],
+    "notes": "Tough (TR 2), Dragon. D&D 5e SRD conversion."
+  },
+  {
+    "id": "skeleton",
+    "slug": "skeleton",
+    "name": "Skeleton",
+    "category": "combatant",
+    "type": "Undead",
+    "threatTier": "Easy",
+    "tierRating": 1,
+    "hp": 16,
+    "dr": 2,
+    "speeds": [
+      {
+        "value": 30,
+        "unit": "ft",
+        "mode": "walk"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Shortsword",
+        "diceExpr": "1d4",
+        "damageType": "Piercing",
+        "note": ""
+      },
+      {
+        "name": "Shortbow",
+        "diceExpr": "1d4",
+        "damageType": "Piercing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Undying Husk",
+        "description": "Immune to Poison damage; cannot be poisoned or exhausted."
+      },
+      {
+        "name": "Brittle Frame",
+        "description": "Takes double damage from Bludgeoning attacks"
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Ruins",
+      "Crypts"
+    ],
+    "notes": "Easy (TR 1), Undead. D&D 5e SRD conversion."
+  },
+  {
+    "id": "solar",
+    "slug": "solar",
+    "name": "Solar",
+    "category": "combatant",
+    "type": "Celestial",
+    "threatTier": "Legendary",
+    "tierRating": 7,
+    "hp": 105,
+    "dr": 7,
+    "speeds": [
+      {
+        "value": 50,
+        "unit": "ft",
+        "mode": "walk"
+      },
+      {
+        "value": 150,
+        "unit": "ft",
+        "mode": "fly"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Greatsword",
+        "diceExpr": "12d6",
+        "damageType": "Slashing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Angelic Weapons",
+        "description": "The solar's weapon attacks are magical. When the solar hits with any weapon, the weapon deals an extra 6d8 radiant damage (included in the attack)."
+      },
+      {
+        "name": "Divine Awareness",
+        "description": "The solar knows if it hears a lie."
+      },
+      {
+        "name": "Innate Spellcasting",
+        "description": "The solar's spell casting ability is Charisma (spell save DC 25). (Innate magic — see notes.)"
+      },
+      {
+        "name": "Magic Resistance",
+        "description": "The solar has advantage on saving throws against spells and other magical effects."
+      },
+      {
+        "name": "Hardened Vitality",
+        "description": "Immune to Poison damage; cannot be exhausted or poisoned."
+      },
+      {
+        "name": "Necroticward",
+        "description": "Immune to Necrotic damage"
+      },
+      {
+        "name": "Radiant-Hardened",
+        "description": "Takes half damage from Radiant attacks"
+      },
+      {
+        "name": "Mundane Ward",
+        "description": "Takes half damage from nonmagical weapons"
+      },
+      {
+        "name": "Steadfast Form",
+        "description": "Cannot be charmed, frightened."
+      },
+      {
+        "name": "Legendary Trait",
+        "description": "Acts twice between each player's turn (bonus minor actions). Unshakeable 3/long rest (negate a failed save or a critical hit against it). [Extrapolated TR7 band — unplaytested.]"
+      }
+    ],
+    "soulCore": {
+      "type": "Radiant",
+      "dc": 19
+    },
+    "native": [
+      "The Upper Planes"
+    ],
+    "notes": "Legendary (TR 7), Celestial. D&D 5e SRD conversion."
+  },
+  {
+    "id": "specter",
+    "slug": "specter",
+    "name": "Specter",
+    "category": "combatant",
+    "type": "Undead",
+    "threatTier": "Tough",
+    "tierRating": 2,
+    "hp": 16,
+    "dr": 2,
+    "speeds": [
+      {
+        "value": 0,
+        "unit": "ft",
+        "mode": "walk"
+      },
+      {
+        "value": 50,
+        "unit": "ft",
+        "mode": "hover"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Life Drain",
+        "diceExpr": "2d6+2",
+        "damageType": "Necrotic",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Incorporeal Movement",
+        "description": "The specter can move through other creatures and objects as if they were difficult terrain. It takes 5 (1d10) force damage if it ends its turn inside an object."
+      },
+      {
+        "name": "Sunlight Sensitivity",
+        "description": "While in sunlight, the specter has disadvantage on attack rolls, as well as on Wisdom (Perception) checks that rely on sight."
+      },
+      {
+        "name": "Undying Husk",
+        "description": "Immune to Poison damage; cannot be exhausted or poisoned."
+      },
+      {
+        "name": "Necroticward",
+        "description": "Immune to Necrotic damage"
+      },
+      {
+        "name": "Acid-Hardened",
+        "description": "Takes half damage from Acid attacks"
+      },
+      {
+        "name": "Cold-Hardened",
+        "description": "Takes half damage from Cold attacks"
+      },
+      {
+        "name": "Fire-Hardened",
+        "description": "Takes half damage from Fire attacks"
+      },
+      {
+        "name": "Lightning-Hardened",
+        "description": "Takes half damage from Lightning attacks"
+      },
+      {
+        "name": "Thunder-Hardened",
+        "description": "Takes half damage from Thunder attacks"
+      },
+      {
+        "name": "Mundane Ward",
+        "description": "Takes half damage from nonmagical weapons"
+      },
+      {
+        "name": "Steadfast Form",
+        "description": "Cannot be charmed, grappled, paralyzed, petrified, prone, restrained, unconscious."
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Ruins",
+      "Crypts"
+    ],
+    "notes": "Tough (TR 2), Undead. D&D 5e SRD conversion."
+  },
+  {
+    "id": "spider",
+    "slug": "spider",
+    "name": "Spider",
+    "category": "combatant",
+    "type": "Beast",
+    "threatTier": "Easy",
+    "tierRating": 1,
+    "hp": 16,
+    "dr": 1,
+    "speeds": [
+      {
+        "value": 20,
+        "unit": "ft",
+        "mode": "walk"
+      },
+      {
+        "value": 20,
+        "unit": "ft",
+        "mode": "climb"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Bite",
+        "diceExpr": "1d6+2",
+        "damageType": "Piercing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Spider Climb",
+        "description": "The spider can climb difficult surfaces, including upside down on ceilings, without needing to make an ability check."
+      },
+      {
+        "name": "Web Sense",
+        "description": "While in contact with a web, the spider knows the exact location of any other creature in contact with the same web."
+      },
+      {
+        "name": "Web Walker",
+        "description": "The spider ignores movement restrictions caused by webbing."
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Wilderness"
+    ],
+    "notes": "Easy (TR 1), Beast. D&D 5e SRD conversion."
+  },
+  {
+    "id": "spirit-naga",
+    "slug": "spirit-naga",
+    "name": "Spirit Naga",
+    "category": "combatant",
+    "type": "Monstrosity",
+    "threatTier": "Deadly",
+    "tierRating": 5,
+    "hp": 41,
+    "dr": 5,
+    "speeds": [
+      {
+        "value": 40,
+        "unit": "ft",
+        "mode": "walk"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Bite",
+        "diceExpr": "8d6",
+        "damageType": "Piercing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Rejuvenation",
+        "description": "If it dies, the naga returns to life in 1d6 days and regains all its hit points. Only a wish spell can prevent this trait from functioning."
+      },
+      {
+        "name": "Spellcasting",
+        "description": "The naga is a 10th-level spellcaster. (Innate magic — see notes.)"
+      },
+      {
+        "name": "Hardened Vitality",
+        "description": "Immune to Poison damage; cannot be poisoned."
+      },
+      {
+        "name": "Steadfast Form",
+        "description": "Cannot be charmed."
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Wilderness"
+    ],
+    "notes": "Deadly (TR 5), Monstrosity. D&D 5e SRD conversion."
+  },
+  {
+    "id": "sprite",
+    "slug": "sprite",
+    "name": "Sprite",
+    "category": "combatant",
+    "type": "Fey",
+    "threatTier": "Easy",
+    "tierRating": 1,
+    "hp": 16,
+    "dr": 2,
+    "speeds": [
+      {
+        "value": 10,
+        "unit": "ft",
+        "mode": "walk"
+      },
+      {
+        "value": 40,
+        "unit": "ft",
+        "mode": "fly"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Longsword",
+        "diceExpr": "1d4",
+        "damageType": "Slashing",
+        "note": ""
+      },
+      {
+        "name": "Shortbow",
+        "diceExpr": "1d4",
+        "damageType": "Piercing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Heart Sight",
+        "description": "The sprite touches a creature and magically knows the creature's current emotional state. If the target fails a DC 10 Charisma saving throw, the sprite also knows the creature's alignment. Celestials, fiends, and undead automatically fail… (Once per encounter.)"
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Forests"
+    ],
+    "notes": "Easy (TR 1), Fey. D&D 5e SRD conversion."
+  },
+  {
+    "id": "spy",
+    "slug": "spy",
+    "name": "Spy",
+    "category": "combatant",
+    "type": "Humanoid",
+    "threatTier": "Tough",
+    "tierRating": 2,
+    "hp": 16,
+    "dr": 2,
+    "speeds": [
+      {
+        "value": 30,
+        "unit": "ft",
+        "mode": "walk"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Shortsword",
+        "diceExpr": "2d6+2",
+        "damageType": "Piercing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Cunning Action",
+        "description": "On each of its turns, the spy can use a bonus action to take the Dash, Disengage, or Hide action."
+      },
+      {
+        "name": "Sneak Attack (1/Turn)",
+        "description": "The spy deals an extra 7 (2d6) damage when it hits a target with a weapon attack and has advantage on the attack roll, or when the target is within 5 ft. of an ally of the spy that isn't incapacitated and the spy doesn't have disadvantage on the attack roll."
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Settlements"
+    ],
+    "notes": "Tough (TR 2), Humanoid. D&D 5e SRD conversion."
+  },
+  {
+    "id": "steam-mephit",
+    "slug": "steam-mephit",
+    "name": "Steam Mephit",
+    "category": "combatant",
+    "type": "Elemental",
+    "threatTier": "Easy",
+    "tierRating": 1,
+    "hp": 16,
+    "dr": 1,
+    "speeds": [
+      {
+        "value": 30,
+        "unit": "ft",
+        "mode": "walk"
+      },
+      {
+        "value": 30,
+        "unit": "ft",
+        "mode": "fly"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Claws",
+        "diceExpr": "1d4+2",
+        "damageType": "Slashing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Death Burst",
+        "description": "When the mephit dies, it explodes in a cloud of steam. Each creature within 5 ft. of the mephit must succeed on a DC 10 Dexterity saving throw or take 4 (1d8) fire damage."
+      },
+      {
+        "name": "Innate Spellcasting",
+        "description": "The mephit can innately cast blur, requiring no material components. (Innate magic — see notes.)"
+      },
+      {
+        "name": "Steam Breath",
+        "description": "The mephit exhales a 15-foot cone of scalding steam. Each creature in that area must succeed on a DC 10 Dexterity saving throw, taking 4 (1d8) fire damage on a failed save, or half as much damage on a successful one. (Once per encounter.)"
+      },
+      {
+        "name": "Hardened Vitality",
+        "description": "Immune to Poison damage; cannot be poisoned."
+      },
+      {
+        "name": "Fireward",
+        "description": "Immune to Fire damage"
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Elemental Planes"
+    ],
+    "notes": "Easy (TR 1), Elemental. D&D 5e SRD conversion."
+  },
+  {
+    "id": "stirge",
+    "slug": "stirge",
+    "name": "Stirge",
+    "category": "combatant",
+    "type": "Beast",
+    "threatTier": "Easy",
+    "tierRating": 1,
+    "hp": 16,
+    "dr": 2,
+    "speeds": [
+      {
+        "value": 10,
+        "unit": "ft",
+        "mode": "walk"
+      },
+      {
+        "value": 40,
+        "unit": "ft",
+        "mode": "fly"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Blood Drain",
+        "diceExpr": "1d4+2",
+        "damageType": "Piercing",
+        "note": ""
+      }
+    ],
+    "abilities": [],
+    "soulCore": null,
+    "native": [
+      "Wilderness"
+    ],
+    "notes": "Easy (TR 1), Beast. D&D 5e SRD conversion."
+  },
+  {
+    "id": "stone-giant",
+    "slug": "stone-giant",
+    "name": "Stone Giant",
+    "category": "combatant",
+    "type": "Giant",
+    "threatTier": "Deadly",
+    "tierRating": 4,
+    "hp": 69,
+    "dr": 4,
+    "speeds": [
+      {
+        "value": 40,
+        "unit": "ft",
+        "mode": "walk"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Greatclub",
+        "diceExpr": "4d8+1",
+        "damageType": "Bludgeoning",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Stone Camouflage",
+        "description": "The giant has advantage on Dexterity (Stealth) checks made to hide in rocky terrain."
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Mountains"
+    ],
+    "notes": "Deadly (TR 4), Giant. D&D 5e SRD conversion."
+  },
+  {
+    "id": "stone-golem",
+    "slug": "stone-golem",
+    "name": "Stone Golem",
+    "category": "combatant",
+    "type": "Construct",
+    "threatTier": "Deadly",
+    "tierRating": 5,
+    "hp": 70,
+    "dr": 5,
+    "speeds": [
+      {
+        "value": 30,
+        "unit": "ft",
+        "mode": "walk"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Slam",
+        "diceExpr": "6d8",
+        "damageType": "Bludgeoning",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Immutable Form",
+        "description": "The golem is immune to any spell or effect that would alter its form."
+      },
+      {
+        "name": "Magic Resistance",
+        "description": "The golem has advantage on saving throws against spells and other magical effects."
+      },
+      {
+        "name": "Magic Weapons",
+        "description": "The golem's weapon attacks are magical."
+      },
+      {
+        "name": "Slow",
+        "description": "The golem targets one or more creatures it can see within 10 ft. of it. Each target must make a DC 17 Wisdom saving throw against this magic. On a failed save, a target can't use reactions, its speed is halved, and it can't make more than… (Once per encounter.)"
+      },
+      {
+        "name": "Lifeless Frame",
+        "description": "Immune to Poison damage; cannot be exhausted or poisoned."
+      },
+      {
+        "name": "Psychicward",
+        "description": "Immune to Psychic damage"
+      },
+      {
+        "name": "Spectral Resilience",
+        "description": "Immune to nonmagical weapon damage"
+      },
+      {
+        "name": "Steadfast Form",
+        "description": "Cannot be charmed, frightened, paralyzed, petrified."
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Ruins"
+    ],
+    "notes": "Deadly (TR 5), Construct. D&D 5e SRD conversion."
+  },
+  {
+    "id": "storm-giant",
+    "slug": "storm-giant",
+    "name": "Storm Giant",
+    "category": "combatant",
+    "type": "Giant",
+    "threatTier": "Legendary",
+    "tierRating": 6,
+    "hp": 105,
+    "dr": 6,
+    "speeds": [
+      {
+        "value": 50,
+        "unit": "ft",
+        "mode": "walk"
+      },
+      {
+        "value": 50,
+        "unit": "ft",
+        "mode": "swim"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Greatsword",
+        "diceExpr": "10d6",
+        "damageType": "Slashing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Amphibious",
+        "description": "The giant can breathe air and water."
+      },
+      {
+        "name": "Innate Spellcasting",
+        "description": "The giant's innate spellcasting ability is Charisma (spell save DC 17). (Innate magic — see notes.)"
+      },
+      {
+        "name": "Lightning Strike",
+        "description": "The giant hurls a magical lightning bolt at a point it can see within 500 feet of it. Each creature within 10 feet of that point must make a DC 17 Dexterity saving throw, taking 54 (12d8) lightning damage on a failed save, or half as much… (Once per encounter.)"
+      },
+      {
+        "name": "Lightningward",
+        "description": "Immune to Lightning damage"
+      },
+      {
+        "name": "Thunderward",
+        "description": "Immune to Thunder damage"
+      },
+      {
+        "name": "Cold-Hardened",
+        "description": "Takes half damage from Cold attacks"
+      },
+      {
+        "name": "Legendary Trait",
+        "description": "Acts twice between each player's turn (bonus minor actions). Unshakeable 3/long rest (negate a failed save or a critical hit against it). [Extrapolated TR6 band — unplaytested.]"
+      }
+    ],
+    "soulCore": {
+      "type": "Earthen",
+      "dc": 18
+    },
+    "native": [
+      "Mountains"
+    ],
+    "notes": "Legendary (TR 6), Giant. D&D 5e SRD conversion."
+  },
+  {
+    "id": "succubus-incubus",
+    "slug": "succubus-incubus",
+    "name": "Succubus/Incubus",
+    "category": "combatant",
+    "type": "Fiend",
+    "threatTier": "Tough",
+    "tierRating": 3,
+    "hp": 36,
+    "dr": 3,
+    "speeds": [
+      {
+        "value": 30,
+        "unit": "ft",
+        "mode": "walk"
+      },
+      {
+        "value": 60,
+        "unit": "ft",
+        "mode": "fly"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Claw (Fiend Form Only)",
+        "diceExpr": "4d6",
+        "damageType": "Slashing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Telepathic Bond",
+        "description": "The fiend ignores the range restriction on its telepathy when communicating with a creature it has charmed. The two don't even need to be on the same plane of existence."
+      },
+      {
+        "name": "Shapechanger",
+        "description": "The fiend can use its action to polymorph into a Small or Medium humanoid, or back into its true form. Without wings, the fiend loses its flying speed. Other than its size and speed, its statistics are the same in each form. Any equipment it is wearing or carrying isn't transformed. It reverts to…"
+      },
+      {
+        "name": "Charm",
+        "description": "One humanoid the fiend can see within 30 feet of it must succeed on a DC 15 Wisdom saving throw or be magically charmed for 1 day. The charmed target obeys the fiend's verbal or telepathic commands. If the target suffers any harm or… (Once per encounter.)"
+      },
+      {
+        "name": "Cold-Hardened",
+        "description": "Takes half damage from Cold attacks"
+      },
+      {
+        "name": "Fire-Hardened",
+        "description": "Takes half damage from Fire attacks"
+      },
+      {
+        "name": "Lightning-Hardened",
+        "description": "Takes half damage from Lightning attacks"
+      },
+      {
+        "name": "Poison-Hardened",
+        "description": "Takes half damage from Poison attacks"
+      },
+      {
+        "name": "Mundane Ward",
+        "description": "Takes half damage from nonmagical weapons"
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "The Lower Planes"
+    ],
+    "notes": "Tough (TR 3), Fiend. D&D 5e SRD conversion."
+  },
+  {
+    "id": "swarm-of-bats",
+    "slug": "swarm-of-bats",
+    "name": "Swarm of Bats",
+    "category": "combatant",
+    "type": "Swarm of Tiny Beasts",
+    "threatTier": "Easy",
+    "tierRating": 1,
+    "hp": 16,
+    "dr": 1,
+    "speeds": [
+      {
+        "value": 0,
+        "unit": "ft",
+        "mode": "walk"
+      },
+      {
+        "value": 30,
+        "unit": "ft",
+        "mode": "fly"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Bites",
+        "diceExpr": "1d4+2",
+        "damageType": "Piercing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Echolocation",
+        "description": "The swarm can't use its blindsight while deafened."
+      },
+      {
+        "name": "Keen Hearing",
+        "description": "The swarm has advantage on Wisdom (Perception) checks that rely on hearing."
+      },
+      {
+        "name": "Swarm",
+        "description": "The swarm can occupy another creature's space and vice versa, and the swarm can move through any opening large enough for a Tiny bat. The swarm can't regain hit points or gain temporary hit points."
+      },
+      {
+        "name": "Bludgeoning-Hardened",
+        "description": "Takes half damage from Bludgeoning attacks"
+      },
+      {
+        "name": "Piercing-Hardened",
+        "description": "Takes half damage from Piercing attacks"
+      },
+      {
+        "name": "Slashing-Hardened",
+        "description": "Takes half damage from Slashing attacks"
+      },
+      {
+        "name": "Steadfast Form",
+        "description": "Cannot be charmed, frightened, grappled, paralyzed, petrified, prone, restrained, stunned."
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Wilderness"
+    ],
+    "notes": "Easy (TR 1), Swarm of Tiny Beasts. D&D 5e SRD conversion."
+  },
+  {
+    "id": "swarm-of-beetles",
+    "slug": "swarm-of-beetles",
+    "name": "Swarm of Beetles",
+    "category": "combatant",
+    "type": "Swarm of Tiny Beasts",
+    "threatTier": "Easy",
+    "tierRating": 1,
+    "hp": 16,
+    "dr": 1,
+    "speeds": [
+      {
+        "value": 20,
+        "unit": "ft",
+        "mode": "walk"
+      },
+      {
+        "value": 20,
+        "unit": "ft",
+        "mode": "climb"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Bites",
+        "diceExpr": "1d4+2",
+        "damageType": "Piercing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Swarm",
+        "description": "The swarm can occupy another creature's space and vice versa, and the swarm can move through any opening large enough for a Tiny insect. The swarm can't regain hit points or gain temporary hit points."
+      },
+      {
+        "name": "Bludgeoning-Hardened",
+        "description": "Takes half damage from Bludgeoning attacks"
+      },
+      {
+        "name": "Piercing-Hardened",
+        "description": "Takes half damage from Piercing attacks"
+      },
+      {
+        "name": "Slashing-Hardened",
+        "description": "Takes half damage from Slashing attacks"
+      },
+      {
+        "name": "Steadfast Form",
+        "description": "Cannot be charmed, frightened, grappled, paralyzed, petrified, prone, restrained, stunned."
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Wilderness"
+    ],
+    "notes": "Easy (TR 1), Swarm of Tiny Beasts. D&D 5e SRD conversion."
+  },
+  {
+    "id": "swarm-of-centipedes",
+    "slug": "swarm-of-centipedes",
+    "name": "Swarm of Centipedes",
+    "category": "combatant",
+    "type": "Swarm of Tiny Beasts",
+    "threatTier": "Easy",
+    "tierRating": 1,
+    "hp": 16,
+    "dr": 1,
+    "speeds": [
+      {
+        "value": 20,
+        "unit": "ft",
+        "mode": "walk"
+      },
+      {
+        "value": 20,
+        "unit": "ft",
+        "mode": "climb"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Bites",
+        "diceExpr": "1d4+2",
+        "damageType": "Piercing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Swarm",
+        "description": "The swarm can occupy another creature's space and vice versa, and the swarm can move through any opening large enough for a Tiny insect. The swarm can't regain hit points or gain temporary hit points."
+      },
+      {
+        "name": "Bludgeoning-Hardened",
+        "description": "Takes half damage from Bludgeoning attacks"
+      },
+      {
+        "name": "Piercing-Hardened",
+        "description": "Takes half damage from Piercing attacks"
+      },
+      {
+        "name": "Slashing-Hardened",
+        "description": "Takes half damage from Slashing attacks"
+      },
+      {
+        "name": "Steadfast Form",
+        "description": "Cannot be charmed, frightened, grappled, paralyzed, petrified, prone, restrained, stunned."
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Wilderness"
+    ],
+    "notes": "Easy (TR 1), Swarm of Tiny Beasts. D&D 5e SRD conversion."
+  },
+  {
+    "id": "swarm-of-insects",
+    "slug": "swarm-of-insects",
+    "name": "Swarm of Insects",
+    "category": "combatant",
+    "type": "Swarm of Tiny Beasts",
+    "threatTier": "Easy",
+    "tierRating": 1,
+    "hp": 16,
+    "dr": 1,
+    "speeds": [
+      {
+        "value": 20,
+        "unit": "ft",
+        "mode": "walk"
+      },
+      {
+        "value": 20,
+        "unit": "ft",
+        "mode": "climb"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Bites",
+        "diceExpr": "1d4+2",
+        "damageType": "Piercing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Swarm",
+        "description": "The swarm can occupy another creature's space and vice versa, and the swarm can move through any opening large enough for a Tiny insect. The swarm can't regain hit points or gain temporary hit points."
+      },
+      {
+        "name": "Bludgeoning-Hardened",
+        "description": "Takes half damage from Bludgeoning attacks"
+      },
+      {
+        "name": "Piercing-Hardened",
+        "description": "Takes half damage from Piercing attacks"
+      },
+      {
+        "name": "Slashing-Hardened",
+        "description": "Takes half damage from Slashing attacks"
+      },
+      {
+        "name": "Steadfast Form",
+        "description": "Cannot be charmed, frightened, grappled, paralyzed, petrified, prone, restrained, stunned."
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Wilderness"
+    ],
+    "notes": "Easy (TR 1), Swarm of Tiny Beasts. D&D 5e SRD conversion."
+  },
+  {
+    "id": "swarm-of-poisonous-snakes",
+    "slug": "swarm-of-poisonous-snakes",
+    "name": "Swarm of Poisonous Snakes",
+    "category": "combatant",
+    "type": "Swarm of Tiny Beasts",
+    "threatTier": "Tough",
+    "tierRating": 2,
+    "hp": 20,
+    "dr": 2,
+    "speeds": [
+      {
+        "value": 30,
+        "unit": "ft",
+        "mode": "walk"
+      },
+      {
+        "value": 30,
+        "unit": "ft",
+        "mode": "swim"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Bites",
+        "diceExpr": "2d6+2",
+        "damageType": "Piercing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Swarm",
+        "description": "The swarm can occupy another creature's space and vice versa, and the swarm can move through any opening large enough for a Tiny snake. The swarm can't regain hit points or gain temporary hit points."
+      },
+      {
+        "name": "Bludgeoning-Hardened",
+        "description": "Takes half damage from Bludgeoning attacks"
+      },
+      {
+        "name": "Piercing-Hardened",
+        "description": "Takes half damage from Piercing attacks"
+      },
+      {
+        "name": "Slashing-Hardened",
+        "description": "Takes half damage from Slashing attacks"
+      },
+      {
+        "name": "Steadfast Form",
+        "description": "Cannot be charmed, frightened, grappled, paralyzed, petrified, prone, restrained, stunned."
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Wilderness"
+    ],
+    "notes": "Tough (TR 2), Swarm of Tiny Beasts. D&D 5e SRD conversion."
+  },
+  {
+    "id": "swarm-of-quippers",
+    "slug": "swarm-of-quippers",
+    "name": "Swarm of Quippers",
+    "category": "combatant",
+    "type": "Swarm of Tiny Beasts",
+    "threatTier": "Tough",
+    "tierRating": 2,
+    "hp": 16,
+    "dr": 2,
+    "speeds": [
+      {
+        "value": 0,
+        "unit": "ft",
+        "mode": "walk"
+      },
+      {
+        "value": 40,
+        "unit": "ft",
+        "mode": "swim"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Bites",
+        "diceExpr": "2d6+2",
+        "damageType": "Piercing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Blood Frenzy",
+        "description": "The swarm has advantage on melee attack rolls against any creature that doesn't have all its hit points."
+      },
+      {
+        "name": "Swarm",
+        "description": "The swarm can occupy another creature's space and vice versa, and the swarm can move through any opening large enough for a Tiny quipper. The swarm can't regain hit points or gain temporary hit points."
+      },
+      {
+        "name": "Water Breathing",
+        "description": "The swarm can breathe only underwater."
+      },
+      {
+        "name": "Bludgeoning-Hardened",
+        "description": "Takes half damage from Bludgeoning attacks"
+      },
+      {
+        "name": "Piercing-Hardened",
+        "description": "Takes half damage from Piercing attacks"
+      },
+      {
+        "name": "Slashing-Hardened",
+        "description": "Takes half damage from Slashing attacks"
+      },
+      {
+        "name": "Steadfast Form",
+        "description": "Cannot be charmed, frightened, grappled, paralyzed, petrified, prone, restrained, stunned."
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Coastal Waters",
+      "Wilderness"
+    ],
+    "notes": "Tough (TR 2), Swarm of Tiny Beasts. D&D 5e SRD conversion."
+  },
+  {
+    "id": "swarm-of-rats",
+    "slug": "swarm-of-rats",
+    "name": "Swarm of Rats",
+    "category": "combatant",
+    "type": "Swarm of Tiny Beasts",
+    "threatTier": "Easy",
+    "tierRating": 1,
+    "hp": 16,
+    "dr": 1,
+    "speeds": [
+      {
+        "value": 30,
+        "unit": "ft",
+        "mode": "walk"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Bites",
+        "diceExpr": "1d6+2",
+        "damageType": "Piercing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Keen Smell",
+        "description": "The swarm has advantage on Wisdom (Perception) checks that rely on smell."
+      },
+      {
+        "name": "Swarm",
+        "description": "The swarm can occupy another creature's space and vice versa, and the swarm can move through any opening large enough for a Tiny rat. The swarm can't regain hit points or gain temporary hit points."
+      },
+      {
+        "name": "Bludgeoning-Hardened",
+        "description": "Takes half damage from Bludgeoning attacks"
+      },
+      {
+        "name": "Piercing-Hardened",
+        "description": "Takes half damage from Piercing attacks"
+      },
+      {
+        "name": "Slashing-Hardened",
+        "description": "Takes half damage from Slashing attacks"
+      },
+      {
+        "name": "Steadfast Form",
+        "description": "Cannot be charmed, frightened, grappled, paralyzed, petrified, prone, restrained, stunned."
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Wilderness"
+    ],
+    "notes": "Easy (TR 1), Swarm of Tiny Beasts. D&D 5e SRD conversion."
+  },
+  {
+    "id": "swarm-of-ravens",
+    "slug": "swarm-of-ravens",
+    "name": "Swarm of Ravens",
+    "category": "combatant",
+    "type": "Swarm of Tiny Beasts",
+    "threatTier": "Easy",
+    "tierRating": 1,
+    "hp": 16,
+    "dr": 1,
+    "speeds": [
+      {
+        "value": 10,
+        "unit": "ft",
+        "mode": "walk"
+      },
+      {
+        "value": 50,
+        "unit": "ft",
+        "mode": "fly"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Beaks",
+        "diceExpr": "1d6+2",
+        "damageType": "Piercing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Swarm",
+        "description": "The swarm can occupy another creature's space and vice versa, and the swarm can move through any opening large enough for a Tiny raven. The swarm can't regain hit points or gain temporary hit points."
+      },
+      {
+        "name": "Bludgeoning-Hardened",
+        "description": "Takes half damage from Bludgeoning attacks"
+      },
+      {
+        "name": "Piercing-Hardened",
+        "description": "Takes half damage from Piercing attacks"
+      },
+      {
+        "name": "Slashing-Hardened",
+        "description": "Takes half damage from Slashing attacks"
+      },
+      {
+        "name": "Steadfast Form",
+        "description": "Cannot be charmed, frightened, grappled, paralyzed, petrified, prone, restrained, stunned."
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Wilderness"
+    ],
+    "notes": "Easy (TR 1), Swarm of Tiny Beasts. D&D 5e SRD conversion."
+  },
+  {
+    "id": "swarm-of-spiders",
+    "slug": "swarm-of-spiders",
+    "name": "Swarm of Spiders",
+    "category": "combatant",
+    "type": "Swarm of Tiny Beasts",
+    "threatTier": "Easy",
+    "tierRating": 1,
+    "hp": 16,
+    "dr": 1,
+    "speeds": [
+      {
+        "value": 20,
+        "unit": "ft",
+        "mode": "walk"
+      },
+      {
+        "value": 20,
+        "unit": "ft",
+        "mode": "climb"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Bites",
+        "diceExpr": "1d4+2",
+        "damageType": "Piercing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Swarm",
+        "description": "The swarm can occupy another creature's space and vice versa, and the swarm can move through any opening large enough for a Tiny insect. The swarm can't regain hit points or gain temporary hit points."
+      },
+      {
+        "name": "Spider Climb",
+        "description": "The swarm can climb difficult surfaces, including upside down on ceilings, without needing to make an ability check."
+      },
+      {
+        "name": "Web Sense",
+        "description": "While in contact with a web, the swarm knows the exact location of any other creature in contact with the same web."
+      },
+      {
+        "name": "Web Walker",
+        "description": "The swarm ignores movement restrictions caused by webbing."
+      },
+      {
+        "name": "Bludgeoning-Hardened",
+        "description": "Takes half damage from Bludgeoning attacks"
+      },
+      {
+        "name": "Piercing-Hardened",
+        "description": "Takes half damage from Piercing attacks"
+      },
+      {
+        "name": "Slashing-Hardened",
+        "description": "Takes half damage from Slashing attacks"
+      },
+      {
+        "name": "Steadfast Form",
+        "description": "Cannot be charmed, frightened, paralyzed, petrified, prone, restrained, stunned."
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Wilderness"
+    ],
+    "notes": "Easy (TR 1), Swarm of Tiny Beasts. D&D 5e SRD conversion."
+  },
+  {
+    "id": "swarm-of-wasps",
+    "slug": "swarm-of-wasps",
+    "name": "Swarm of Wasps",
+    "category": "combatant",
+    "type": "Swarm of Tiny Beasts",
+    "threatTier": "Easy",
+    "tierRating": 1,
+    "hp": 16,
+    "dr": 1,
+    "speeds": [
+      {
+        "value": 5,
+        "unit": "ft",
+        "mode": "walk"
+      },
+      {
+        "value": 30,
+        "unit": "ft",
+        "mode": "fly"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Bites",
+        "diceExpr": "1d4+2",
+        "damageType": "Piercing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Swarm",
+        "description": "The swarm can occupy another creature's space and vice versa, and the swarm can move through any opening large enough for a Tiny insect. The swarm can't regain hit points or gain temporary hit points."
+      },
+      {
+        "name": "Bludgeoning-Hardened",
+        "description": "Takes half damage from Bludgeoning attacks"
+      },
+      {
+        "name": "Piercing-Hardened",
+        "description": "Takes half damage from Piercing attacks"
+      },
+      {
+        "name": "Slashing-Hardened",
+        "description": "Takes half damage from Slashing attacks"
+      },
+      {
+        "name": "Steadfast Form",
+        "description": "Cannot be charmed, frightened, grappled, paralyzed, petrified, prone, restrained, stunned."
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Wilderness"
+    ],
+    "notes": "Easy (TR 1), Swarm of Tiny Beasts. D&D 5e SRD conversion."
+  },
+  {
+    "id": "tarrasque",
+    "slug": "tarrasque",
+    "name": "Tarrasque",
+    "category": "combatant",
+    "type": "Monstrosity",
+    "threatTier": "Legendary",
+    "tierRating": 7,
+    "hp": 105,
+    "dr": 8,
+    "speeds": [
+      {
+        "value": 40,
+        "unit": "ft",
+        "mode": "walk"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Bite",
+        "diceExpr": "2d12",
+        "damageType": "Piercing",
+        "note": ""
+      },
+      {
+        "name": "Claw",
+        "diceExpr": "1d8+4",
+        "damageType": "Slashing",
+        "note": ""
+      },
+      {
+        "name": "Horns",
+        "diceExpr": "2d10",
+        "damageType": "Piercing",
+        "note": ""
+      },
+      {
+        "name": "Tail",
+        "diceExpr": "2d6+1",
+        "damageType": "Bludgeoning",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Legendary Resistance",
+        "description": "If the tarrasque fails a saving throw, it can choose to succeed instead."
+      },
+      {
+        "name": "Magic Resistance",
+        "description": "The tarrasque has advantage on saving throws against spells and other magical effects."
+      },
+      {
+        "name": "Reflective Carapace",
+        "description": "Any time the tarrasque is targeted by a magic missile spell, a line spell, or a spell that requires a ranged attack roll, roll a d6. On a 1 to 5, the tarrasque is unaffected. On a 6, the tarrasque is unaffected, and the effect is reflected back at the caster as though it originated from the…"
+      },
+      {
+        "name": "Siege Monster",
+        "description": "The tarrasque deals double damage to objects and structures."
+      },
+      {
+        "name": "Frightful Presence",
+        "description": "Each creature of the tarrasque's choice within 120 feet of it and aware of it must succeed on a DC 17 Wisdom saving throw or become frightened for 1 minute. A creature can repeat the saving throw at the end of each of its turns, with… (Once per encounter.)"
+      },
+      {
+        "name": "Hardened Vitality",
+        "description": "Immune to Poison damage; cannot be poisoned."
+      },
+      {
+        "name": "Fireward",
+        "description": "Immune to Fire damage"
+      },
+      {
+        "name": "Spectral Resilience",
+        "description": "Immune to nonmagical weapon damage"
+      },
+      {
+        "name": "Steadfast Form",
+        "description": "Cannot be charmed, frightened, paralyzed."
+      },
+      {
+        "name": "Legendary Trait",
+        "description": "Acts twice between each player's turn (bonus minor actions). Unshakeable 3/long rest (negate a failed save or a critical hit against it). [Extrapolated TR7 band — unplaytested.]"
+      }
+    ],
+    "soulCore": {
+      "type": "Naturebound",
+      "dc": 19
+    },
+    "native": [
+      "Wilderness"
+    ],
+    "notes": "Legendary (TR 7), Monstrosity. D&D 5e SRD conversion."
+  },
+  {
+    "id": "thug",
+    "slug": "thug",
+    "name": "Thug",
+    "category": "combatant",
+    "type": "Humanoid",
+    "threatTier": "Easy",
+    "tierRating": 1,
+    "hp": 18,
+    "dr": 1,
+    "speeds": [
+      {
+        "value": 30,
+        "unit": "ft",
+        "mode": "walk"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Mace",
+        "diceExpr": "1d6+2",
+        "damageType": "Bludgeoning",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Pack Tactics",
+        "description": "The thug has advantage on an attack roll against a creature if at least one of the thug's allies is within 5 ft. of the creature and the ally isn't incapacitated."
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Settlements"
+    ],
+    "notes": "Easy (TR 1), Humanoid. D&D 5e SRD conversion."
+  },
+  {
+    "id": "tiger",
+    "slug": "tiger",
+    "name": "Tiger",
+    "category": "combatant",
+    "type": "Beast",
+    "threatTier": "Tough",
+    "tierRating": 2,
+    "hp": 20,
+    "dr": 2,
+    "speeds": [
+      {
+        "value": 40,
+        "unit": "ft",
+        "mode": "walk"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Bite",
+        "diceExpr": "1d8",
+        "damageType": "Piercing",
+        "note": ""
+      },
+      {
+        "name": "Claw",
+        "diceExpr": "1d6",
+        "damageType": "Slashing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Keen Smell",
+        "description": "The tiger has advantage on Wisdom (Perception) checks that rely on smell."
+      },
+      {
+        "name": "Pounce",
+        "description": "If the tiger moves at least 20 ft. straight toward a creature and then hits it with a claw attack on the same turn, that target must succeed on a DC 13 Strength saving throw or be knocked prone. If the target is prone, the tiger can make one bite attack against it as a bonus action."
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Wilderness"
+    ],
+    "notes": "Tough (TR 2), Beast. D&D 5e SRD conversion."
+  },
+  {
+    "id": "treant",
+    "slug": "treant",
+    "name": "Treant",
+    "category": "combatant",
+    "type": "Plant",
+    "threatTier": "Deadly",
+    "tierRating": 5,
+    "hp": 70,
+    "dr": 5,
+    "speeds": [
+      {
+        "value": 30,
+        "unit": "ft",
+        "mode": "walk"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Slam",
+        "diceExpr": "8d6",
+        "damageType": "Bludgeoning",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "False Appearance",
+        "description": "While the treant remains motionless, it is indistinguishable from a normal tree."
+      },
+      {
+        "name": "Siege Monster",
+        "description": "The treant deals double damage to objects and structures."
+      },
+      {
+        "name": "Bludgeoning-Hardened",
+        "description": "Takes half damage from Bludgeoning attacks"
+      },
+      {
+        "name": "Piercing-Hardened",
+        "description": "Takes half damage from Piercing attacks"
+      },
+      {
+        "name": "Tinder-Dry",
+        "description": "Takes double damage from Fire attacks"
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Forests"
+    ],
+    "notes": "Deadly (TR 5), Plant. D&D 5e SRD conversion."
+  },
+  {
+    "id": "tribal-warrior",
+    "slug": "tribal-warrior",
+    "name": "Tribal Warrior",
+    "category": "combatant",
+    "type": "Humanoid",
+    "threatTier": "Easy",
+    "tierRating": 1,
+    "hp": 16,
+    "dr": 1,
+    "speeds": [
+      {
+        "value": 30,
+        "unit": "ft",
+        "mode": "walk"
+      }
+    ],
+    "attacks": [],
+    "abilities": [
+      {
+        "name": "Pack Tactics",
+        "description": "The warrior has advantage on an attack roll against a creature if at least one of the warrior's allies is within 5 ft. of the creature and the ally isn't incapacitated."
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Settlements"
+    ],
+    "notes": "Easy (TR 1), Humanoid. D&D 5e SRD conversion."
+  },
+  {
+    "id": "triceratops",
+    "slug": "triceratops",
+    "name": "Triceratops",
+    "category": "combatant",
+    "type": "Beast",
+    "threatTier": "Deadly",
+    "tierRating": 4,
+    "hp": 52,
+    "dr": 4,
+    "speeds": [
+      {
+        "value": 50,
+        "unit": "ft",
+        "mode": "walk"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Gore",
+        "diceExpr": "2d8+1",
+        "damageType": "Piercing",
+        "note": ""
+      },
+      {
+        "name": "Stomp",
+        "diceExpr": "2d10",
+        "damageType": "Bludgeoning",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Trampling Charge",
+        "description": "If the triceratops moves at least 20 ft. straight toward a creature and then hits it with a gore attack on the same turn, that target must succeed on a DC 13 Strength saving throw or be knocked prone. If the target is prone, the triceratops can make one stomp attack against it as a bonus action."
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Wilderness"
+    ],
+    "notes": "Deadly (TR 4), Beast. D&D 5e SRD conversion."
+  },
+  {
+    "id": "troll",
+    "slug": "troll",
+    "name": "Troll",
+    "category": "combatant",
+    "type": "Giant",
+    "threatTier": "Deadly",
+    "tierRating": 4,
+    "hp": 46,
+    "dr": 4,
+    "speeds": [
+      {
+        "value": 30,
+        "unit": "ft",
+        "mode": "walk"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Bite",
+        "diceExpr": "1d6+1",
+        "damageType": "Piercing",
+        "note": ""
+      },
+      {
+        "name": "Claw",
+        "diceExpr": "4d6",
+        "damageType": "Slashing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Keen Smell",
+        "description": "The troll has advantage on Wisdom (Perception) checks that rely on smell."
+      },
+      {
+        "name": "Regeneration",
+        "description": "The troll regains 10 hit points at the start of its turn. If the troll takes acid or fire damage, this trait doesn't function at the start of the troll's next turn. The troll dies only if it starts its turn with 0 hit points and doesn't regenerate."
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Mountains"
+    ],
+    "notes": "Deadly (TR 4), Giant. D&D 5e SRD conversion."
+  },
+  {
+    "id": "tyrannosaurus-rex",
+    "slug": "tyrannosaurus-rex",
+    "name": "Tyrannosaurus Rex",
+    "category": "combatant",
+    "type": "Beast",
+    "threatTier": "Deadly",
+    "tierRating": 5,
+    "hp": 70,
+    "dr": 5,
+    "speeds": [
+      {
+        "value": 50,
+        "unit": "ft",
+        "mode": "walk"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Bite",
+        "diceExpr": "3d12",
+        "damageType": "Piercing",
+        "note": ""
+      },
+      {
+        "name": "Tail",
+        "diceExpr": "2d8+1",
+        "damageType": "Bludgeoning",
+        "note": ""
+      }
+    ],
+    "abilities": [],
+    "soulCore": null,
+    "native": [
+      "Wilderness"
+    ],
+    "notes": "Deadly (TR 5), Beast. D&D 5e SRD conversion."
+  },
+  {
+    "id": "unicorn",
+    "slug": "unicorn",
+    "name": "Unicorn",
+    "category": "combatant",
+    "type": "Celestial",
+    "threatTier": "Deadly",
+    "tierRating": 4,
+    "hp": 37,
+    "dr": 4,
+    "speeds": [
+      {
+        "value": 50,
+        "unit": "ft",
+        "mode": "walk"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Hooves",
+        "diceExpr": "1d12+4",
+        "damageType": "Bludgeoning",
+        "note": ""
+      },
+      {
+        "name": "Horn",
+        "diceExpr": "1d8+4",
+        "damageType": "Piercing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Charge",
+        "description": "If the unicorn moves at least 20 ft. straight toward a target and then hits it with a horn attack on the same turn, the target takes an extra 9 (2d8) piercing damage. If the target is a creature, it must succeed on a DC 15 Strength saving throw or be knocked prone."
+      },
+      {
+        "name": "Innate Spellcasting",
+        "description": "The unicorn's innate spellcasting ability is Charisma (spell save DC 14). (Innate magic — see notes.)"
+      },
+      {
+        "name": "Magic Resistance",
+        "description": "The unicorn has advantage on saving throws against spells and other magical effects."
+      },
+      {
+        "name": "Magic Weapons",
+        "description": "The unicorn's weapon attacks are magical."
+      },
+      {
+        "name": "Hardened Vitality",
+        "description": "Immune to Poison damage; cannot be poisoned."
+      },
+      {
+        "name": "Steadfast Form",
+        "description": "Cannot be charmed, paralyzed."
+      }
+    ],
+    "soulCore": {
+      "type": "Radiant",
+      "dc": 16
+    },
+    "native": [
+      "The Upper Planes"
+    ],
+    "notes": "Deadly (TR 4), Celestial. D&D 5e SRD conversion."
+  },
+  {
+    "id": "vampire-spawn",
+    "slug": "vampire-spawn",
+    "name": "Vampire Spawn",
+    "category": "combatant",
+    "type": "Undead",
+    "threatTier": "Deadly",
+    "tierRating": 4,
+    "hp": 45,
+    "dr": 4,
+    "speeds": [
+      {
+        "value": 30,
+        "unit": "ft",
+        "mode": "walk"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Bite",
+        "diceExpr": "3d6+1",
+        "damageType": "Piercing",
+        "note": ""
+      },
+      {
+        "name": "Claws",
+        "diceExpr": "1d6+4",
+        "damageType": "Slashing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Regeneration",
+        "description": "The vampire regains 10 hit points at the start of its turn if it has at least 1 hit point and isn't in sunlight or running water. If the vampire takes radiant damage or damage from holy water, this trait doesn't function at the start of the vampire's next turn."
+      },
+      {
+        "name": "Spider Climb",
+        "description": "The vampire can climb difficult surfaces, including upside down on ceilings, without needing to make an ability check."
+      },
+      {
+        "name": "Vampire Weaknesses",
+        "description": "The vampire has the following flaws: Forbiddance. The vampire can't enter a residence without an invitation from one of the occupants. Harmed by Running Water. The vampire takes 20 acid damage when it ends its turn in running water. Stake to the Heart. The vampire is destroyed if a piercing weapon…"
+      },
+      {
+        "name": "Necrotic-Hardened",
+        "description": "Takes half damage from Necrotic attacks"
+      },
+      {
+        "name": "Mundane Ward",
+        "description": "Takes half damage from nonmagical weapons"
+      }
+    ],
+    "soulCore": {
+      "type": "Shadow",
+      "dc": 16
+    },
+    "native": [
+      "Ruins",
+      "Crypts"
+    ],
+    "notes": "Deadly (TR 4), Undead. D&D 5e SRD conversion."
+  },
+  {
+    "id": "vampire-bat-form",
+    "slug": "vampire-bat-form",
+    "name": "Vampire, Bat Form",
+    "category": "combatant",
+    "type": "Undead",
+    "threatTier": "Legendary",
+    "tierRating": 6,
+    "hp": 79,
+    "dr": 6,
+    "speeds": [
+      {
+        "value": 5,
+        "unit": "ft",
+        "mode": "walk"
+      },
+      {
+        "value": 30,
+        "unit": "ft",
+        "mode": "fly"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Bite",
+        "diceExpr": "10d6",
+        "damageType": "Piercing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Shapechanger",
+        "description": "If the vampire isn't in sun light or running water, it can use its action to polymorph into a Tiny bat or a Medium cloud of mist, or back into its true form. While in bat form, the vampire can't speak, its walking speed is 5 feet, and it has a flying speed of 30 feet. Its statistics, other than its…"
+      },
+      {
+        "name": "Legendary Resistance",
+        "description": "If the vampire fails a saving throw, it can choose to succeed instead."
+      },
+      {
+        "name": "Misty Escape",
+        "description": "When it drops to 0 hit points outside its resting place, the vampire transforms into a cloud of mist (as in the Shapechanger trait) instead of falling unconscious, provided that it isn't in sunlight or running water. If it can't transform, it is destroyed. While it has 0 hit points in mist form, it…"
+      },
+      {
+        "name": "Regeneration",
+        "description": "The vampire regains 20 hit points at the start of its turn if it has at least 1 hit point and isn't in sunlight or running water. If the vampire takes radiant damage or damage from holy water, this trait doesn't function at the start of the vampire's next turn."
+      },
+      {
+        "name": "Spider Climb",
+        "description": "The vampire can climb difficult surfaces, including upside down on ceilings, without needing to make an ability check."
+      },
+      {
+        "name": "Vampire Weaknesses",
+        "description": "The vampire has the following flaws: Forbiddance. The vampire can't enter a residence without an invitation from one of the occupants. Harmed by Running Water. The vampire takes 20 acid damage if it ends its turn in running water. Stake to the Heart. If a piercing weapon made of wood is driven into…"
+      },
+      {
+        "name": "Charm",
+        "description": "The vampire targets one humanoid it can see within 30 ft. of it. If the target can see the vampire, the target must succeed on a DC 17 Wisdom saving throw against this magic or be charmed by the vampire. The charmed target regards the… (Once per encounter.)"
+      },
+      {
+        "name": "Necrotic-Hardened",
+        "description": "Takes half damage from Necrotic attacks"
+      },
+      {
+        "name": "Mundane Ward",
+        "description": "Takes half damage from nonmagical weapons"
+      },
+      {
+        "name": "Legendary Trait",
+        "description": "Acts twice between each player's turn (bonus minor actions). Unshakeable 3/long rest (negate a failed save or a critical hit against it). [Extrapolated TR6 band — unplaytested.]"
+      }
+    ],
+    "soulCore": {
+      "type": "Shadow",
+      "dc": 18
+    },
+    "native": [
+      "Ruins",
+      "Crypts"
+    ],
+    "notes": "Legendary (TR 6), Undead. D&D 5e SRD conversion."
+  },
+  {
+    "id": "vampire-mist-form",
+    "slug": "vampire-mist-form",
+    "name": "Vampire, Mist Form",
+    "category": "combatant",
+    "type": "Undead",
+    "threatTier": "Legendary",
+    "tierRating": 6,
+    "hp": 79,
+    "dr": 6,
+    "speeds": [
+      {
+        "value": 0,
+        "unit": "ft",
+        "mode": "walk"
+      },
+      {
+        "value": 20,
+        "unit": "ft",
+        "mode": "fly"
+      }
+    ],
+    "attacks": [],
+    "abilities": [
+      {
+        "name": "Shapechanger",
+        "description": "If the vampire isn't in sun light or running water, it can use its action to polymorph into a Tiny bat or a Medium cloud of mist, or back into its true form. While in bat form, the vampire can't speak, its walking speed is 5 feet, and it has a flying speed of 30 feet. Its statistics, other than its…"
+      },
+      {
+        "name": "Legendary Resistance",
+        "description": "If the vampire fails a saving throw, it can choose to succeed instead."
+      },
+      {
+        "name": "Misty Escape",
+        "description": "When it drops to 0 hit points outside its resting place, the vampire transforms into a cloud of mist (as in the Shapechanger trait) instead of falling unconscious, provided that it isn't in sunlight or running water. If it can't transform, it is destroyed. While it has 0 hit points in mist form, it…"
+      },
+      {
+        "name": "Regeneration",
+        "description": "The vampire regains 20 hit points at the start of its turn if it has at least 1 hit point and isn't in sunlight or running water. If the vampire takes radiant damage or damage from holy water, this trait doesn't function at the start of the vampire's next turn."
+      },
+      {
+        "name": "Spider Climb",
+        "description": "The vampire can climb difficult surfaces, including upside down on ceilings, without needing to make an ability check."
+      },
+      {
+        "name": "Vampire Weaknesses",
+        "description": "The vampire has the following flaws: Forbiddance. The vampire can't enter a residence without an invitation from one of the occupants. Harmed by Running Water. The vampire takes 20 acid damage if it ends its turn in running water. Stake to the Heart. If a piercing weapon made of wood is driven into…"
+      },
+      {
+        "name": "Necrotic-Hardened",
+        "description": "Takes half damage from Necrotic attacks"
+      },
+      {
+        "name": "Mundane Ward",
+        "description": "Takes half damage from nonmagical weapons"
+      },
+      {
+        "name": "Legendary Trait",
+        "description": "Acts twice between each player's turn (bonus minor actions). Unshakeable 3/long rest (negate a failed save or a critical hit against it). [Extrapolated TR6 band — unplaytested.]"
+      }
+    ],
+    "soulCore": {
+      "type": "Shadow",
+      "dc": 18
+    },
+    "native": [
+      "Ruins",
+      "Crypts"
+    ],
+    "notes": "Legendary (TR 6), Undead. D&D 5e SRD conversion."
+  },
+  {
+    "id": "vampire-vampire-form",
+    "slug": "vampire-vampire-form",
+    "name": "Vampire, Vampire Form",
+    "category": "combatant",
+    "type": "Undead",
+    "threatTier": "Legendary",
+    "tierRating": 6,
+    "hp": 79,
+    "dr": 6,
+    "speeds": [
+      {
+        "value": 30,
+        "unit": "ft",
+        "mode": "walk"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Unarmed Strike",
+        "diceExpr": "2d8+2",
+        "damageType": "Bludgeoning",
+        "note": ""
+      },
+      {
+        "name": "Bite",
+        "diceExpr": "7d6",
+        "damageType": "Piercing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Shapechanger",
+        "description": "If the vampire isn't in sun light or running water, it can use its action to polymorph into a Tiny bat or a Medium cloud of mist, or back into its true form. While in bat form, the vampire can't speak, its walking speed is 5 feet, and it has a flying speed of 30 feet. Its statistics, other than its…"
+      },
+      {
+        "name": "Legendary Resistance",
+        "description": "If the vampire fails a saving throw, it can choose to succeed instead."
+      },
+      {
+        "name": "Misty Escape",
+        "description": "When it drops to 0 hit points outside its resting place, the vampire transforms into a cloud of mist (as in the Shapechanger trait) instead of falling unconscious, provided that it isn't in sunlight or running water. If it can't transform, it is destroyed. While it has 0 hit points in mist form, it…"
+      },
+      {
+        "name": "Regeneration",
+        "description": "The vampire regains 20 hit points at the start of its turn if it has at least 1 hit point and isn't in sunlight or running water. If the vampire takes radiant damage or damage from holy water, this trait doesn't function at the start of the vampire's next turn."
+      },
+      {
+        "name": "Spider Climb",
+        "description": "The vampire can climb difficult surfaces, including upside down on ceilings, without needing to make an ability check."
+      },
+      {
+        "name": "Vampire Weaknesses",
+        "description": "The vampire has the following flaws: Forbiddance. The vampire can't enter a residence without an invitation from one of the occupants. Harmed by Running Water. The vampire takes 20 acid damage if it ends its turn in running water. Stake to the Heart. If a piercing weapon made of wood is driven into…"
+      },
+      {
+        "name": "Charm",
+        "description": "The vampire targets one humanoid it can see within 30 ft. of it. If the target can see the vampire, the target must succeed on a DC 17 Wisdom saving throw against this magic or be charmed by the vampire. The charmed target regards the… (Once per encounter.)"
+      },
+      {
+        "name": "Necrotic-Hardened",
+        "description": "Takes half damage from Necrotic attacks"
+      },
+      {
+        "name": "Mundane Ward",
+        "description": "Takes half damage from nonmagical weapons"
+      },
+      {
+        "name": "Legendary Trait",
+        "description": "Acts twice between each player's turn (bonus minor actions). Unshakeable 3/long rest (negate a failed save or a critical hit against it). [Extrapolated TR6 band — unplaytested.]"
+      }
+    ],
+    "soulCore": {
+      "type": "Shadow",
+      "dc": 18
+    },
+    "native": [
+      "Ruins",
+      "Crypts"
+    ],
+    "notes": "Legendary (TR 6), Undead. D&D 5e SRD conversion."
+  },
+  {
+    "id": "veteran",
+    "slug": "veteran",
+    "name": "Veteran",
+    "category": "combatant",
+    "type": "Humanoid",
+    "threatTier": "Tough",
+    "tierRating": 3,
+    "hp": 32,
+    "dr": 4,
+    "speeds": [
+      {
+        "value": 30,
+        "unit": "ft",
+        "mode": "walk"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Shortsword",
+        "diceExpr": "4d6",
+        "damageType": "Piercing",
+        "note": ""
+      }
+    ],
+    "abilities": [],
+    "soulCore": null,
+    "native": [
+      "Settlements"
+    ],
+    "notes": "Tough (TR 3), Humanoid. D&D 5e SRD conversion."
+  },
+  {
+    "id": "violet-fungus",
+    "slug": "violet-fungus",
+    "name": "Violet Fungus",
+    "category": "combatant",
+    "type": "Plant",
+    "threatTier": "Easy",
+    "tierRating": 1,
+    "hp": 16,
+    "dr": 1,
+    "speeds": [
+      {
+        "value": 5,
+        "unit": "ft",
+        "mode": "walk"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Rotting Touch",
+        "diceExpr": "1d8",
+        "damageType": "Necrotic",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "False Appearance",
+        "description": "While the violet fungus remains motionless, it is indistinguishable from an ordinary fungus."
+      },
+      {
+        "name": "Steadfast Form",
+        "description": "Cannot be blinded, frightened."
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Forests"
+    ],
+    "notes": "Easy (TR 1), Plant. D&D 5e SRD conversion."
+  },
+  {
+    "id": "vrock",
+    "slug": "vrock",
+    "name": "Vrock",
+    "category": "combatant",
+    "type": "Fiend",
+    "threatTier": "Deadly",
+    "tierRating": 4,
+    "hp": 57,
+    "dr": 4,
+    "speeds": [
+      {
+        "value": 40,
+        "unit": "ft",
+        "mode": "walk"
+      },
+      {
+        "value": 60,
+        "unit": "ft",
+        "mode": "fly"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Beak",
+        "diceExpr": "2d6+1",
+        "damageType": "Piercing",
+        "note": ""
+      },
+      {
+        "name": "Talons",
+        "diceExpr": "2d10",
+        "damageType": "Slashing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Magic Resistance",
+        "description": "The vrock has advantage on saving throws against spells and other magical effects."
+      },
+      {
+        "name": "Spores",
+        "description": "A 15-foot-radius cloud of toxic spores extends out from the vrock. The spores spread around corners. Each creature in that area must succeed on a DC 14 Constitution saving throw or become poisoned. While poisoned in this way, a target… (Once per encounter.)"
+      },
+      {
+        "name": "Stunning Screech",
+        "description": "The vrock emits a horrific screech. Each creature within 20 feet of it that can hear it and that isn't a demon must succeed on a DC 14 Constitution saving throw or be stunned until the end of the vrock's next turn . (Once per encounter.)"
+      },
+      {
+        "name": "Hardened Vitality",
+        "description": "Immune to Poison damage; cannot be poisoned."
+      },
+      {
+        "name": "Cold-Hardened",
+        "description": "Takes half damage from Cold attacks"
+      },
+      {
+        "name": "Fire-Hardened",
+        "description": "Takes half damage from Fire attacks"
+      },
+      {
+        "name": "Lightning-Hardened",
+        "description": "Takes half damage from Lightning attacks"
+      },
+      {
+        "name": "Mundane Ward",
+        "description": "Takes half damage from nonmagical weapons"
+      }
+    ],
+    "soulCore": {
+      "type": "Infernal",
+      "dc": 16
+    },
+    "native": [
+      "The Lower Planes"
+    ],
+    "notes": "Deadly (TR 4), Fiend. D&D 5e SRD conversion."
+  },
+  {
+    "id": "vulture",
+    "slug": "vulture",
+    "name": "Vulture",
+    "category": "combatant",
+    "type": "Beast",
+    "threatTier": "Easy",
+    "tierRating": 1,
+    "hp": 16,
+    "dr": 1,
+    "speeds": [
+      {
+        "value": 10,
+        "unit": "ft",
+        "mode": "walk"
+      },
+      {
+        "value": 50,
+        "unit": "ft",
+        "mode": "fly"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Beak",
+        "diceExpr": "1d4+2",
+        "damageType": "Piercing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Keen Sight and Smell",
+        "description": "The vulture has advantage on Wisdom (Perception) checks that rely on sight or smell."
+      },
+      {
+        "name": "Pack Tactics",
+        "description": "The vulture has advantage on an attack roll against a creature if at least one of the vulture's allies is within 5 ft. of the creature and the ally isn't incapacitated."
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Wilderness"
+    ],
+    "notes": "Easy (TR 1), Beast. D&D 5e SRD conversion."
+  },
+  {
+    "id": "warhorse",
+    "slug": "warhorse",
+    "name": "Warhorse",
+    "category": "combatant",
+    "type": "Beast",
+    "threatTier": "Easy",
+    "tierRating": 1,
+    "hp": 16,
+    "dr": 1,
+    "speeds": [
+      {
+        "value": 60,
+        "unit": "ft",
+        "mode": "walk"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Hooves",
+        "diceExpr": "1d6+2",
+        "damageType": "Bludgeoning",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Trampling Charge",
+        "description": "If the horse moves at least 20 ft. straight toward a creature and then hits it with a hooves attack on the same turn, that target must succeed on a DC 14 Strength saving throw or be knocked prone. If the target is prone, the horse can make another attack with its hooves against it as a bonus action."
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Wilderness"
+    ],
+    "notes": "Easy (TR 1), Beast. D&D 5e SRD conversion."
+  },
+  {
+    "id": "warhorse-skeleton",
+    "slug": "warhorse-skeleton",
+    "name": "Warhorse Skeleton",
+    "category": "combatant",
+    "type": "Undead",
+    "threatTier": "Easy",
+    "tierRating": 1,
+    "hp": 16,
+    "dr": 2,
+    "speeds": [
+      {
+        "value": 60,
+        "unit": "ft",
+        "mode": "walk"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Hooves",
+        "diceExpr": "1d6+2",
+        "damageType": "Bludgeoning",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Undying Husk",
+        "description": "Immune to Poison damage; cannot be exhausted or poisoned."
+      },
+      {
+        "name": "Brittle Frame",
+        "description": "Takes double damage from Bludgeoning attacks"
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Ruins",
+      "Crypts"
+    ],
+    "notes": "Easy (TR 1), Undead. D&D 5e SRD conversion."
+  },
+  {
+    "id": "water-elemental",
+    "slug": "water-elemental",
+    "name": "Water Elemental",
+    "category": "combatant",
+    "type": "Elemental",
+    "threatTier": "Deadly",
+    "tierRating": 4,
+    "hp": 63,
+    "dr": 4,
+    "speeds": [
+      {
+        "value": 30,
+        "unit": "ft",
+        "mode": "walk"
+      },
+      {
+        "value": 90,
+        "unit": "ft",
+        "mode": "swim"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Slam",
+        "diceExpr": "4d8+1",
+        "damageType": "Bludgeoning",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Water Form",
+        "description": "The elemental can enter a hostile creature's space and stop there. It can move through a space as narrow as 1 inch wide without squeezing."
+      },
+      {
+        "name": "Freeze",
+        "description": "If the elemental takes cold damage, it partially freezes; its speed is reduced by 20 ft. until the end of its next turn."
+      },
+      {
+        "name": "Whelm",
+        "description": "Each creature in the elemental's space must make a DC 15 Strength saving throw. On a failure, a target takes 13 (2d8 + 4) bludgeoning damage. If it is Large or smaller, it is also grappled (escape DC 14). Until this grapple ends, the… (Once per encounter.)"
+      },
+      {
+        "name": "Hardened Vitality",
+        "description": "Immune to Poison damage; cannot be exhausted or poisoned."
+      },
+      {
+        "name": "Acid-Hardened",
+        "description": "Takes half damage from Acid attacks"
+      },
+      {
+        "name": "Mundane Ward",
+        "description": "Takes half damage from nonmagical weapons"
+      },
+      {
+        "name": "Steadfast Form",
+        "description": "Cannot be grappled, paralyzed, petrified, prone, restrained, unconscious."
+      }
+    ],
+    "soulCore": {
+      "type": "Tidal",
+      "dc": 16
+    },
+    "native": [
+      "Elemental Planes"
+    ],
+    "notes": "Deadly (TR 4), Elemental. D&D 5e SRD conversion."
+  },
+  {
+    "id": "weasel",
+    "slug": "weasel",
+    "name": "Weasel",
+    "category": "combatant",
+    "type": "Beast",
+    "threatTier": "Easy",
+    "tierRating": 1,
+    "hp": 16,
+    "dr": 2,
+    "speeds": [
+      {
+        "value": 30,
+        "unit": "ft",
+        "mode": "walk"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Bite",
+        "diceExpr": "1d6+2",
+        "damageType": "Piercing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Keen Hearing and Smell",
+        "description": "The weasel has advantage on Wisdom (Perception) checks that rely on hearing or smell."
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Wilderness"
+    ],
+    "notes": "Easy (TR 1), Beast. D&D 5e SRD conversion."
+  },
+  {
+    "id": "werebear-bear-form",
+    "slug": "werebear-bear-form",
+    "name": "Werebear, Bear Form",
+    "category": "combatant",
+    "type": "Humanoid",
+    "threatTier": "Deadly",
+    "tierRating": 4,
+    "hp": 70,
+    "dr": 4,
+    "speeds": [
+      {
+        "value": 40,
+        "unit": "ft",
+        "mode": "walk"
+      },
+      {
+        "value": 30,
+        "unit": "ft",
+        "mode": "climb"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Claw",
+        "diceExpr": "4d8+1",
+        "damageType": "Slashing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Shapechanger",
+        "description": "The werebear can use its action to polymorph into a Large bear-humanoid hybrid or into a Large bear, or back into its true form, which is humanoid. Its statistics, other than its size and AC, are the same in each form. Any equipment it is wearing or carrying isn't transformed. It reverts to its…"
+      },
+      {
+        "name": "Keen Smell",
+        "description": "The werebear has advantage on Wisdom (Perception) checks that rely on smell."
+      },
+      {
+        "name": "Spectral Resilience",
+        "description": "Immune to nonmagical weapon damage"
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Settlements"
+    ],
+    "notes": "Deadly (TR 4), Humanoid. D&D 5e SRD conversion."
+  },
+  {
+    "id": "werebear-human-form",
+    "slug": "werebear-human-form",
+    "name": "Werebear, Human Form",
+    "category": "combatant",
+    "type": "Humanoid",
+    "threatTier": "Deadly",
+    "tierRating": 4,
+    "hp": 70,
+    "dr": 4,
+    "speeds": [
+      {
+        "value": 30,
+        "unit": "ft",
+        "mode": "walk"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Greataxe",
+        "diceExpr": "3d12",
+        "damageType": "Slashing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Shapechanger",
+        "description": "The werebear can use its action to polymorph into a Large bear-humanoid hybrid or into a Large bear, or back into its true form, which is humanoid. Its statistics, other than its size and AC, are the same in each form. Any equipment it is wearing or carrying isn't transformed. It reverts to its…"
+      },
+      {
+        "name": "Keen Smell",
+        "description": "The werebear has advantage on Wisdom (Perception) checks that rely on smell."
+      },
+      {
+        "name": "Spectral Resilience",
+        "description": "Immune to nonmagical weapon damage"
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Settlements"
+    ],
+    "notes": "Deadly (TR 4), Humanoid. D&D 5e SRD conversion."
+  },
+  {
+    "id": "werebear-hybrid-form",
+    "slug": "werebear-hybrid-form",
+    "name": "Werebear, Hybrid Form",
+    "category": "combatant",
+    "type": "Humanoid",
+    "threatTier": "Deadly",
+    "tierRating": 4,
+    "hp": 70,
+    "dr": 4,
+    "speeds": [
+      {
+        "value": 40,
+        "unit": "ft",
+        "mode": "walk"
+      },
+      {
+        "value": 30,
+        "unit": "ft",
+        "mode": "climb"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Bite",
+        "diceExpr": "1d10+2",
+        "damageType": "Piercing",
+        "note": ""
+      },
+      {
+        "name": "Claw",
+        "diceExpr": "1d8+2",
+        "damageType": "Slashing",
+        "note": ""
+      },
+      {
+        "name": "Greataxe",
+        "diceExpr": "1d10",
+        "damageType": "Slashing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Shapechanger",
+        "description": "The werebear can use its action to polymorph into a Large bear-humanoid hybrid or into a Large bear, or back into its true form, which is humanoid. Its statistics, other than its size and AC, are the same in each form. Any equipment it is wearing or carrying isn't transformed. It reverts to its…"
+      },
+      {
+        "name": "Keen Smell",
+        "description": "The werebear has advantage on Wisdom (Perception) checks that rely on smell."
+      },
+      {
+        "name": "Spectral Resilience",
+        "description": "Immune to nonmagical weapon damage"
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Settlements"
+    ],
+    "notes": "Deadly (TR 4), Humanoid. D&D 5e SRD conversion."
+  },
+  {
+    "id": "wereboar-boar-form",
+    "slug": "wereboar-boar-form",
+    "name": "Wereboar, Boar Form",
+    "category": "combatant",
+    "type": "Humanoid",
+    "threatTier": "Tough",
+    "tierRating": 3,
+    "hp": 43,
+    "dr": 3,
+    "speeds": [
+      {
+        "value": 40,
+        "unit": "ft",
+        "mode": "walk"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Tusks",
+        "diceExpr": "4d6",
+        "damageType": "Slashing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Shapechanger",
+        "description": "The wereboar can use its action to polymorph into a boar-humanoid hybrid or into a boar, or back into its true form, which is humanoid. Its statistics, other than its AC, are the same in each form. Any equipment it is wearing or carrying isn't transformed. It reverts to its true form if it dies."
+      },
+      {
+        "name": "Charge (Boar or Hybrid Form Only)",
+        "description": "If the wereboar moves at least 15 feet straight toward a target and then hits it with its tusks on the same turn, the target takes an extra 7 (2d6) slashing damage. If the target is a creature, it must succeed on a DC 13 Strength saving throw or be knocked prone."
+      },
+      {
+        "name": "Relentless",
+        "description": "If the wereboar takes 14 damage or less that would reduce it to 0 hit points, it is reduced to 1 hit point instead."
+      },
+      {
+        "name": "Spectral Resilience",
+        "description": "Immune to nonmagical weapon damage"
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Settlements"
+    ],
+    "notes": "Tough (TR 3), Humanoid. D&D 5e SRD conversion."
+  },
+  {
+    "id": "wereboar-human-form",
+    "slug": "wereboar-human-form",
+    "name": "Wereboar, Human Form",
+    "category": "combatant",
+    "type": "Humanoid",
+    "threatTier": "Tough",
+    "tierRating": 3,
+    "hp": 43,
+    "dr": 3,
+    "speeds": [
+      {
+        "value": 30,
+        "unit": "ft",
+        "mode": "walk"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Maul",
+        "diceExpr": "4d6",
+        "damageType": "Bludgeoning",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Shapechanger",
+        "description": "The wereboar can use its action to polymorph into a boar-humanoid hybrid or into a boar, or back into its true form, which is humanoid. Its statistics, other than its AC, are the same in each form. Any equipment it is wearing or carrying isn't transformed. It reverts to its true form if it dies."
+      },
+      {
+        "name": "Relentless",
+        "description": "If the wereboar takes 14 damage or less that would reduce it to 0 hit points, it is reduced to 1 hit point instead."
+      },
+      {
+        "name": "Spectral Resilience",
+        "description": "Immune to nonmagical weapon damage"
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Settlements"
+    ],
+    "notes": "Tough (TR 3), Humanoid. D&D 5e SRD conversion."
+  },
+  {
+    "id": "wereboar-hybrid-form",
+    "slug": "wereboar-hybrid-form",
+    "name": "Wereboar, Hybrid Form",
+    "category": "combatant",
+    "type": "Humanoid",
+    "threatTier": "Tough",
+    "tierRating": 3,
+    "hp": 43,
+    "dr": 3,
+    "speeds": [
+      {
+        "value": 30,
+        "unit": "ft",
+        "mode": "walk"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Maul",
+        "diceExpr": "1d6+3",
+        "damageType": "Bludgeoning",
+        "note": ""
+      },
+      {
+        "name": "Tusks",
+        "diceExpr": "1d6+3",
+        "damageType": "Slashing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Shapechanger",
+        "description": "The wereboar can use its action to polymorph into a boar-humanoid hybrid or into a boar, or back into its true form, which is humanoid. Its statistics, other than its AC, are the same in each form. Any equipment it is wearing or carrying isn't transformed. It reverts to its true form if it dies."
+      },
+      {
+        "name": "Charge (Boar or Hybrid Form Only)",
+        "description": "If the wereboar moves at least 15 feet straight toward a target and then hits it with its tusks on the same turn, the target takes an extra 7 (2d6) slashing damage. If the target is a creature, it must succeed on a DC 13 Strength saving throw or be knocked prone."
+      },
+      {
+        "name": "Relentless",
+        "description": "If the wereboar takes 14 damage or less that would reduce it to 0 hit points, it is reduced to 1 hit point instead."
+      },
+      {
+        "name": "Spectral Resilience",
+        "description": "Immune to nonmagical weapon damage"
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Settlements"
+    ],
+    "notes": "Tough (TR 3), Humanoid. D&D 5e SRD conversion."
+  },
+  {
+    "id": "wererat-human-form",
+    "slug": "wererat-human-form",
+    "name": "Wererat, Human Form",
+    "category": "combatant",
+    "type": "Humanoid",
+    "threatTier": "Tough",
+    "tierRating": 2,
+    "hp": 18,
+    "dr": 2,
+    "speeds": [
+      {
+        "value": 30,
+        "unit": "ft",
+        "mode": "walk"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Shortsword",
+        "diceExpr": "1d6+1",
+        "damageType": "Piercing",
+        "note": ""
+      },
+      {
+        "name": "Hand Crossbow",
+        "diceExpr": "1d6+1",
+        "damageType": "Piercing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Shapechanger",
+        "description": "The wererat can use its action to polymorph into a rat-humanoid hybrid or into a giant rat, or back into its true form, which is humanoid. Its statistics, other than its size, are the same in each form. Any equipment it is wearing or carrying isn't transformed. It reverts to its true form if it…"
+      },
+      {
+        "name": "Keen Smell",
+        "description": "The wererat has advantage on Wisdom (Perception) checks that rely on smell."
+      },
+      {
+        "name": "Spectral Resilience",
+        "description": "Immune to nonmagical weapon damage"
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Settlements"
+    ],
+    "notes": "Tough (TR 2), Humanoid. D&D 5e SRD conversion."
+  },
+  {
+    "id": "wererat-hybrid-form",
+    "slug": "wererat-hybrid-form",
+    "name": "Wererat, Hybrid Form",
+    "category": "combatant",
+    "type": "Humanoid",
+    "threatTier": "Tough",
+    "tierRating": 2,
+    "hp": 18,
+    "dr": 2,
+    "speeds": [
+      {
+        "value": 30,
+        "unit": "ft",
+        "mode": "walk"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Bite",
+        "diceExpr": "1d4",
+        "damageType": "Piercing",
+        "note": ""
+      },
+      {
+        "name": "Shortsword",
+        "diceExpr": "1d6",
+        "damageType": "Piercing",
+        "note": ""
+      },
+      {
+        "name": "Hand Crossbow",
+        "diceExpr": "1d6",
+        "damageType": "Piercing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Shapechanger",
+        "description": "The wererat can use its action to polymorph into a rat-humanoid hybrid or into a giant rat, or back into its true form, which is humanoid. Its statistics, other than its size, are the same in each form. Any equipment it is wearing or carrying isn't transformed. It reverts to its true form if it…"
+      },
+      {
+        "name": "Keen Smell",
+        "description": "The wererat has advantage on Wisdom (Perception) checks that rely on smell."
+      },
+      {
+        "name": "Spectral Resilience",
+        "description": "Immune to nonmagical weapon damage"
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Settlements"
+    ],
+    "notes": "Tough (TR 2), Humanoid. D&D 5e SRD conversion."
+  },
+  {
+    "id": "wererat-rat-form",
+    "slug": "wererat-rat-form",
+    "name": "Wererat, Rat Form",
+    "category": "combatant",
+    "type": "Humanoid",
+    "threatTier": "Tough",
+    "tierRating": 2,
+    "hp": 18,
+    "dr": 2,
+    "speeds": [
+      {
+        "value": 30,
+        "unit": "ft",
+        "mode": "walk"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Bite",
+        "diceExpr": "3d4+1",
+        "damageType": "Piercing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Shapechanger",
+        "description": "The wererat can use its action to polymorph into a rat-humanoid hybrid or into a giant rat, or back into its true form, which is humanoid. Its statistics, other than its size, are the same in each form. Any equipment it is wearing or carrying isn't transformed. It reverts to its true form if it…"
+      },
+      {
+        "name": "Keen Smell",
+        "description": "The wererat has advantage on Wisdom (Perception) checks that rely on smell."
+      },
+      {
+        "name": "Spectral Resilience",
+        "description": "Immune to nonmagical weapon damage"
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Settlements"
+    ],
+    "notes": "Tough (TR 2), Humanoid. D&D 5e SRD conversion."
+  },
+  {
+    "id": "weretiger-human-form",
+    "slug": "weretiger-human-form",
+    "name": "Weretiger, Human Form",
+    "category": "combatant",
+    "type": "Humanoid",
+    "threatTier": "Tough",
+    "tierRating": 3,
+    "hp": 66,
+    "dr": 3,
+    "speeds": [
+      {
+        "value": 30,
+        "unit": "ft",
+        "mode": "walk"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Scimitar",
+        "diceExpr": "1d6+3",
+        "damageType": "Slashing",
+        "note": ""
+      },
+      {
+        "name": "Longbow",
+        "diceExpr": "1d8+2",
+        "damageType": "Piercing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Shapechanger",
+        "description": "The weretiger can use its action to polymorph into a tiger-humanoid hybrid or into a tiger, or back into its true form, which is humanoid. Its statistics, other than its size, are the same in each form. Any equipment it is wearing or carrying isn't transformed. It reverts to its true form if it…"
+      },
+      {
+        "name": "Keen Hearing and Smell",
+        "description": "The weretiger has advantage on Wisdom (Perception) checks that rely on hearing or smell."
+      },
+      {
+        "name": "Spectral Resilience",
+        "description": "Immune to nonmagical weapon damage"
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Settlements"
+    ],
+    "notes": "Tough (TR 3), Humanoid. D&D 5e SRD conversion."
+  },
+  {
+    "id": "weretiger-hybrid-form",
+    "slug": "weretiger-hybrid-form",
+    "name": "Weretiger, Hybrid Form",
+    "category": "combatant",
+    "type": "Humanoid",
+    "threatTier": "Tough",
+    "tierRating": 3,
+    "hp": 66,
+    "dr": 3,
+    "speeds": [
+      {
+        "value": 30,
+        "unit": "ft",
+        "mode": "walk"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Bite",
+        "diceExpr": "1d6",
+        "damageType": "Piercing",
+        "note": ""
+      },
+      {
+        "name": "Claw",
+        "diceExpr": "1d6",
+        "damageType": "Slashing",
+        "note": ""
+      },
+      {
+        "name": "Scimitar",
+        "diceExpr": "1d4",
+        "damageType": "Slashing",
+        "note": ""
+      },
+      {
+        "name": "Longbow",
+        "diceExpr": "1d4",
+        "damageType": "Piercing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Shapechanger",
+        "description": "The weretiger can use its action to polymorph into a tiger-humanoid hybrid or into a tiger, or back into its true form, which is humanoid. Its statistics, other than its size, are the same in each form. Any equipment it is wearing or carrying isn't transformed. It reverts to its true form if it…"
+      },
+      {
+        "name": "Keen Hearing and Smell",
+        "description": "The weretiger has advantage on Wisdom (Perception) checks that rely on hearing or smell."
+      },
+      {
+        "name": "Pounce",
+        "description": "If the weretiger moves at least 15 feet straight toward a creature and then hits it with a claw attack on the same turn, that target must succeed on a DC 14 Strength saving throw or be knocked prone. If the target is prone, the weretiger can make one bite attack against it as a bonus action."
+      },
+      {
+        "name": "Spectral Resilience",
+        "description": "Immune to nonmagical weapon damage"
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Settlements"
+    ],
+    "notes": "Tough (TR 3), Humanoid. D&D 5e SRD conversion."
+  },
+  {
+    "id": "weretiger-tiger-form",
+    "slug": "weretiger-tiger-form",
+    "name": "Weretiger, Tiger Form",
+    "category": "combatant",
+    "type": "Humanoid",
+    "threatTier": "Tough",
+    "tierRating": 3,
+    "hp": 66,
+    "dr": 3,
+    "speeds": [
+      {
+        "value": 40,
+        "unit": "ft",
+        "mode": "walk"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Bite",
+        "diceExpr": "1d10+1",
+        "damageType": "Piercing",
+        "note": ""
+      },
+      {
+        "name": "Claw",
+        "diceExpr": "1d8+2",
+        "damageType": "Slashing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Shapechanger",
+        "description": "The weretiger can use its action to polymorph into a tiger-humanoid hybrid or into a tiger, or back into its true form, which is humanoid. Its statistics, other than its size, are the same in each form. Any equipment it is wearing or carrying isn't transformed. It reverts to its true form if it…"
+      },
+      {
+        "name": "Keen Hearing and Smell",
+        "description": "The weretiger has advantage on Wisdom (Perception) checks that rely on hearing or smell."
+      },
+      {
+        "name": "Pounce",
+        "description": "If the weretiger moves at least 15 feet straight toward a creature and then hits it with a claw attack on the same turn, that target must succeed on a DC 14 Strength saving throw or be knocked prone. If the target is prone, the weretiger can make one bite attack against it as a bonus action."
+      },
+      {
+        "name": "Spectral Resilience",
+        "description": "Immune to nonmagical weapon damage"
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Settlements"
+    ],
+    "notes": "Tough (TR 3), Humanoid. D&D 5e SRD conversion."
+  },
+  {
+    "id": "werewolf-human-form",
+    "slug": "werewolf-human-form",
+    "name": "Werewolf, Human Form",
+    "category": "combatant",
+    "type": "Humanoid",
+    "threatTier": "Tough",
+    "tierRating": 3,
+    "hp": 32,
+    "dr": 3,
+    "speeds": [
+      {
+        "value": 30,
+        "unit": "ft",
+        "mode": "walk"
+      }
+    ],
+    "attacks": [],
+    "abilities": [
+      {
+        "name": "Shapechanger",
+        "description": "The werewolf can use its action to polymorph into a wolf-humanoid hybrid or into a wolf, or back into its true form, which is humanoid. Its statistics, other than its AC, are the same in each form. Any equipment it is wearing or carrying isn't transformed. It reverts to its true form if it dies."
+      },
+      {
+        "name": "Keen Hearing and Smell",
+        "description": "The werewolf has advantage on Wisdom (Perception) checks that rely on hearing or smell."
+      },
+      {
+        "name": "Spectral Resilience",
+        "description": "Immune to nonmagical weapon damage"
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Settlements"
+    ],
+    "notes": "Tough (TR 3), Humanoid. D&D 5e SRD conversion."
+  },
+  {
+    "id": "werewolf-hybrid-form",
+    "slug": "werewolf-hybrid-form",
+    "name": "Werewolf, Hybrid Form",
+    "category": "combatant",
+    "type": "Humanoid",
+    "threatTier": "Tough",
+    "tierRating": 3,
+    "hp": 32,
+    "dr": 3,
+    "speeds": [
+      {
+        "value": 30,
+        "unit": "ft",
+        "mode": "walk"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Bite",
+        "diceExpr": "1d8+2",
+        "damageType": "Piercing",
+        "note": ""
+      },
+      {
+        "name": "Claws",
+        "diceExpr": "1d6+4",
+        "damageType": "Slashing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Shapechanger",
+        "description": "The werewolf can use its action to polymorph into a wolf-humanoid hybrid or into a wolf, or back into its true form, which is humanoid. Its statistics, other than its AC, are the same in each form. Any equipment it is wearing or carrying isn't transformed. It reverts to its true form if it dies."
+      },
+      {
+        "name": "Keen Hearing and Smell",
+        "description": "The werewolf has advantage on Wisdom (Perception) checks that rely on hearing or smell."
+      },
+      {
+        "name": "Spectral Resilience",
+        "description": "Immune to nonmagical weapon damage"
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Settlements"
+    ],
+    "notes": "Tough (TR 3), Humanoid. D&D 5e SRD conversion."
+  },
+  {
+    "id": "werewolf-wolf-form",
+    "slug": "werewolf-wolf-form",
+    "name": "Werewolf, Wolf Form",
+    "category": "combatant",
+    "type": "Humanoid",
+    "threatTier": "Tough",
+    "tierRating": 3,
+    "hp": 32,
+    "dr": 3,
+    "speeds": [
+      {
+        "value": 40,
+        "unit": "ft",
+        "mode": "walk"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Bite",
+        "diceExpr": "3d8",
+        "damageType": "Piercing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Shapechanger",
+        "description": "The werewolf can use its action to polymorph into a wolf-humanoid hybrid or into a wolf, or back into its true form, which is humanoid. Its statistics, other than its AC, are the same in each form. Any equipment it is wearing or carrying isn't transformed. It reverts to its true form if it dies."
+      },
+      {
+        "name": "Keen Hearing and Smell",
+        "description": "The werewolf has advantage on Wisdom (Perception) checks that rely on hearing or smell."
+      },
+      {
+        "name": "Spectral Resilience",
+        "description": "Immune to nonmagical weapon damage"
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Settlements"
+    ],
+    "notes": "Tough (TR 3), Humanoid. D&D 5e SRD conversion."
+  },
+  {
+    "id": "white-dragon-wyrmling",
+    "slug": "white-dragon-wyrmling",
+    "name": "White Dragon Wyrmling",
+    "category": "combatant",
+    "type": "Dragon",
+    "threatTier": "Tough",
+    "tierRating": 2,
+    "hp": 18,
+    "dr": 3,
+    "speeds": [
+      {
+        "value": 30,
+        "unit": "ft",
+        "mode": "walk"
+      },
+      {
+        "value": 60,
+        "unit": "ft",
+        "mode": "fly"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Bite",
+        "diceExpr": "2d10",
+        "damageType": "Piercing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Cold Breath",
+        "description": "The dragon exhales an icy blast of hail in a 15-foot cone. Each creature in that area must make a DC 12 Constitution saving throw, taking 22 (5d8) cold damage on a failed save, or half as much damage on a successful one. (Once per encounter.)"
+      },
+      {
+        "name": "Coldward",
+        "description": "Immune to Cold damage"
+      }
+    ],
+    "soulCore": {
+      "type": "Tidal",
+      "dc": 14
+    },
+    "native": [
+      "Mountains"
+    ],
+    "notes": "Tough (TR 2), Dragon. D&D 5e SRD conversion."
+  },
+  {
+    "id": "wight",
+    "slug": "wight",
+    "name": "Wight",
+    "category": "combatant",
+    "type": "Undead",
+    "threatTier": "Tough",
+    "tierRating": 3,
+    "hp": 25,
+    "dr": 3,
+    "speeds": [
+      {
+        "value": 30,
+        "unit": "ft",
+        "mode": "walk"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Life Drain",
+        "diceExpr": "1d6+3",
+        "damageType": "Necrotic",
+        "note": ""
+      },
+      {
+        "name": "Longbow",
+        "diceExpr": "1d8+4",
+        "damageType": "Piercing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Sunlight Sensitivity",
+        "description": "While in sunlight, the wight has disadvantage on attack rolls, as well as on Wisdom (Perception) checks that rely on sight."
+      },
+      {
+        "name": "Undying Husk",
+        "description": "Immune to Poison damage; cannot be exhausted or poisoned."
+      },
+      {
+        "name": "Necrotic-Hardened",
+        "description": "Takes half damage from Necrotic attacks"
+      },
+      {
+        "name": "Mundane Ward",
+        "description": "Takes half damage from nonmagical weapons"
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Ruins",
+      "Crypts"
+    ],
+    "notes": "Tough (TR 3), Undead. D&D 5e SRD conversion."
+  },
+  {
+    "id": "will-o-wisp",
+    "slug": "will-o-wisp",
+    "name": "Will-o'-Wisp",
+    "category": "combatant",
+    "type": "Undead",
+    "threatTier": "Tough",
+    "tierRating": 2,
+    "hp": 16,
+    "dr": 3,
+    "speeds": [
+      {
+        "value": 0,
+        "unit": "ft",
+        "mode": "walk"
+      },
+      {
+        "value": 50,
+        "unit": "ft",
+        "mode": "hover"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Shock",
+        "diceExpr": "1d8+4",
+        "damageType": "Lightning",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Consume Life",
+        "description": "As a bonus action, the will-o'-wisp can target one creature it can see within 5 ft. of it that has 0 hit points and is still alive. The target must succeed on a DC 10 Constitution saving throw against this magic or die. If the target dies, the will-o'-wisp regains 10 (3d6) hit points."
+      },
+      {
+        "name": "Ephemeral",
+        "description": "The will-o'-wisp can't wear or carry anything."
+      },
+      {
+        "name": "Incorporeal Movement",
+        "description": "The will-o'-wisp can move through other creatures and objects as if they were difficult terrain. It takes 5 (1d10) force damage if it ends its turn inside an object."
+      },
+      {
+        "name": "Variable Illumination",
+        "description": "The will-o'-wisp sheds bright light in a 5- to 20-foot radius and dim light for an additional number of ft. equal to the chosen radius. The will-o'-wisp can alter the radius as a bonus action."
+      },
+      {
+        "name": "Undying Husk",
+        "description": "Immune to Poison damage; cannot be exhausted or poisoned."
+      },
+      {
+        "name": "Lightningward",
+        "description": "Immune to Lightning damage"
+      },
+      {
+        "name": "Acid-Hardened",
+        "description": "Takes half damage from Acid attacks"
+      },
+      {
+        "name": "Cold-Hardened",
+        "description": "Takes half damage from Cold attacks"
+      },
+      {
+        "name": "Fire-Hardened",
+        "description": "Takes half damage from Fire attacks"
+      },
+      {
+        "name": "Necrotic-Hardened",
+        "description": "Takes half damage from Necrotic attacks"
+      },
+      {
+        "name": "Thunder-Hardened",
+        "description": "Takes half damage from Thunder attacks"
+      },
+      {
+        "name": "Mundane Ward",
+        "description": "Takes half damage from nonmagical weapons"
+      },
+      {
+        "name": "Steadfast Form",
+        "description": "Cannot be grappled, paralyzed, prone, restrained, unconscious."
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Ruins",
+      "Crypts"
+    ],
+    "notes": "Tough (TR 2), Undead. D&D 5e SRD conversion."
+  },
+  {
+    "id": "winter-wolf",
+    "slug": "winter-wolf",
+    "name": "Winter Wolf",
+    "category": "combatant",
+    "type": "Monstrosity",
+    "threatTier": "Tough",
+    "tierRating": 3,
+    "hp": 41,
+    "dr": 3,
+    "speeds": [
+      {
+        "value": 50,
+        "unit": "ft",
+        "mode": "walk"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Bite",
+        "diceExpr": "4d6",
+        "damageType": "Piercing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Keen Hearing and Smell",
+        "description": "The wolf has advantage on Wisdom (Perception) checks that rely on hearing or smell."
+      },
+      {
+        "name": "Pack Tactics",
+        "description": "The wolf has advantage on an attack roll against a creature if at least one of the wolf's allies is within 5 ft. of the creature and the ally isn't incapacitated."
+      },
+      {
+        "name": "Snow Camouflage",
+        "description": "The wolf has advantage on Dexterity (Stealth) checks made to hide in snowy terrain."
+      },
+      {
+        "name": "Cold Breath",
+        "description": "The wolf exhales a blast of freezing wind in a 15-foot cone. Each creature in that area must make a DC 12 Dexterity saving throw, taking 18 (4d8) cold damage on a failed save, or half as much damage on a successful one. (Once per encounter.)"
+      },
+      {
+        "name": "Coldward",
+        "description": "Immune to Cold damage"
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Frozen Wastes",
+      "Wilderness"
+    ],
+    "notes": "Tough (TR 3), Monstrosity. D&D 5e SRD conversion."
+  },
+  {
+    "id": "wolf",
+    "slug": "wolf",
+    "name": "Wolf",
+    "category": "combatant",
+    "type": "Beast",
+    "threatTier": "Easy",
+    "tierRating": 1,
+    "hp": 16,
+    "dr": 2,
+    "speeds": [
+      {
+        "value": 40,
+        "unit": "ft",
+        "mode": "walk"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Bite",
+        "diceExpr": "1d4+2",
+        "damageType": "Piercing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Keen Hearing and Smell",
+        "description": "The wolf has advantage on Wisdom (Perception) checks that rely on hearing or smell."
+      },
+      {
+        "name": "Pack Tactics",
+        "description": "The wolf has advantage on an attack roll against a creature if at least one of the wolf's allies is within 5 ft. of the creature and the ally isn't incapacitated."
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Wilderness"
+    ],
+    "notes": "Easy (TR 1), Beast. D&D 5e SRD conversion."
+  },
+  {
+    "id": "worg",
+    "slug": "worg",
+    "name": "Worg",
+    "category": "combatant",
+    "type": "Monstrosity",
+    "threatTier": "Easy",
+    "tierRating": 1,
+    "hp": 16,
+    "dr": 2,
+    "speeds": [
+      {
+        "value": 50,
+        "unit": "ft",
+        "mode": "walk"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Bite",
+        "diceExpr": "1d6+2",
+        "damageType": "Piercing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Keen Hearing and Smell",
+        "description": "The worg has advantage on Wisdom (Perception) checks that rely on hearing or smell."
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Wilderness"
+    ],
+    "notes": "Easy (TR 1), Monstrosity. D&D 5e SRD conversion."
+  },
+  {
+    "id": "wraith",
+    "slug": "wraith",
+    "name": "Wraith",
+    "category": "combatant",
+    "type": "Undead",
+    "threatTier": "Deadly",
+    "tierRating": 4,
+    "hp": 37,
+    "dr": 4,
+    "speeds": [
+      {
+        "value": 0,
+        "unit": "ft",
+        "mode": "walk"
+      },
+      {
+        "value": 60,
+        "unit": "ft",
+        "mode": "hover"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Life Drain",
+        "diceExpr": "4d8+1",
+        "damageType": "Necrotic",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Incorporeal Movement",
+        "description": "The wraith can move through other creatures and objects as if they were difficult terrain. It takes 5 (1d10) force damage if it ends its turn inside an object."
+      },
+      {
+        "name": "Sunlight Sensitivity",
+        "description": "While in sunlight, the wraith has disadvantage on attack rolls, as well as on Wisdom (Perception) checks that rely on sight."
+      },
+      {
+        "name": "Undying Husk",
+        "description": "Immune to Poison damage; cannot be exhausted or poisoned."
+      },
+      {
+        "name": "Necroticward",
+        "description": "Immune to Necrotic damage"
+      },
+      {
+        "name": "Acid-Hardened",
+        "description": "Takes half damage from Acid attacks"
+      },
+      {
+        "name": "Cold-Hardened",
+        "description": "Takes half damage from Cold attacks"
+      },
+      {
+        "name": "Fire-Hardened",
+        "description": "Takes half damage from Fire attacks"
+      },
+      {
+        "name": "Lightning-Hardened",
+        "description": "Takes half damage from Lightning attacks"
+      },
+      {
+        "name": "Thunder-Hardened",
+        "description": "Takes half damage from Thunder attacks"
+      },
+      {
+        "name": "Mundane Ward",
+        "description": "Takes half damage from nonmagical weapons"
+      },
+      {
+        "name": "Steadfast Form",
+        "description": "Cannot be charmed, grappled, paralyzed, petrified, prone, restrained."
+      }
+    ],
+    "soulCore": {
+      "type": "Shadow",
+      "dc": 16
+    },
+    "native": [
+      "Ruins",
+      "Crypts"
+    ],
+    "notes": "Deadly (TR 4), Undead. D&D 5e SRD conversion."
+  },
+  {
+    "id": "wyvern",
+    "slug": "wyvern",
+    "name": "Wyvern",
+    "category": "combatant",
+    "type": "Dragon",
+    "threatTier": "Deadly",
+    "tierRating": 4,
+    "hp": 61,
+    "dr": 4,
+    "speeds": [
+      {
+        "value": 20,
+        "unit": "ft",
+        "mode": "walk"
+      },
+      {
+        "value": 80,
+        "unit": "ft",
+        "mode": "fly"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Bite",
+        "diceExpr": "1d6+3",
+        "damageType": "Piercing",
+        "note": ""
+      },
+      {
+        "name": "Claws",
+        "diceExpr": "1d8+4",
+        "damageType": "Slashing",
+        "note": ""
+      },
+      {
+        "name": "Stinger",
+        "diceExpr": "1d6+3",
+        "damageType": "Piercing",
+        "note": ""
+      }
+    ],
+    "abilities": [],
+    "soulCore": {
+      "type": "Storm",
+      "dc": 16
+    },
+    "native": [
+      "Mountains"
+    ],
+    "notes": "Deadly (TR 4), Dragon. D&D 5e SRD conversion."
+  },
+  {
+    "id": "xorn",
+    "slug": "xorn",
+    "name": "Xorn",
+    "category": "combatant",
+    "type": "Elemental",
+    "threatTier": "Deadly",
+    "tierRating": 4,
+    "hp": 40,
+    "dr": 4,
+    "speeds": [
+      {
+        "value": 20,
+        "unit": "ft",
+        "mode": "walk"
+      },
+      {
+        "value": 20,
+        "unit": "ft",
+        "mode": "burrow"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Bite",
+        "diceExpr": "2d6+1",
+        "damageType": "Piercing",
+        "note": ""
+      },
+      {
+        "name": "Claw",
+        "diceExpr": "3d6+1",
+        "damageType": "Slashing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Earth Glide",
+        "description": "The xorn can burrow through nonmagical, unworked earth and stone. While doing so, the xorn doesn't disturb the material it moves through."
+      },
+      {
+        "name": "Stone Camouflage",
+        "description": "The xorn has advantage on Dexterity (Stealth) checks made to hide in rocky terrain."
+      },
+      {
+        "name": "Treasure Sense",
+        "description": "The xorn can pinpoint, by scent, the location of precious metals and stones, such as coins and gems, within 60 ft. of it."
+      },
+      {
+        "name": "Mundane Ward",
+        "description": "Takes half damage from nonmagical weapons"
+      }
+    ],
+    "soulCore": {
+      "type": "Earthen",
+      "dc": 16
+    },
+    "native": [
+      "Elemental Planes"
+    ],
+    "notes": "Deadly (TR 4), Elemental. D&D 5e SRD conversion."
+  },
+  {
+    "id": "young-black-dragon",
+    "slug": "young-black-dragon",
+    "name": "Young Black Dragon",
+    "category": "combatant",
+    "type": "Dragon",
+    "threatTier": "Deadly",
+    "tierRating": 4,
+    "hp": 70,
+    "dr": 4,
+    "speeds": [
+      {
+        "value": 40,
+        "unit": "ft",
+        "mode": "walk"
+      },
+      {
+        "value": 80,
+        "unit": "ft",
+        "mode": "fly"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Bite",
+        "diceExpr": "2d10",
+        "damageType": "Piercing",
+        "note": ""
+      },
+      {
+        "name": "Claw",
+        "diceExpr": "1d12+4",
+        "damageType": "Slashing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Amphibious",
+        "description": "The dragon can breathe air and water."
+      },
+      {
+        "name": "Acid Breath",
+        "description": "The dragon exhales acid in a 30-foot line that is 5 feet wide. Each creature in that line must make a DC 14 Dexterity saving throw, taking 49 (11d8) acid damage on a failed save, or half as much damage on a successful one. (Once per encounter.)"
+      },
+      {
+        "name": "Acidward",
+        "description": "Immune to Acid damage"
+      }
+    ],
+    "soulCore": {
+      "type": "Caustic",
+      "dc": 16
+    },
+    "native": [
+      "Mountains"
+    ],
+    "notes": "Deadly (TR 4), Dragon. D&D 5e SRD conversion."
+  },
+  {
+    "id": "young-blue-dragon",
+    "slug": "young-blue-dragon",
+    "name": "Young Blue Dragon",
+    "category": "combatant",
+    "type": "Dragon",
+    "threatTier": "Deadly",
+    "tierRating": 5,
+    "hp": 70,
+    "dr": 5,
+    "speeds": [
+      {
+        "value": 40,
+        "unit": "ft",
+        "mode": "walk"
+      },
+      {
+        "value": 80,
+        "unit": "ft",
+        "mode": "fly"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Bite",
+        "diceExpr": "2d10+2",
+        "damageType": "Piercing",
+        "note": ""
+      },
+      {
+        "name": "Claw",
+        "diceExpr": "4d6",
+        "damageType": "Slashing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Lightning Breath",
+        "description": "The dragon exhales lightning in a 60-foot line that is 5 feet wide. Each creature in that line must make a DC 16 Dexterity saving throw, taking 55 (10d10) lightning damage on a failed save, or half as much damage on a successful one. (Once per encounter.)"
+      },
+      {
+        "name": "Lightningward",
+        "description": "Immune to Lightning damage"
+      }
+    ],
+    "soulCore": {
+      "type": "Storm",
+      "dc": 17
+    },
+    "native": [
+      "Mountains"
+    ],
+    "notes": "Deadly (TR 5), Dragon. D&D 5e SRD conversion."
+  },
+  {
+    "id": "young-brass-dragon",
+    "slug": "young-brass-dragon",
+    "name": "Young Brass Dragon",
+    "category": "combatant",
+    "type": "Dragon",
+    "threatTier": "Deadly",
+    "tierRating": 4,
+    "hp": 61,
+    "dr": 4,
+    "speeds": [
+      {
+        "value": 40,
+        "unit": "ft",
+        "mode": "walk"
+      },
+      {
+        "value": 80,
+        "unit": "ft",
+        "mode": "fly"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Bite",
+        "diceExpr": "1d10+2",
+        "damageType": "Piercing",
+        "note": ""
+      },
+      {
+        "name": "Claw",
+        "diceExpr": "3d6+1",
+        "damageType": "Slashing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Breath Weapons",
+        "description": "The dragon uses one of the following breath weapons. Fire Breath. The dragon exhales fire in a 40-foot line that is 5 feet wide. Each creature in that line must make a DC 14 Dexterity saving throw, taking 42 (12d6) fire damage on a failed… (Once per encounter.)"
+      },
+      {
+        "name": "Fireward",
+        "description": "Immune to Fire damage"
+      }
+    ],
+    "soulCore": {
+      "type": "Infernal",
+      "dc": 16
+    },
+    "native": [
+      "Mountains"
+    ],
+    "notes": "Deadly (TR 4), Dragon. D&D 5e SRD conversion."
+  },
+  {
+    "id": "young-bronze-dragon",
+    "slug": "young-bronze-dragon",
+    "name": "Young Bronze Dragon",
+    "category": "combatant",
+    "type": "Dragon",
+    "threatTier": "Deadly",
+    "tierRating": 5,
+    "hp": 70,
+    "dr": 5,
+    "speeds": [
+      {
+        "value": 40,
+        "unit": "ft",
+        "mode": "walk"
+      },
+      {
+        "value": 80,
+        "unit": "ft",
+        "mode": "fly"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Bite",
+        "diceExpr": "2d10",
+        "damageType": "Piercing",
+        "note": ""
+      },
+      {
+        "name": "Claw",
+        "diceExpr": "5d6",
+        "damageType": "Slashing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Amphibious",
+        "description": "The dragon can breathe air and water."
+      },
+      {
+        "name": "Breath Weapons",
+        "description": "The dragon uses one of the following breath weapons. Lightning Breath. The dragon exhales lightning in a 60-foot line that is 5 feet wide. Each creature in that line must make a DC 15 Dexterity saving throw, taking 55 (10d10) lightning… (Once per encounter.)"
+      },
+      {
+        "name": "Lightningward",
+        "description": "Immune to Lightning damage"
+      }
+    ],
+    "soulCore": {
+      "type": "Storm",
+      "dc": 17
+    },
+    "native": [
+      "Mountains"
+    ],
+    "notes": "Deadly (TR 5), Dragon. D&D 5e SRD conversion."
+  },
+  {
+    "id": "young-copper-dragon",
+    "slug": "young-copper-dragon",
+    "name": "Young Copper Dragon",
+    "category": "combatant",
+    "type": "Dragon",
+    "threatTier": "Deadly",
+    "tierRating": 4,
+    "hp": 65,
+    "dr": 4,
+    "speeds": [
+      {
+        "value": 40,
+        "unit": "ft",
+        "mode": "walk"
+      },
+      {
+        "value": 80,
+        "unit": "ft",
+        "mode": "fly"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Bite",
+        "diceExpr": "1d10+2",
+        "damageType": "Piercing",
+        "note": ""
+      },
+      {
+        "name": "Claw",
+        "diceExpr": "3d6+1",
+        "damageType": "Slashing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Breath Weapons",
+        "description": "The dragon uses one of the following breath weapons. Acid Breath. The dragon exhales acid in an 40-foot line that is 5 feet wide. Each creature in that line must make a DC 14 Dexterity saving throw, taking 40 (9d8) acid damage on a failed… (Once per encounter.)"
+      },
+      {
+        "name": "Acidward",
+        "description": "Immune to Acid damage"
+      }
+    ],
+    "soulCore": {
+      "type": "Caustic",
+      "dc": 16
+    },
+    "native": [
+      "Mountains"
+    ],
+    "notes": "Deadly (TR 4), Dragon. D&D 5e SRD conversion."
+  },
+  {
+    "id": "young-gold-dragon",
+    "slug": "young-gold-dragon",
+    "name": "Young Gold Dragon",
+    "category": "combatant",
+    "type": "Dragon",
+    "threatTier": "Deadly",
+    "tierRating": 5,
+    "hp": 70,
+    "dr": 5,
+    "speeds": [
+      {
+        "value": 40,
+        "unit": "ft",
+        "mode": "walk"
+      },
+      {
+        "value": 80,
+        "unit": "ft",
+        "mode": "fly"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Bite",
+        "diceExpr": "2d10",
+        "damageType": "Piercing",
+        "note": ""
+      },
+      {
+        "name": "Claw",
+        "diceExpr": "5d6",
+        "damageType": "Slashing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Amphibious",
+        "description": "The dragon can breathe air and water."
+      },
+      {
+        "name": "Breath Weapons",
+        "description": "The dragon uses one of the following breath weapons. Fire Breath. The dragon exhales fire in a 30-foot cone. Each creature in that area must make a DC 17 Dexterity saving throw, taking 55 (10d10) fire damage on a failed save, or half as… (Once per encounter.)"
+      },
+      {
+        "name": "Fireward",
+        "description": "Immune to Fire damage"
+      }
+    ],
+    "soulCore": {
+      "type": "Infernal",
+      "dc": 17
+    },
+    "native": [
+      "Mountains"
+    ],
+    "notes": "Deadly (TR 5), Dragon. D&D 5e SRD conversion."
+  },
+  {
+    "id": "young-green-dragon",
+    "slug": "young-green-dragon",
+    "name": "Young Green Dragon",
+    "category": "combatant",
+    "type": "Dragon",
+    "threatTier": "Deadly",
+    "tierRating": 5,
+    "hp": 70,
+    "dr": 5,
+    "speeds": [
+      {
+        "value": 40,
+        "unit": "ft",
+        "mode": "walk"
+      },
+      {
+        "value": 80,
+        "unit": "ft",
+        "mode": "fly"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Bite",
+        "diceExpr": "2d10+2",
+        "damageType": "Piercing",
+        "note": ""
+      },
+      {
+        "name": "Claw",
+        "diceExpr": "4d6",
+        "damageType": "Slashing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Amphibious",
+        "description": "The dragon can breathe air and water."
+      },
+      {
+        "name": "Poison Breath",
+        "description": "The dragon exhales poisonous gas in a 30-foot cone. Each creature in that area must make a DC 14 Constitution saving throw, taking 42 (12d6) poison damage on a failed save, or half as much damage on a successful one. (Once per encounter.)"
+      },
+      {
+        "name": "Hardened Vitality",
+        "description": "Immune to Poison damage; cannot be poisoned."
+      }
+    ],
+    "soulCore": {
+      "type": "Venom",
+      "dc": 17
+    },
+    "native": [
+      "Mountains"
+    ],
+    "notes": "Deadly (TR 5), Dragon. D&D 5e SRD conversion."
+  },
+  {
+    "id": "young-red-dragon",
+    "slug": "young-red-dragon",
+    "name": "Young Red Dragon",
+    "category": "combatant",
+    "type": "Dragon",
+    "threatTier": "Deadly",
+    "tierRating": 5,
+    "hp": 70,
+    "dr": 5,
+    "speeds": [
+      {
+        "value": 40,
+        "unit": "ft",
+        "mode": "walk"
+      },
+      {
+        "value": 80,
+        "unit": "ft",
+        "mode": "fly"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Bite",
+        "diceExpr": "2d10+1",
+        "damageType": "Piercing",
+        "note": ""
+      },
+      {
+        "name": "Claw",
+        "diceExpr": "4d6+1",
+        "damageType": "Slashing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Fire Breath",
+        "description": "The dragon exhales fire in a 30-foot cone. Each creature in that area must make a DC 17 Dexterity saving throw, taking 56 (16d6) fire damage on a failed save, or half as much damage on a successful one. (Once per encounter.)"
+      },
+      {
+        "name": "Fireward",
+        "description": "Immune to Fire damage"
+      }
+    ],
+    "soulCore": {
+      "type": "Infernal",
+      "dc": 17
+    },
+    "native": [
+      "Mountains"
+    ],
+    "notes": "Deadly (TR 5), Dragon. D&D 5e SRD conversion."
+  },
+  {
+    "id": "young-silver-dragon",
+    "slug": "young-silver-dragon",
+    "name": "Young Silver Dragon",
+    "category": "combatant",
+    "type": "Dragon",
+    "threatTier": "Deadly",
+    "tierRating": 5,
+    "hp": 70,
+    "dr": 5,
+    "speeds": [
+      {
+        "value": 40,
+        "unit": "ft",
+        "mode": "walk"
+      },
+      {
+        "value": 80,
+        "unit": "ft",
+        "mode": "fly"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Bite",
+        "diceExpr": "2d10",
+        "damageType": "Piercing",
+        "note": ""
+      },
+      {
+        "name": "Claw",
+        "diceExpr": "5d6",
+        "damageType": "Slashing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Breath Weapons",
+        "description": "The dragon uses one of the following breath weapons. Cold Breath. The dragon exhales an icy blast in a 30-foot cone. Each creature in that area must make a DC 17 Constitution saving throw, taking 54 (12d8) cold damage on a failed save, or… (Once per encounter.)"
+      },
+      {
+        "name": "Coldward",
+        "description": "Immune to Cold damage"
+      }
+    ],
+    "soulCore": {
+      "type": "Tidal",
+      "dc": 17
+    },
+    "native": [
+      "Mountains"
+    ],
+    "notes": "Deadly (TR 5), Dragon. D&D 5e SRD conversion."
+  },
+  {
+    "id": "young-white-dragon",
+    "slug": "young-white-dragon",
+    "name": "Young White Dragon",
+    "category": "combatant",
+    "type": "Dragon",
+    "threatTier": "Deadly",
+    "tierRating": 4,
+    "hp": 70,
+    "dr": 4,
+    "speeds": [
+      {
+        "value": 40,
+        "unit": "ft",
+        "mode": "walk"
+      },
+      {
+        "value": 80,
+        "unit": "ft",
+        "mode": "fly"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Bite",
+        "diceExpr": "2d10",
+        "damageType": "Piercing",
+        "note": ""
+      },
+      {
+        "name": "Claw",
+        "diceExpr": "1d12+4",
+        "damageType": "Slashing",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Ice Walk",
+        "description": "The dragon can move across and climb icy surfaces without needing to make an ability check. Additionally, difficult terrain composed of ice or snow doesn't cost it extra movement."
+      },
+      {
+        "name": "Cold Breath",
+        "description": "The dragon exhales an icy blast in a 30-foot cone. Each creature in that area must make a DC 15 Constitution saving throw, taking 45 (10d8) cold damage on a failed save, or half as much damage on a successful one. (Once per encounter.)"
+      },
+      {
+        "name": "Coldward",
+        "description": "Immune to Cold damage"
+      }
+    ],
+    "soulCore": {
+      "type": "Tidal",
+      "dc": 16
+    },
+    "native": [
+      "Frozen Wastes",
+      "Mountains"
+    ],
+    "notes": "Deadly (TR 4), Dragon. D&D 5e SRD conversion."
+  },
+  {
+    "id": "zombie",
+    "slug": "zombie",
+    "name": "Zombie",
+    "category": "combatant",
+    "type": "Undead",
+    "threatTier": "Easy",
+    "tierRating": 1,
+    "hp": 16,
+    "dr": 1,
+    "speeds": [
+      {
+        "value": 20,
+        "unit": "ft",
+        "mode": "walk"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Slam",
+        "diceExpr": "1d6+2",
+        "damageType": "Bludgeoning",
+        "note": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Undead Fortitude",
+        "description": "If damage reduces the zombie to 0 hit points, it must make a Constitution saving throw with a DC of 5+the damage taken, unless the damage is radiant or from a critical hit. On a success, the zombie drops to 1 hit point instead."
+      },
+      {
+        "name": "Undying Husk",
+        "description": "Immune to Poison damage; cannot be poisoned."
+      }
+    ],
+    "soulCore": null,
+    "native": [
+      "Ruins",
+      "Crypts"
+    ],
+    "notes": "Easy (TR 1), Undead. D&D 5e SRD conversion."
+  }
+];
+
+export const srdCombatants = srdBestiary.filter((e) => e.category === 'combatant');

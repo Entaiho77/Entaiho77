@@ -11,6 +11,7 @@ import { useState } from 'react';
 import { useAppState, makeId } from '../state/AppState.jsx';
 import { solrynCombatants, toLibraryCreature } from '../data/solrynBestiary.js';
 import { eriborCombatants } from '../data/eriborBestiary.js';
+import { srdCombatants } from '../data/srdBestiary.js';
 
 // The three collections, with labels for the sub-tab buttons.
 const KINDS = [
@@ -66,30 +67,24 @@ export default function LibraryPanel() {
     if (editingId === id) setEditingId(null);
   }
 
-  // Copy the Solryn starter bestiary into the saved creature library. Only
-  // COMBATANTS are creatures — hazards live on the board, not here. Each entry
-  // is derived from the V1.3 registry's structured fields via toLibraryCreature.
-  // Skips names that already exist, so pressing it twice doesn't duplicate.
-  function loadSolrynBestiary() {
+  // Copy one or more V1.3 registries into the saved creature library, skipping
+  // names that already exist (so it's safe to press twice, and so the first
+  // registry loaded wins any name collision between sets).
+  function loadRegistries(...registries) {
     update((draft) => {
       const existing = new Set(draft.library.creatures.map((c) => c.name));
-      solrynCombatants.forEach((entry) => {
+      registries.flat().forEach((entry) => {
         if (existing.has(entry.name)) return;
+        existing.add(entry.name);
         draft.library.creatures.push({ id: makeId(), ...toLibraryCreature(entry) });
       });
     });
   }
-
-  // Same idea for the converted Monsters of Eribor bestiary (97 combatants).
-  function loadEriborBestiary() {
-    update((draft) => {
-      const existing = new Set(draft.library.creatures.map((c) => c.name));
-      eriborCombatants.forEach((entry) => {
-        if (existing.has(entry.name)) return;
-        draft.library.creatures.push({ id: makeId(), ...toLibraryCreature(entry) });
-      });
-    });
-  }
+  const loadSolrynBestiary = () => loadRegistries(solrynCombatants);
+  const loadEriborBestiary = () => loadRegistries(eriborCombatants);
+  const loadSrdBestiary = () => loadRegistries(srdCombatants);
+  const loadAllBestiaries = () =>
+    loadRegistries(solrynCombatants, eriborCombatants, srdCombatants);
 
   // Drop a creature/character straight into the initiative tracker.
   function sendToCombat(entry) {
@@ -138,14 +133,20 @@ export default function LibraryPanel() {
             <h2>{kind.label}</h2>
             <div className="button-row">
               {kindKey === 'creatures' && (
-                <button type="button" onClick={loadSolrynBestiary}>
-                  Add Solryn bestiary
-                </button>
-              )}
-              {kindKey === 'creatures' && (
-                <button type="button" onClick={loadEriborBestiary}>
-                  Add Eribor bestiary
-                </button>
+                <>
+                  <button type="button" onClick={loadAllBestiaries}>
+                    Add all bestiaries
+                  </button>
+                  <button type="button" onClick={loadSolrynBestiary}>
+                    Add Solryn bestiary
+                  </button>
+                  <button type="button" onClick={loadEriborBestiary}>
+                    Add Eribor bestiary
+                  </button>
+                  <button type="button" onClick={loadSrdBestiary}>
+                    Add SRD bestiary
+                  </button>
+                </>
               )}
               <button type="button" className="primary" onClick={newEntry}>
                 + New

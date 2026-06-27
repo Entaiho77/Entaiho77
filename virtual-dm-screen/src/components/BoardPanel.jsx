@@ -37,8 +37,11 @@ export default function BoardPanel() {
         x: 50,
         y: 50, // dropped at board center; the DM drags it into place
         hostile: false,
-        hp: entry.category === 'combatant' ? entry.maxHp ?? null : null,
-        maxHp: entry.category === 'combatant' ? entry.maxHp ?? null : null,
+        hp: entry.category === 'combatant' ? entry.hp ?? null : null,
+        maxHp: entry.category === 'combatant' ? entry.hp ?? null : null,
+        // Hazards carry their resolution detail for the token tooltip.
+        save: entry.category === 'hazard' ? entry.save ?? null : null,
+        effect: entry.category === 'hazard' ? entry.effect ?? null : null,
         encounterId: null,
       });
     });

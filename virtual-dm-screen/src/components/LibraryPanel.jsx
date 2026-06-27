@@ -9,7 +9,7 @@
 
 import { useState } from 'react';
 import { useAppState, makeId } from '../state/AppState.jsx';
-import { solrynBestiary } from '../data/solrynBestiary.js';
+import { solrynCombatants, toLibraryCreature } from '../data/solrynBestiary.js';
 
 // The three collections, with labels for the sub-tab buttons.
 const KINDS = [
@@ -65,22 +65,16 @@ export default function LibraryPanel() {
     if (editingId === id) setEditingId(null);
   }
 
-  // Copy the Solryn starter bestiary (10 creatures from the master doc)
-  // into the saved creature library. Skips names that already exist, so
-  // pressing it twice doesn't create duplicates.
+  // Copy the Solryn starter bestiary into the saved creature library. Only
+  // COMBATANTS are creatures — hazards live on the board, not here. Each entry
+  // is derived from the V1.3 registry's structured fields via toLibraryCreature.
+  // Skips names that already exist, so pressing it twice doesn't duplicate.
   function loadSolrynBestiary() {
     update((draft) => {
       const existing = new Set(draft.library.creatures.map((c) => c.name));
-      solrynBestiary.forEach((b) => {
-        if (existing.has(b.name)) return;
-        draft.library.creatures.push({
-          id: makeId(),
-          name: b.name,
-          systemId: 'solryn',
-          maxHp: b.maxHp,
-          stats: { ...b.stats },
-          notes: b.notes,
-        });
+      solrynCombatants.forEach((entry) => {
+        if (existing.has(entry.name)) return;
+        draft.library.creatures.push({ id: makeId(), ...toLibraryCreature(entry) });
       });
     });
   }

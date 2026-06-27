@@ -16,18 +16,13 @@
 // NAMING (Part 1): every `id`/`slug` is strictly lowercase kebab-case.
 //
 // STATE (Part 3 / engine): this registry is immutable design data. Mid-combat
-//   state (current hp, conditions, hostile/passive status) lives on the
-//   encounter/board instances, NOT here. The right-click "Toggle Hostile"
-//   action injects/removes a token from the initiative tracker without ever
-//   mutating these definitions.
+//   state (current hp, conditions, hostile/passive status, board position)
+//   lives on the encounter/board instances, NOT here.
 //
-// BACK-COMPAT: the Library/Initiative consumers (LibraryPanel.jsx,
-//   InitiativeTracker.jsx) still read `name`, `maxHp`, `stats` and `notes`.
-//   Those keys are retained on every entry as a flat display projection of the
-//   structured fields, so this refactor is drop-in. They can be removed once
-//   those components are updated to read the structured V1.3 fields directly
-//   (the Toggle-Hostile / board pass). `stats` keys match the Solryn preset's
-//   statFields in systems.js (dr, speed, damage, soulcore).
+// CONSUMERS: this is pure structured data. The Library's generic saved-creature
+//   shape ({ maxHp, stats, notes }) is derived on demand via `toLibraryCreature`
+//   below — the one bridge between this schema and the app's storage model — so
+//   nothing here carries a redundant display projection.
 // ---------------------------------------------------------------------------
 
 // --- Combatants -------------------------------------------------------------
@@ -42,7 +37,7 @@ const combatants = [
     type: 'Beast',
     threatTier: 'Non-combatant',
     tierRating: 0,
-    maxHp: 8,
+    hp: 8,
     dr: 0,
     speeds: [{ value: 35, unit: 'ft', mode: 'walk' }],
     attacks: [],
@@ -55,7 +50,6 @@ const combatants = [
     native: ['Highland meadows'],
     notes:
       'Non-combatant, Beast.\nSpecial: Burrow Dodge, Lichen Blend (natural camouflage).\nHarvestable: Sleeproot moss (healing ingredient).\nNative: Highland meadows.',
-    stats: { dr: '0', speed: '35 ft', damage: '—', soulcore: '' },
   },
   {
     id: 'duskwatcher-owlcat',
@@ -65,7 +59,7 @@ const combatants = [
     type: 'Predator',
     threatTier: 'Easy',
     tierRating: 1,
-    maxHp: 22,
+    hp: 22,
     dr: 1,
     speeds: [
       { value: 30, unit: 'ft', mode: 'walk' },
@@ -81,7 +75,6 @@ const combatants = [
     native: ['Highland woods', 'Canopy trails'],
     notes:
       'Easy, Predator.\nSpecial: Silent Descent, Twilight Tracker, Hiss-Screech.\nSoul Core: none.\nNative: Highland woods, canopy trails.',
-    stats: { dr: '1', speed: '30 ft, glide 40 ft', damage: '1d6+3 Slashing (pounce +1d4)', soulcore: '' },
   },
   {
     id: 'bramble-boar',
@@ -91,7 +84,7 @@ const combatants = [
     type: 'Beast',
     threatTier: 'Easy',
     tierRating: 1,
-    maxHp: 28,
+    hp: 28,
     dr: 2,
     speeds: [{ value: 30, unit: 'ft', mode: 'walk' }],
     attacks: [{ name: 'Gore', diceExpr: '1d6+4', damageType: 'Piercing', note: 'charge +1d4' }],
@@ -104,7 +97,6 @@ const combatants = [
     native: ['Highland thickets', 'Brambles'],
     notes:
       'Easy, Beast.\nSpecial: Thornshake (AoE), Brushbreaker, Pain-Fueled Rage.\nSoul Core: none.\nNative: Highland thickets, brambles.',
-    stats: { dr: '2', speed: '30 ft', damage: '1d6+4 Piercing (charge +1d4)', soulcore: '' },
   },
   {
     id: 'crag-hound',
@@ -114,7 +106,7 @@ const combatants = [
     type: 'Shadow Beast',
     threatTier: 'Easy',
     tierRating: 1,
-    maxHp: 24,
+    hp: 24,
     dr: 2,
     speeds: [{ value: 35, unit: 'ft', mode: 'walk' }],
     attacks: [{ name: 'Bite', diceExpr: '1d6+3', damageType: 'Piercing', note: '' }],
@@ -127,7 +119,6 @@ const combatants = [
     native: ['Mountain passes', 'Cliff trails'],
     notes:
       'Easy, Shadow Beast.\nSpecial: Mountain Ghost, Death-Stalker, Shadowmeld.\nNative: Mountain passes, cliff trails.',
-    stats: { dr: '2', speed: '35 ft', damage: '1d6+3 Piercing', soulcore: 'Shadowbound (DC 14)' },
   },
   {
     id: 'knockerkin',
@@ -137,7 +128,7 @@ const combatants = [
     type: 'Fey',
     threatTier: 'Easy',
     tierRating: 1,
-    maxHp: 18,
+    hp: 18,
     dr: 1,
     speeds: [
       { value: 25, unit: 'ft', mode: 'walk' },
@@ -153,7 +144,6 @@ const combatants = [
     native: ['Abandoned mines', 'Caves'],
     notes:
       'Easy, Fey.\nSpecial: False Echo, Tunnel Slinker, Greed Sense.\nSoul Core: none (can be captured alive).\nNative: Abandoned mines, caves.',
-    stats: { dr: '1', speed: '25 ft (climb 20 ft)', damage: '1d4+2 Piercing', soulcore: '' },
   },
   {
     id: 'lantern-wraith',
@@ -163,7 +153,7 @@ const combatants = [
     type: 'Spirit',
     threatTier: 'Easy',
     tierRating: 1,
-    maxHp: 18,
+    hp: 18,
     dr: 1,
     speeds: [{ value: 20, unit: 'ft', mode: 'float' }],
     attacks: [{ name: 'Lurelight', diceExpr: '1d6', damageType: 'Arcane', note: '' }],
@@ -176,7 +166,6 @@ const combatants = [
     native: ['Misty forests', 'Old roads'],
     notes:
       'Easy, Spirit.\nSpecial: Lurelight Pulse, Misty Allure, Ethereal Drift.\nNative: Misty forests, old roads.',
-    stats: { dr: '1', speed: '20 ft float', damage: '1d6 Arcane', soulcore: 'Arcane/Spirit (DC 14)' },
   },
   {
     id: 'hollow-man',
@@ -186,7 +175,7 @@ const combatants = [
     type: 'Construct',
     threatTier: 'Easy',
     tierRating: 1,
-    maxHp: 22,
+    hp: 22,
     dr: 2,
     speeds: [{ value: 25, unit: 'ft', mode: 'walk' }],
     attacks: [{ name: 'Claw', diceExpr: '1d6+1', damageType: 'Slashing', note: '' }],
@@ -199,7 +188,6 @@ const combatants = [
     native: ['Deep woods', 'Abandoned farmland'],
     notes:
       'Easy, Construct.\nSpecial: Effigy Stillness, Silent Lurch, Restraining thorns.\nSoul Core: none.\nNative: Deep woods, abandoned farmland.',
-    stats: { dr: '2', speed: '25 ft', damage: '1d6+1 Slashing', soulcore: '' },
   },
   {
     id: 'whippoorwail',
@@ -209,7 +197,7 @@ const combatants = [
     type: 'Spirit Beast',
     threatTier: 'Easy',
     tierRating: 1,
-    maxHp: 16,
+    hp: 16,
     dr: 1,
     speeds: [{ value: 30, unit: 'ft', mode: 'fly' }],
     attacks: [{ name: 'Talon', diceExpr: '1d4+2', damageType: 'Piercing', note: '+1 Arcane' }],
@@ -222,12 +210,6 @@ const combatants = [
     native: ['Forest edges', 'Burial grounds'],
     notes:
       'Easy, Spirit Beast.\nSpecial: Death-Linked, Cry of the Dying, blocks Luck recovery.\nNative: Forest edges, burial grounds.',
-    stats: {
-      dr: '1',
-      speed: '30 ft fly',
-      damage: '1d4+2 Piercing + 1 Arcane',
-      soulcore: 'Fading Core (DC 13, destroyed by Radiant)',
-    },
   },
   {
     id: 'hollowkin',
@@ -237,7 +219,7 @@ const combatants = [
     type: 'Spirit',
     threatTier: 'Easy',
     tierRating: 1,
-    maxHp: 28,
+    hp: 28,
     dr: 2,
     speeds: [
       { value: 30, unit: 'ft', mode: 'walk' },
@@ -254,7 +236,6 @@ const combatants = [
     native: ['Highland ridges', 'Misty ruins'],
     notes:
       'Easy, Spirit.\nSpecial: Misty Veil, Fade Step, Test of the Soul, Mirror Echo.\nNative: Highland ridges, misty ruins.',
-    stats: { dr: '2', speed: '30 ft, hover 20 ft', damage: '1d8 Psychic + 1d4 Arcane', soulcore: 'Ethereal Core (DC 14)' },
   },
   {
     id: 'trellin-shaman',
@@ -264,7 +245,7 @@ const combatants = [
     type: 'Insectoid Caster',
     threatTier: 'Easy',
     tierRating: 1,
-    maxHp: 22,
+    hp: 22,
     dr: 1,
     speeds: [
       { value: 30, unit: 'ft', mode: 'walk' },
@@ -281,12 +262,11 @@ const combatants = [
     native: ['Canopy sanctuaries', 'Oak groves'],
     notes:
       "Easy, Insectoid Caster.\nSpells (1/rest each): Entangle, Sporeblind, Chitin Shield.\nSpecial: Spellcaster, nature magic.\nNative: Canopy sanctuaries, oak groves.",
-    stats: { dr: '1', speed: '30 ft (climb 30 ft)', damage: '1d6 Bludgeoning (staff)', soulcore: 'Naturebound Core (DC 14)' },
   },
 ];
 
 // --- Hazards ----------------------------------------------------------------
-// Traps / environmental dangers (Master Instruction Set, Part 2). No HP, no DR.
+// Traps / environmental dangers (Master Instruction Set, Part 2). No hp, no dr.
 // Resolved by a saving throw + situational skill checks; passive board tokens
 // that never enter initiative. Authored starter set — not 5e conversions.
 
@@ -304,10 +284,6 @@ const hazards = [
     native: ['Caves', 'Ruins', 'Mountain passes'],
     notes:
       'Hazard, Trap.\nCovered pit. Nimbleness save DC 14 or fall for 2d6 Bludgeoning.\nDetect: Perception (Wisdom) DC 13. Disarm/cover: Thievery DC 14.\nPassive board token — does not roll initiative.',
-    // Hazards have no HP/DR; keys retained as a display projection only.
-    maxHp: null,
-    dr: null,
-    stats: { dr: '—', speed: '—', damage: '2d6 Bludgeoning — Nimbleness save DC 14', soulcore: '' },
   },
   {
     id: 'poison-dart-rune',
@@ -322,9 +298,6 @@ const hazards = [
     native: ['Ruins', 'Old roads'],
     notes:
       'Hazard, Trap.\nPressure glyph fires darts. Nimbleness save DC 13 (success = half, no poison).\nDetect: Perception (Wisdom) DC 14. Disarm: Arcana DC 14 to unbind the glyph.\nPassive board token — does not roll initiative.',
-    maxHp: null,
-    dr: null,
-    stats: { dr: '—', speed: '—', damage: '1d6 Piercing + 1d4 Poison — Nimbleness save DC 13', soulcore: '' },
   },
   {
     id: 'collapsing-ceiling',
@@ -339,9 +312,6 @@ const hazards = [
     native: ['Abandoned mines', 'Caves'],
     notes:
       'Hazard, Trap.\nTrigger plate drops the ceiling. Nimbleness save DC 15 (success = half).\nDetect: Perception (Wisdom) DC 15. Cannot be disarmed — avoid the plate.\nPassive board token — does not roll initiative.',
-    maxHp: null,
-    dr: null,
-    stats: { dr: '—', speed: '—', damage: '2d8 Bludgeoning — Nimbleness save DC 15', soulcore: '' },
   },
   {
     id: 'lurelight-snare',
@@ -356,15 +326,56 @@ const hazards = [
     native: ['Misty forests', 'Old roads'],
     notes:
       'Hazard, Trap (arcane anomaly).\nAn untended lurelight. Wisdom save DC 14 or be Charmed and drawn 10 ft toward it; 1d6 Arcane on contact.\nDetect/Disarm: Arcana DC 13 / DC 14.\nPassive board token — does not roll initiative.',
-    maxHp: null,
-    dr: null,
-    stats: { dr: '—', speed: '—', damage: '1d6 Arcane + Charmed — Wisdom save DC 14', soulcore: '' },
   },
 ];
 
 // Full registry: combatants + hazards. Consumers that only want one kind can
-// filter on `category` (e.g. solrynBestiary.filter((e) => e.category === 'combatant')).
+// filter on `category` (or use the named exports below).
 export const solrynBestiary = [...combatants, ...hazards];
-
 export const solrynCombatants = combatants;
 export const solrynHazards = hazards;
+
+// --- Display projection -----------------------------------------------------
+// Format structured fields into the short strings used by the Solryn preset's
+// statFields (systems.js: dr, speed, damage, soulcore).
+
+function formatSpeeds(speeds = []) {
+  return speeds
+    .map((s, i) =>
+      i === 0 && s.mode === 'walk'
+        ? `${s.value} ${s.unit}`
+        : i === 0
+          ? `${s.value} ${s.unit} ${s.mode}`
+          : `${s.mode} ${s.value} ${s.unit}`
+    )
+    .join(', ');
+}
+
+function formatAttacks(attacks = []) {
+  if (attacks.length === 0) return '—';
+  return attacks
+    .map((a) => `${a.diceExpr} ${a.damageType}${a.note ? ` (${a.note})` : ''}`)
+    .join(' / ');
+}
+
+function formatSoulCore(sc) {
+  return sc ? `${sc.type} (DC ${sc.dc})` : '';
+}
+
+// Bridge a V1.3 combatant entry to the app's generic saved-creature shape.
+// (Caller assigns the instance `id`.) Hazards are not creatures and are not
+// passed through here — they live on the board, not the creature library.
+export function toLibraryCreature(entry) {
+  return {
+    name: entry.name,
+    systemId: 'solryn',
+    maxHp: entry.hp ?? null,
+    stats: {
+      dr: String(entry.dr ?? ''),
+      speed: formatSpeeds(entry.speeds),
+      damage: formatAttacks(entry.attacks),
+      soulcore: formatSoulCore(entry.soulCore),
+    },
+    notes: entry.notes,
+  };
+}

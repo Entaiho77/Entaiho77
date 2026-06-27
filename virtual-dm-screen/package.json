@@ -7,7 +7,8 @@
   "scripts": {
     "dev": "vite",
     "build": "vite build",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "gen:srd": "node scripts/gen-srd-bestiary.mjs"
   },
   "dependencies": {
     "immer": "^10.1.1",

@@ -73,6 +73,16 @@ Supabase, that file changes and the components mostly don't.
   Library tab has an "Add Solryn bestiary" button that loads the 10
   statted creatures from the master doc. When the master doc changes,
   update `src/data/referenceTables.js` and `src/data/solrynBestiary.js`.
+- **Bestiaries.** The Library can load three creature sets: Solryn (10,
+  `solrynBestiary.js`), Monsters of Eribor (97, `eriborBestiary.js`), and
+  the D&D 5e SRD (335, `srdBestiary.js`), or all at once. The Eribor and
+  SRD registries are large, so they are loaded on demand via dynamic
+  `import()` (Vite code-splits them into separate chunks) rather than
+  shipped in the initial bundle.
+- **`srdBestiary.js` is generated** from the canonical `creatures.json`
+  in the solryn-vtt project — do not hand-edit it. Regenerate with
+  `npm run gen:srd` (override the source path via the first CLI arg or
+  `CREATURES_JSON`). See `scripts/gen-srd-bestiary.mjs`.
 - **Editing the built-in 5e tables** means editing
   `src/data/referenceTables.js` — they're code, not saved data, so they
   can't be lost or corrupted by a bad import.

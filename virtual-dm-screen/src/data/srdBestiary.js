@@ -1,10 +1,12 @@
 // ---------------------------------------------------------------------------
 // SRD bestiary registry — Solryn V1.3 schema
 //
-// The 334 D&D 5e SRD monsters (plus Goblin Warrior) converted to Solryn, in
-// the same V1.3 schema as solrynBestiary.js / eriborBestiary.js (kebab ids,
-// category, speeds[], attacks[], soulCore, native). Mirrors the canonical
-// data/creatures.json in the solryn-vtt project. All entries are combatants.
+// GENERATED FILE — do not edit by hand. Produced by
+// scripts/gen-srd-bestiary.mjs from the canonical solryn-vtt creatures.json.
+// Re-run `npm run gen:srd` after changing the source.
+//
+// The 334 D&D 5e SRD monsters (plus Goblin Warrior) in the same V1.3 schema as
+// solrynBestiary.js / eriborBestiary.js. All entries are combatants.
 // ---------------------------------------------------------------------------
 
 export const srdBestiary = [

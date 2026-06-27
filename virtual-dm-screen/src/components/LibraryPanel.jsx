@@ -10,8 +10,11 @@
 import { useState } from 'react';
 import { useAppState, makeId } from '../state/AppState.jsx';
 import { solrynCombatants, toLibraryCreature } from '../data/solrynBestiary.js';
-import { eriborCombatants } from '../data/eriborBestiary.js';
-import { srdCombatants } from '../data/srdBestiary.js';
+// The Eribor (97) and SRD (335) registries are large, so they are NOT imported
+// statically — they would bloat the initial bundle even though they are only
+// needed when the DM clicks a loader. Instead each loader pulls them in on
+// demand via dynamic import(), which Vite code-splits into separate chunks.
+// (solrynBestiary stays static: it is small and also feeds the board.)
 
 // The three collections, with labels for the sub-tab buttons.
 const KINDS = [
@@ -81,10 +84,21 @@ export default function LibraryPanel() {
     });
   }
   const loadSolrynBestiary = () => loadRegistries(solrynCombatants);
-  const loadEriborBestiary = () => loadRegistries(eriborCombatants);
-  const loadSrdBestiary = () => loadRegistries(srdCombatants);
-  const loadAllBestiaries = () =>
+  const loadEriborBestiary = async () => {
+    const { eriborCombatants } = await import('../data/eriborBestiary.js');
+    loadRegistries(eriborCombatants);
+  };
+  const loadSrdBestiary = async () => {
+    const { srdCombatants } = await import('../data/srdBestiary.js');
+    loadRegistries(srdCombatants);
+  };
+  const loadAllBestiaries = async () => {
+    const [{ eriborCombatants }, { srdCombatants }] = await Promise.all([
+      import('../data/eriborBestiary.js'),
+      import('../data/srdBestiary.js'),
+    ]);
     loadRegistries(solrynCombatants, eriborCombatants, srdCombatants);
+  };
 
   // Drop a creature/character straight into the initiative tracker.
   function sendToCombat(entry) {

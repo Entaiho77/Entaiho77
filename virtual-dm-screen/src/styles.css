@@ -776,3 +776,133 @@ td {
     transition: none !important;
   }
 }
+
+/* ---- Tactical board --------------------------------------------------- */
+.board-hint {
+  margin: 0 0 0.75rem;
+}
+
+.board-surface {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  min-height: 320px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background-color: var(--paper-raised);
+  /* faint grid so positions read as a battle map */
+  background-image:
+    linear-gradient(to right, rgba(38, 34, 28, 0.06) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(38, 34, 28, 0.06) 1px, transparent 1px);
+  background-size: 5% 8%;
+  box-shadow: var(--stamp-shadow);
+  overflow: hidden;
+  touch-action: none; /* let pointer-drag work on touch devices */
+}
+
+.board-empty {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: var(--ink-soft);
+  font-style: italic;
+}
+
+.board-token {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1px;
+  padding: 0.3rem 0.4rem;
+  min-width: 3.2rem;
+  border: 2px solid var(--accent);
+  border-radius: var(--radius);
+  background: var(--accent-soft);
+  color: var(--ink);
+  cursor: grab;
+  box-shadow: var(--stamp-shadow);
+  user-select: none;
+  font-family: var(--font-body);
+}
+
+.board-token.dragging {
+  cursor: grabbing;
+  z-index: 5;
+  opacity: 0.92;
+}
+
+.board-token.hazard {
+  border-color: var(--ink-soft);
+  background: #efe9da;
+  border-style: dashed;
+}
+
+.board-token.hostile {
+  border-color: var(--danger);
+  background: var(--danger-soft);
+}
+
+.board-token-mark {
+  font-weight: 700;
+  font-size: 1rem;
+  line-height: 1;
+}
+
+.board-token-name {
+  font-size: 0.7rem;
+  white-space: nowrap;
+  max-width: 7rem;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.board-token-hp {
+  font-size: 0.7rem;
+  font-variant-numeric: tabular-nums;
+  color: var(--danger);
+}
+
+/* ---- Right-click context menu ----------------------------------------- */
+.context-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 40;
+}
+
+.context-menu {
+  position: fixed;
+  z-index: 41;
+  margin: 0;
+  padding: 0.25rem;
+  list-style: none;
+  min-width: 12rem;
+  background: var(--paper-raised);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  box-shadow: var(--stamp-shadow);
+}
+
+.context-menu-title {
+  padding: 0.3rem 0.5rem;
+  font-family: var(--font-display);
+  font-weight: 700;
+  border-bottom: 1px solid var(--line);
+  margin-bottom: 0.25rem;
+}
+
+.context-menu-note {
+  padding: 0.3rem 0.5rem;
+  color: var(--ink-soft);
+  font-style: italic;
+  font-size: 0.85rem;
+}
+
+.context-menu button {
+  display: block;
+  width: 100%;
+  text-align: left;
+  box-shadow: none;
+}

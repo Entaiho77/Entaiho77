@@ -93,10 +93,21 @@ export default function InitiativeTracker() {
     update((draft) => {
       const enc = draft.encounter;
       const idx = enc.combatants.findIndex((c) => c.id === id);
+      if (idx < 0) return;
+      const removed = enc.combatants[idx];
       enc.combatants.splice(idx, 1);
       // Keep the turn pointer on the same creature where possible.
       if (idx < enc.turnIndex) enc.turnIndex -= 1;
       if (enc.turnIndex >= enc.combatants.length) enc.turnIndex = 0;
+      // If this came from a board token, flip the token back to passive so the
+      // board and the tracker never disagree about who is hostile.
+      if (removed?.tokenId && draft.board?.tokens) {
+        const t = draft.board.tokens.find((tk) => tk.id === removed.tokenId);
+        if (t) {
+          t.hostile = false;
+          t.encounterId = null;
+        }
+      }
     });
   }
 
@@ -115,6 +126,13 @@ export default function InitiativeTracker() {
     if (!window.confirm('Clear all combatants and reset to round 1?')) return;
     update((draft) => {
       draft.encounter = { round: 1, turnIndex: 0, combatants: [] };
+      // Board tokens are no longer in initiative — mark them all passive.
+      if (draft.board?.tokens) {
+        draft.board.tokens.forEach((t) => {
+          t.hostile = false;
+          t.encounterId = null;
+        });
+      }
     });
   }
 

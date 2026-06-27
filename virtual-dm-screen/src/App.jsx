@@ -10,6 +10,7 @@
 import { useState } from 'react';
 import { AppStateProvider, useAppState } from './state/AppState.jsx';
 import InitiativeTracker from './components/InitiativeTracker.jsx';
+import BoardPanel from './components/BoardPanel.jsx';
 import DiceRoller from './components/DiceRoller.jsx';
 import NotesPanel from './components/NotesPanel.jsx';
 import ReferencePanels from './components/ReferencePanels.jsx';
@@ -18,6 +19,7 @@ import SettingsPanel from './components/SettingsPanel.jsx';
 
 const TABS = [
   { key: 'combat', label: 'Combat' },
+  { key: 'board', label: 'Board' },
   { key: 'library', label: 'Library' },
   { key: 'reference', label: 'Reference' },
   { key: 'notes', label: 'Notes' },
@@ -55,6 +57,7 @@ function Shell() {
       <div className="app-body">
         <main className="app-main">
           {tab === 'combat' && <InitiativeTracker />}
+          {tab === 'board' && <BoardPanel />}
           {tab === 'library' && <LibraryPanel />}
           {tab === 'reference' && <ReferencePanels />}
           {tab === 'notes' && <NotesPanel />}

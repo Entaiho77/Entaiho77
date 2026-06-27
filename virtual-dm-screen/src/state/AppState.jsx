@@ -42,7 +42,15 @@ export function buildDefaultState() {
     encounter: {
       round: 1,
       turnIndex: 0,
-      combatants: [], // { id, name, initiative, hp, maxHp, conditions: [], note }
+      combatants: [], // { id, name, initiative, hp, maxHp, conditions: [], tokenId }
+    },
+
+    // The tactical board: placed tokens (instances of bestiary entries).
+    // Token instance state lives HERE, never on the registry definition.
+    // Combatant tokens can be toggled hostile to inject them into the
+    // initiative tracker; hazard tokens stay passive and never roll initiative.
+    board: {
+      tokens: [], // { id, refId, name, category, type, x, y, hostile, hp, maxHp, encounterId }
     },
 
     // The DM's saved content library.
